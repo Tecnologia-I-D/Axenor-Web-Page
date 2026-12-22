@@ -6,7 +6,7 @@ import { ArticleBlockView, Inline } from '../components/insights/ArticleContent'
 import { useLanguage } from '../hooks/useLanguage';
 import { formatDate, plainText, readingMinutes, type ArticleFaq, type ArticleSection } from '../lib/insights';
 import { articlePath, findArticle, localizePath } from '../lib/routes';
-import { SITE } from '../lib/seo';
+import { DEFAULT_IMAGES, SITE } from '../lib/seo';
 
 const BRAND = 'Axenor Corporations S.A.S';
 
@@ -53,7 +53,7 @@ export default function InsightArticle() {
           ...organization,
           logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png` },
         },
-        image: `${SITE}/og.png`,
+        image: SITE + DEFAULT_IMAGES[lang].path,
         url,
         mainEntityOfPage: url,
         isPartOf: { '@id': `${SITE}/#website` },

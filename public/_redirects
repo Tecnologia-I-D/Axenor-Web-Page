@@ -25,3 +25,4 @@
 /es/legal/terminos         /legal/terminos        301
 /es/*                      /:splat                301
 /sitemap-index.xml         /sitemap.xml           301
+/og.png                    /og-es.jpg             301

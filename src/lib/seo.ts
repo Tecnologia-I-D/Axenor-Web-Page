@@ -9,10 +9,16 @@ import { findPage, type Page, type PageId } from './routes';
 
 export const SITE = 'https://web.axenorcorporations.com';
 
-/** Imagen al compartir las páginas sin una propia; igual que en index.html. */
-const DEFAULT_IMAGE: ShareImage = {
-  path: '/og.png?v=2',
-  alt: 'Axenor Corporations S.A.S: soluciones tecnológicas integrales desde Bogotá, Colombia.',
+/** Imagen al compartir las páginas sin una propia; la española es la de index.html. */
+export const DEFAULT_IMAGES: Record<Language, ShareImage> = {
+  es: {
+    path: '/og-es.jpg',
+    alt: 'Axenor Corporations S.A.S: soluciones tecnológicas integrales desde Bogotá, Colombia.',
+  },
+  en: {
+    path: '/og-en.jpg',
+    alt: 'Axenor Corporations S.A.S: integral technology solutions from Bogotá, Colombia.',
+  },
 };
 
 const BRAND = 'Axenor Corporations S.A.S';
@@ -98,7 +104,7 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
       path: pathname,
       lang,
       noindex: true,
-      image: DEFAULT_IMAGE,
+      image: DEFAULT_IMAGES[lang],
     };
   }
 
@@ -114,7 +120,7 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
     image:
       page.id === 'service'
         ? { path: serviceShareImage(page.service, lang), alt: rawTitle }
-        : DEFAULT_IMAGE,
+        : DEFAULT_IMAGES[lang],
     ...(page.id === 'article' && {
       article: { published: page.article.published, modified: page.article.modified },
     }),
