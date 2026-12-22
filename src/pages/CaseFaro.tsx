@@ -1,5 +1,6 @@
 import { Link } from '../components/ui/LocalizedLink';
 import { useTranslation } from 'react-i18next';
+import CaseSchema from '../components/seo/CaseSchema';
 import SectionHeading from '../components/ui/SectionHeading';
 import RoleTour from '../components/faro/RoleTour';
 import { ScreenShot } from '../components/faro/ScreenStage';
@@ -23,6 +24,8 @@ export default function CaseFaro() {
 
   return (
     <>
+      <CaseSchema path="/casos/faro" name={t('case.hero.title')} description={t('case.meta.description')} />
+
       {/* Hero: transparente sobre la red 3D, como el resto de cabeceras */}
       <section className="relative px-6 pb-16 pt-36">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[5fr_7fr]">

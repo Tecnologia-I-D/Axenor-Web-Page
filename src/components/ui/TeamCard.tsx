@@ -98,7 +98,8 @@ export default function TeamCard({ member, visible, delay, className = '' }: Tea
 
         {/* Cara posterior */}
         <div className="flip-back flip-face flex flex-col rounded-xl bg-carbon p-8 text-left text-paper shadow-lg">
-          <h3 className="text-lg font-semibold">{member.name}</h3>
+          {/* <p>: el encabezado con el nombre ya está en la cara frontal */}
+          <p className="text-lg font-semibold">{member.name}</p>
           <p className="mt-0.5 text-sm font-medium uppercase tracking-wide text-accent-on-dark">{role}</p>
           <p className="mt-4 flex-1 text-sm leading-relaxed text-paper/75">{bio}</p>
           <a

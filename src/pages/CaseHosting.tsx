@@ -1,5 +1,6 @@
 import { Link } from '../components/ui/LocalizedLink';
 import { useTranslation } from 'react-i18next';
+import CaseSchema from '../components/seo/CaseSchema';
 import SectionHeading from '../components/ui/SectionHeading';
 import BeforeAfter from '../components/hosting/BeforeAfter';
 import { APPLY_ROUTE } from '../data/company';
@@ -23,6 +24,12 @@ export default function CaseHosting() {
 
   return (
     <>
+      <CaseSchema
+        path="/casos/autodiagnostico-emprendedores"
+        name={t('hero.title')}
+        description={t('meta.description')}
+      />
+
       {/* Hero: transparente sobre la red 3D, con las cifras de la campaña */}
       <section className="relative px-6 pb-16 pt-36">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[7fr_5fr]">

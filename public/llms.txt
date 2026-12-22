@@ -6,7 +6,7 @@
 
 Axenor Corporations S.A.S es una empresa colombiana con sede en Bogotá / is a Colombian company based in Bogotá. No está afiliada a otras entidades de nombre similar / Not affiliated with other entities of a similar name.
 
-Sitio oficial / Official site: https://web.axenorcorporations.com (español) · https://web.axenorcorporations.com/en (English)
+Sitio oficial / Official site: [español](https://web.axenorcorporations.com) · [English](https://web.axenorcorporations.com/en)
 
 ## Capacidades / Capabilities
 - Inteligencia Artificial / Artificial Intelligence: Llevamos la IA de piloto a producción, con métricas de ROI y no una demostración. / We take AI from pilot to production, with ROI metrics, not a demo.
@@ -17,31 +17,31 @@ Sitio oficial / Official site: https://web.axenorcorporations.com (español) · 
 - Solución de software / Software solutions: Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad. / Custom software development under quality, scalability and maintainability standards.
 
 ## Casos / Case studies
-- Faro (software a la medida con IA / custom software with AI): plataforma diseñada, construida y operada por Axenor para un programa de aceleración empresarial de 85 empresas: diagnóstico de 147 preguntas, 9 lienzos estratégicos, asesor de IA con 6 modos, mentorías y consola del programa. / Platform designed, built and run by Axenor for an 85-company business acceleration program. https://web.axenorcorporations.com/casos/faro · https://web.axenorcorporations.com/en/cases/faro
-- Autodiagnóstico para emprendedores (cloud y ciberseguridad / cloud and cybersecurity): aplicación de un tercero que Axenor llevó a producción en Google Cloud, aseguró (mínimo privilegio, copias de seguridad, secretos administrados) y operó durante su campaña: 329 registros y 191 diagnósticos completos. / A third-party app Axenor took to production on Google Cloud, secured and ran for its campaign: 329 sign-ups and 191 completed assessments. https://web.axenorcorporations.com/casos/autodiagnostico-emprendedores · https://web.axenorcorporations.com/en/cases/entrepreneur-self-assessment
+- Faro (software a la medida con IA / custom software with AI): plataforma diseñada, construida y operada por Axenor para un programa de aceleración empresarial de 85 empresas: diagnóstico de 147 preguntas, 9 lienzos estratégicos, asesor de IA con 6 modos, mentorías y consola del programa. / Platform designed, built and run by Axenor for an 85-company business acceleration program. [Español](https://web.axenorcorporations.com/casos/faro) · [English](https://web.axenorcorporations.com/en/cases/faro)
+- Autodiagnóstico para emprendedores (cloud y ciberseguridad / cloud and cybersecurity): aplicación de un tercero que Axenor llevó a producción en Google Cloud, aseguró (mínimo privilegio, copias de seguridad, secretos administrados) y operó durante su campaña: 329 registros y 191 diagnósticos completos. / A third-party app Axenor took to production on Google Cloud, secured and ran for its campaign: 329 sign-ups and 191 completed assessments. [Español](https://web.axenorcorporations.com/casos/autodiagnostico-emprendedores) · [English](https://web.axenorcorporations.com/en/cases/entrepreneur-self-assessment)
 
 ## Cómo trabajamos / How we work
 Modelo Forward Deployed: nos embebemos en el contexto, el stack y los datos del cliente y somos dueños del problema hasta un resultado medible. Cuatro fases: Onboarding, Discovery, Delivery y Medición, cada una con un cierre verificable. / Forward Deployed model: we embed in the client's context, stack and data and own the problem until a measurable result. Four phases: Onboarding, Discovery, Delivery and Measurement, each with a verifiable close.
 
 ## Insights
-- Forward Deployed Engineering: qué es y cuándo conviene / What it is and when it makes sense. Qué es el modelo FDE, en qué se diferencia del aumento de personal y de la consultoría tradicional, y cuándo conviene y cuándo no. / What the FDE model is, how it compares with staff augmentation and traditional consulting, and when it is (and isn't) the right fit. https://web.axenorcorporations.com/insights/que-es-forward-deployed-engineering · https://web.axenorcorporations.com/en/insights/what-is-forward-deployed-engineering
+- Forward Deployed Engineering: qué es y cuándo conviene / What it is and when it makes sense. Qué es el modelo FDE, en qué se diferencia del aumento de personal y de la consultoría tradicional, y cuándo conviene y cuándo no. / What the FDE model is, how it compares with staff augmentation and traditional consulting, and when it is (and isn't) the right fit. [Español](https://web.axenorcorporations.com/insights/que-es-forward-deployed-engineering) · [English](https://web.axenorcorporations.com/en/insights/what-is-forward-deployed-engineering)
 
 ## Páginas / Pages
-- Inicio / Home: https://web.axenorcorporations.com/ · https://web.axenorcorporations.com/en
-- Servicios / Services: https://web.axenorcorporations.com/servicios · https://web.axenorcorporations.com/en/services
-- Casos / Case studies: https://web.axenorcorporations.com/casos · https://web.axenorcorporations.com/en/cases
-- Cómo trabajamos / How we work: https://web.axenorcorporations.com/como-trabajamos · https://web.axenorcorporations.com/en/how-we-work
-- Nosotros / About: https://web.axenorcorporations.com/nosotros · https://web.axenorcorporations.com/en/about
-- Glosario / Glossary: https://web.axenorcorporations.com/glosario · https://web.axenorcorporations.com/en/glossary
-- Insights: https://web.axenorcorporations.com/insights · https://web.axenorcorporations.com/en/insights
-- Contacto / Contact: https://web.axenorcorporations.com/contacto · https://web.axenorcorporations.com/en/contact
-- Aplicar / Apply: https://web.axenorcorporations.com/aplicar · https://web.axenorcorporations.com/en/apply
+- [Inicio](https://web.axenorcorporations.com/) · [Home](https://web.axenorcorporations.com/en)
+- [Servicios](https://web.axenorcorporations.com/servicios) · [Services](https://web.axenorcorporations.com/en/services)
+- [Casos](https://web.axenorcorporations.com/casos) · [Case studies](https://web.axenorcorporations.com/en/cases)
+- [Cómo trabajamos](https://web.axenorcorporations.com/como-trabajamos) · [How we work](https://web.axenorcorporations.com/en/how-we-work)
+- [Nosotros](https://web.axenorcorporations.com/nosotros) · [About](https://web.axenorcorporations.com/en/about)
+- [Glosario](https://web.axenorcorporations.com/glosario) · [Glossary](https://web.axenorcorporations.com/en/glossary)
+- [Insights (español)](https://web.axenorcorporations.com/insights) · [Insights (English)](https://web.axenorcorporations.com/en/insights)
+- [Contacto](https://web.axenorcorporations.com/contacto) · [Contact](https://web.axenorcorporations.com/en/contact)
+- [Aplicar](https://web.axenorcorporations.com/aplicar) · [Apply](https://web.axenorcorporations.com/en/apply)
 
 ## Contacto / Contact
 - Email: contact@axenorcorporations.com
-- LinkedIn: https://www.linkedin.com/company/axenorcorporations/
+- [LinkedIn](https://www.linkedin.com/company/axenorcorporations/)
 - Tel / WhatsApp: +57 314 814 8026
 - Ubicación / Location: Bogotá, Colombia (horario del Este / U.S. Eastern Time)
 
 ## Texto completo / Full text
-- https://web.axenorcorporations.com/llms-full.txt
+- [llms-full.txt](https://web.axenorcorporations.com/llms-full.txt)

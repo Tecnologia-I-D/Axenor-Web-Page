@@ -4,6 +4,7 @@ import LinkedInIcon from './LinkedInIcon';
 import TeamCard from './TeamCard';
 import { COMPANY_LINKEDIN, TEAM } from '../../data/company';
 import { useReveal } from '../../hooks/useReveal';
+import { SITE } from '../../lib/seo';
 
 /** Posición en escritorio (md+, 3 columnas): `lead` al centro y el resto a los lados, en su orden. */
 const SIDE_ORDER = ['md:order-1', 'md:order-3'] as const;
@@ -12,6 +13,19 @@ const sideMembers = TEAM.filter((member) => !member.lead);
 export default function Team() {
   const { t } = useTranslation('about');
   const { ref, visible } = useReveal<HTMLDivElement>(0.1);
+
+  // JSON-LD: cada integrante como Person, ligado a la organización de index.html.
+  const schema = {
+    '@context': 'https://schema.org',
+    '@graph': TEAM.map((member) => ({
+      '@type': 'Person',
+      name: member.name,
+      jobTitle: t(`team.roles.${member.roleKey}`),
+      description: t(`team.bios.${member.roleKey}`),
+      worksFor: { '@id': `${SITE}/#organization` },
+      sameAs: [member.linkedin],
+    })),
+  };
 
   return (
     <section id="equipo" className="relative scroll-mt-16 bg-paper py-24">
@@ -42,6 +56,8 @@ export default function Team() {
           </a>
         </div>
       </div>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </section>
   );
 }
