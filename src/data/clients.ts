@@ -31,7 +31,7 @@ export const CLIENTS = [
   {
     key: 'aristo',
     name: 'Aristo',
-    url: 'https://aristo-web-422799210305.us-central1.run.app/',
+    url: 'https://aristolab.co',
     logo: '/clientes/aristo.webp',
     aspect: 913 / 240,
     height: 32,
