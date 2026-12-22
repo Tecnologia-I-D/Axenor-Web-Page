@@ -77,7 +77,7 @@ export default function Service() {
 
   return (
     <>
-      {/* Hero: la mitad izquierda de cada foto es pared lisa, ahí va el texto en escritorio */}
+      {/* Hero: la mitad izquierda de cada imagen es fondo liso, ahí va el texto en escritorio */}
       <section className="relative bg-paper px-6 pb-12 pt-28 lg:pt-32">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-2xl bg-surface lg:aspect-[2/1]">
           <img

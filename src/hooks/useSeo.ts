@@ -38,9 +38,10 @@ function setLink(selector: string, attrs: Record<string, string> | null) {
   for (const [name, value] of Object.entries(attrs)) el.setAttribute(name, value);
 }
 
-export function useSeo({ title, description, path, lang, alternates, noindex = false, article }: SeoInput): void {
+export function useSeo({ title, description, path, lang, alternates, noindex = false, image, article }: SeoInput): void {
   const esPath = alternates?.es;
   const enPath = alternates?.en;
+  const { path: imagePath, alt: imageAlt } = image;
   const published = article?.published ?? null;
   const modified = article?.modified ?? null;
 
@@ -73,8 +74,11 @@ export function useSeo({ title, description, path, lang, alternates, noindex = f
     upsertMeta('meta[property="og:locale:alternate"]', 'property', 'og:locale:alternate', ogLocale(other));
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
+    upsertMeta('meta[property="og:image"]', 'property', 'og:image', SITE + imagePath);
+    upsertMeta('meta[property="og:image:alt"]', 'property', 'og:image:alt', imageAlt);
+    upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', SITE + imagePath);
     upsertMeta('meta[property="og:type"]', 'property', 'og:type', published ? 'article' : 'website');
     upsertMeta('meta[property="article:published_time"]', 'property', 'article:published_time', published);
     upsertMeta('meta[property="article:modified_time"]', 'property', 'article:modified_time', modified);
-  }, [title, description, path, lang, esPath, enPath, noindex, published, modified]);
+  }, [title, description, path, lang, esPath, enPath, noindex, imagePath, imageAlt, published, modified]);
 }

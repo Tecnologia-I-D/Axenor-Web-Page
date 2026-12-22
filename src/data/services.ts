@@ -1,3 +1,5 @@
+import type { Language } from '../i18n/config';
+
 /** Listado de los 6 servicios oficiales de Axenor (claves de i18n services:items.*). */
 export const SERVICE_KEYS = [
   'ai',
@@ -20,8 +22,18 @@ export const SERVICE_ANCHORS: Record<ServiceKey, string> = {
   software: 'solucion-software',
 };
 
-/** Fotos de cada servicio (public/img/servicios): hero en dos anchos y recorte 4:3 para tarjetas. */
-export function servicePhoto(key: ServiceKey): { large: string; small: string; card: string } {
+/** Imágenes de cada servicio (public/img/servicios): portada en dos anchos y recorte 4:3 para tarjetas, también en dos. */
+export function servicePhoto(key: ServiceKey): { large: string; small: string; card: string; cardSmall: string } {
   const base = `/img/servicios/${key}`;
-  return { large: `${base}-1600.webp`, small: `${base}-900.webp`, card: `${base}-card.webp` };
+  return {
+    large: `${base}-1600.webp`,
+    small: `${base}-900.webp`,
+    card: `${base}-card.webp`,
+    cardSmall: `${base}-card-480.webp`,
+  };
+}
+
+/** Imagen 1200×630 que sale al compartir la página del servicio (og:image); lleva texto, por eso va por idioma. */
+export function serviceShareImage(key: ServiceKey, lng: Language): string {
+  return `/img/servicios/og-${key}-${lng}.jpg`;
 }

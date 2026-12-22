@@ -4,7 +4,8 @@ import PageHeader from '../components/ui/PageHeader';
 import SectionHeading from '../components/ui/SectionHeading';
 import CTABanner from '../components/ui/CTABanner';
 import { useReveal } from '../hooks/useReveal';
-import { ARTICLES, articlePath } from '../lib/routes';
+import { SERVICE_KEYS } from '../data/services';
+import { ARTICLES, articlePath, servicePath } from '../lib/routes';
 
 const PILLAR_KEYS = ['context', 'ownership', 'seniority'] as const;
 const PHASE_KEYS = ['onboarding', 'discovery', 'delivery', 'measurement'] as const;
@@ -12,7 +13,7 @@ const RISK_KEYS = ['visibility', 'milestones', 'deliverables', 'timeToValue'] as
 const FDE_ARTICLE = ARTICLES.find((article) => article.id === 'fde')!;
 
 export default function HowWeWork() {
-  const { t } = useTranslation('how');
+  const { t } = useTranslation(['how', 'services']);
   const pillars = useReveal<HTMLDivElement>(0.1);
   const phases = useReveal<HTMLDivElement>(0.1);
   const risk = useReveal<HTMLDivElement>(0.1);
@@ -82,6 +83,21 @@ export default function HowWeWork() {
                 </p>
               </article>
             ))}
+          </div>
+          <div className="mt-14 text-center">
+            <p className="leading-relaxed text-carbon-soft/75">{t('phases.services')}</p>
+            <ul className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-3">
+              {SERVICE_KEYS.map((key) => (
+                <li key={key}>
+                  <Link
+                    to={servicePath(key, 'es')}
+                    className="font-semibold text-accent-text underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
+                  >
+                    {t(`services:items.${key}.name`)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

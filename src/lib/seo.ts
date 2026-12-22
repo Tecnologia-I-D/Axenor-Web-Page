@@ -3,14 +3,27 @@
  * - RouteSeo (cliente): reescribe el <head> al navegar.
  * - scripts/prerender.mjs (build): escribe el <head> de cada HTML prerenderizado.
  */
+import { serviceShareImage } from '../data/services';
 import type { Language } from '../i18n/config';
 import { findPage, type Page, type PageId } from './routes';
 
 export const SITE = 'https://web.axenorcorporations.com';
 
+/** Imagen al compartir las páginas sin una propia; igual que en index.html. */
+const DEFAULT_IMAGE: ShareImage = {
+  path: '/og.png?v=2',
+  alt: 'Axenor Corporations S.A.S: soluciones tecnológicas integrales desde Bogotá, Colombia.',
+};
+
 const BRAND = 'Axenor Corporations S.A.S';
 
 const OG_LOCALES: Record<Language, string> = { es: 'es_CO', en: 'en_US' };
+
+/** Imagen de 1200×630 (og:image y twitter:image). */
+export interface ShareImage {
+  path: string;
+  alt: string;
+}
 
 export interface SeoInput {
   /** Título completo de la pestaña (ya con sufijo de marca si aplica). */
@@ -23,6 +36,7 @@ export interface SeoInput {
   alternates?: Record<Language, string>;
   /** 404 y similares: no indexar. */
   noindex?: boolean;
+  image: ShareImage;
   /** Artículo de /insights: og:type article y su fecha de publicación (ISO). */
   article?: { published: string; modified: string };
 }
@@ -84,6 +98,7 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
       path: pathname,
       lang,
       noindex: true,
+      image: DEFAULT_IMAGE,
     };
   }
 
@@ -96,6 +111,10 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
     path: page.paths[lang],
     lang,
     alternates: page.paths,
+    image:
+      page.id === 'service'
+        ? { path: serviceShareImage(page.service, lang), alt: rawTitle }
+        : DEFAULT_IMAGE,
     ...(page.id === 'article' && {
       article: { published: page.article.published, modified: page.article.modified },
     }),

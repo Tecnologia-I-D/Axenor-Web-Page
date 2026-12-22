@@ -221,7 +221,8 @@
       "title": "¿Qué herramienta necesita tu operación?",
       "text": "Cuéntanos el problema. La diseñamos y la construimos a tu medida, de la idea a producción, y respondemos por el resultado.",
       "primary": "Cuéntanos tu reto",
-      "secondary": "Ver servicios de software"
+      "secondary": "Ver servicios de software",
+      "also": "Ver servicios de inteligencia artificial"
     }
   }
 }

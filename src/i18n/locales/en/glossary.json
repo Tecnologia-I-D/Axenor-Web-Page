@@ -8,6 +8,9 @@
     "subtitle": "The vocabulary of engineering, without the smoke.",
     "intro": "We define the terms that show up in our work with the same precision we bring to our code, each one explained in a single sentence first, no filler jargon."
   },
+  "labels": {
+    "service": "Related service:"
+  },
   "categories": [
     "The model",
     "Artificial Intelligence",

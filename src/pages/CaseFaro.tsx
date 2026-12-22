@@ -239,6 +239,14 @@ export default function CaseFaro() {
               {t('case.cta.secondary')}
             </Link>
           </div>
+          <p className="mt-6">
+            <Link
+              to="/servicios/inteligencia-artificial"
+              className="font-semibold text-paper/80 underline decoration-accent/60 underline-offset-4 transition-colors hover:text-accent-on-dark"
+            >
+              {t('case.cta.also')}
+            </Link>
+          </p>
         </div>
       </section>
     </>

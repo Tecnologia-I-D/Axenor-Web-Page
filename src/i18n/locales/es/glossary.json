@@ -8,6 +8,9 @@
     "subtitle": "El vocabulario de la ingeniería, sin humo.",
     "intro": "Definimos los términos que aparecen en nuestro trabajo con la misma precisión con la que escribimos código, cada uno explicado primero en una sola frase, sin jerga de relleno."
   },
+  "labels": {
+    "service": "Servicio relacionado:"
+  },
   "categories": [
     "El modelo",
     "Inteligencia Artificial",

@@ -14,7 +14,7 @@ Sitio oficial / Official site: [español](https://web.axenorcorporations.com) ·
 - Infraestructura / Infrastructure: Diseño, implementación y administración de infraestructura de alta disponibilidad, on-premise e híbrida. / Design, implementation and management of high-availability infrastructure, on-premise and hybrid.
 - Cloud: Arquitectura, migración y optimización de cargas en nube pública, privada e híbrida. / Architecture, migration and optimization of workloads across public, private and hybrid cloud.
 - Servicios críticos / Critical services: Operación y soporte de sistemas de misión crítica con continuidad de negocio y cumplimiento de SLA. / Operation and support of mission-critical systems with business continuity and SLA compliance.
-- Solución de software / Software solutions: Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad. / Custom software development under quality, scalability and maintainability standards.
+- Software a la medida / Custom software: Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad. / Custom software development under quality, scalability and maintainability standards.
 
 ### Página de cada servicio / Service pages
 - [Inteligencia Artificial](https://web.axenorcorporations.com/servicios/inteligencia-artificial) · [Artificial Intelligence](https://web.axenorcorporations.com/en/services/artificial-intelligence)

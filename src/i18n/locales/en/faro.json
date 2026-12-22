@@ -221,7 +221,8 @@
       "title": "What tool does your operation need?",
       "text": "Tell us the problem. We design and build it to fit you, from idea to production, and we stand behind the result.",
       "primary": "Tell us your challenge",
-      "secondary": "See software services"
+      "secondary": "See software services",
+      "also": "See artificial intelligence services"
     }
   }
 }

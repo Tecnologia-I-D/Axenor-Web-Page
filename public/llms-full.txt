@@ -33,7 +33,7 @@ Stack: GCP, AWS, Azure, IaC, CI/CD, FinOps.
 Operación y soporte de sistemas de misión crítica con continuidad de negocio y cumplimiento de acuerdos de nivel de servicio (SLA). Hay sistemas que no pueden detenerse; los operamos con monitoreo permanente y SLA que se miden y se cumplen.
 Stack: SLA, Monitoreo, Continuidad, Soporte, ITSM.
 
-### Solución de software
+### Software a la medida
 Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad. Construimos software que encaja exactamente en tu operación, con propiedad end-to-end del primer boceto a producción.
 Stack: Web, Móvil, APIs, Integraciones, QA.
 
@@ -73,7 +73,7 @@ Para los sistemas que no pueden detenerse. Los vigilamos, los operamos y respond
 - ¿Qué debe incluir un acuerdo de nivel de servicio (SLA)? Qué se mide, cómo se mide y qué pasa si no se cumple. Como mínimo: disponibilidad, horario de cobertura, tiempos de respuesta y de solución según la gravedad, canales de contacto, ventanas de mantenimiento, exclusiones e informes. Como explica Google (https://sre.google/sre-book/service-level-objectives/), si no hay consecuencia por incumplir, es un objetivo y no un acuerdo.
 - ¿Qué pasa si algo falla de madrugada? Depende de la cobertura acordada. Con cobertura extendida, el monitoreo genera una alerta, una persona de guardia (https://sre.google/sre-book/being-on-call/) la atiende con un procedimiento escrito y la escala si hace falta. Sin ella, se atiende al inicio del siguiente horario. Por eso la cobertura se define para cada sistema según su impacto.
 
-### Solución de software
+### Software a la medida
 https://web.axenorcorporations.com/servicios/software-a-la-medida
 Software que se ajusta a tu operación, no al revés. Primero entendemos cómo trabajas. Después construimos solo lo que mueve el resultado.
 - ¿Cuándo conviene software a la medida y cuándo una herramienta ya hecha? Una herramienta ya hecha conviene cuando el proceso es común, como la nómina, la contabilidad o el correo. El software a la medida se justifica cuando ese proceso es lo que diferencia a tu negocio, o cuando ya gastas más tiempo adaptándote a la herramienta que usándola. Es la distinción entre utilidad y estrategia (https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) que propone Martin Fowler. Si algo existente resuelve tu problema, te lo diremos.
@@ -157,7 +157,7 @@ Stack: GCP, AWS, Azure, IaC, CI/CD, FinOps.
 Operation and support of mission-critical systems with business continuity and service level agreement (SLA) compliance. Some systems cannot stop; we operate them with permanent monitoring and SLAs that are measured and met.
 Stack: SLA, Monitoring, Continuity, Support, ITSM.
 
-### Software solutions
+### Custom software
 Custom software development under quality, scalability and maintainability standards. We build software that fits your operation exactly, with end-to-end ownership from first sketch to production.
 Stack: Web, Mobile, APIs, Integrations, QA.
 
@@ -197,7 +197,7 @@ For the systems that cannot stop. We watch them, run them and answer with servic
 - What should a service level agreement (SLA) include? What is measured, how it is measured and what happens if it is not met. At a minimum: availability, coverage hours, response and resolution times by severity, contact channels, maintenance windows, exclusions and reports. As Google (https://sre.google/sre-book/service-level-objectives/) explains, if there is no consequence for missing it, it is an objective, not an agreement.
 - What happens if something fails in the middle of the night? It depends on the agreed coverage. With extended coverage, monitoring raises an alert, a person on call (https://sre.google/sre-book/being-on-call/) handles it with a written procedure and escalates it if needed. Without it, it is handled at the start of the next working period. That is why coverage is defined for each system according to its impact.
 
-### Software solutions
+### Custom software
 https://web.axenorcorporations.com/en/services/custom-software
 Software that fits your operation, not the other way around. First we learn how you work. Then we build only what moves the result.
 - When does custom software make sense, and when an off-the-shelf tool? An off-the-shelf tool makes sense when the process is common, such as payroll, accounting or email. Custom software is justified when that process is what sets your business apart, or when you already spend more time adapting to the tool than using it. It is the utility versus strategic (https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) distinction described by Martin Fowler. If something existing solves your problem, we will tell you.

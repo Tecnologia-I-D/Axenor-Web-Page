@@ -78,7 +78,7 @@
       "stack": ["SLA", "Monitoreo", "Continuidad", "Soporte", "ITSM"]
     },
     "software": {
-      "name": "Solución de software",
+      "name": "Software a la medida",
       "tagline": "Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad.",
       "desc": "Las herramientas genéricas obligan al negocio a doblarse a su forma. Construimos software a la medida que encaja exactamente en tu operación: mantenible, escalable y listo para crecer.",
       "bullets": [

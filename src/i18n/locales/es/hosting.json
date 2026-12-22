@@ -164,6 +164,7 @@
     "title": "¿Tienes una aplicación que funciona pero no está lista para producción?",
     "text": "La alojamos, la aseguramos y la operamos, la hayamos construido nosotros o no.",
     "primary": "Cuéntanos tu reto",
-    "secondary": "Ver servicios de cloud"
+    "secondary": "Ver servicios de cloud",
+    "also": "Ver servicios de ciberseguridad"
   }
 }

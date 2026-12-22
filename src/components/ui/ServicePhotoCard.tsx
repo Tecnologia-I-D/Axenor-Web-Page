@@ -12,11 +12,19 @@ interface ServicePhotoCardProps {
 
 /** Tarjeta con foto que enlaza a la página de un servicio. La foto es decorativa: el nombre ya es el enlace. */
 export default function ServicePhotoCard({ service, name, description, cta }: ServicePhotoCardProps) {
+  const photo = servicePhoto(service);
+
   return (
     <Link to={servicePath(service, 'es')} className="group flex h-full flex-col">
       <span className="block overflow-hidden rounded-xl">
         <img
-          src={servicePhoto(service).card}
+          src={photo.card}
+          srcSet={`${photo.cardSmall} 480w, ${photo.card} 800w`}
+          sizes={
+            description
+              ? '(min-width: 1024px) 352px, (min-width: 768px) 45vw, calc(100vw - 48px)'
+              : '(min-width: 1024px) 205px, 45vw'
+          }
           width={800}
           height={600}
           loading="lazy"

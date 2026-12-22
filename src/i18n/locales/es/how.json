@@ -30,6 +30,7 @@
   "phases": {
     "title": "El proceso",
     "subtitle": "Cuatro fases, cada una con un cierre verificable.",
+    "services": "Trabajamos así en los seis servicios:",
     "items": {
       "onboarding": {
         "num": "01",

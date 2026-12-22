@@ -78,7 +78,7 @@
       "id": "how-axenor-does-it",
       "title": "How we run it at Axenor",
       "blocks": [
-        "At Axenor we use this model across our six capabilities: [AI, cybersecurity, infrastructure, cloud, critical services and custom software](/servicios). Every engagement runs in four phases, each closing on something verifiable:",
+        "At Axenor we use this model across our six capabilities: [AI](/servicios/inteligencia-artificial), [cybersecurity](/servicios/ciberseguridad), [infrastructure](/servicios/infraestructura), [cloud](/servicios/cloud), [critical services](/servicios/servicios-criticos) and [custom software](/servicios/software-a-la-medida). Every engagement runs in four phases, each closing on something verifiable:",
         {
           "list": [
             "**Onboarding.** We embed in your team and your stack, with access to the systems, tools and people that matter from week one.",

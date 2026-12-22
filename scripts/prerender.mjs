@@ -70,6 +70,9 @@ function buildPage({ html, seo, lang }) {
   page = setMeta(page, 'property', 'og:locale:alternate', ogLocale(lang === 'es' ? 'en' : 'es'));
   page = setMeta(page, 'name', 'twitter:title', seo.title);
   page = setMeta(page, 'name', 'twitter:description', seo.description);
+  page = setMeta(page, 'property', 'og:image', SITE + seo.image.path);
+  page = setMeta(page, 'property', 'og:image:alt', seo.image.alt);
+  page = setMeta(page, 'name', 'twitter:image', SITE + seo.image.path);
   page = setMeta(page, 'property', 'og:type', seo.article ? 'article' : 'website');
   if (seo.article) {
     // Artículo de /insights: fechas Open Graph junto a og:type.

@@ -78,7 +78,7 @@
       "stack": ["SLA", "Monitoring", "Continuity", "Support", "ITSM"]
     },
     "software": {
-      "name": "Software solutions",
+      "name": "Custom software",
       "tagline": "Custom software development under quality, scalability and maintainability standards.",
       "desc": "Generic tools force the business to bend to their shape. We build custom software that fits your operation exactly: maintainable, scalable and ready to grow.",
       "bullets": [
