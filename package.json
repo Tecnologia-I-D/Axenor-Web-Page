@@ -16,7 +16,7 @@
     "i18next-resources-to-backend": "^1.2.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-i18next": "^17.0.8",
+    "react-i18next": "^18.0.3",
     "react-router-dom": "^7.18.8",
     "three": "^0.180.0",
     "zustand": "^5.0.0"
