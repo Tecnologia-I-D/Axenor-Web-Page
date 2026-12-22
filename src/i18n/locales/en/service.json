@@ -1,0 +1,183 @@
+{
+  "labels": {
+    "breadcrumb": "Breadcrumb",
+    "cta": "Tell us your challenge",
+    "problems": "When it makes sense",
+    "deliverables": "What we do",
+    "stack": "What we work with",
+    "case": "A real case",
+    "viewCase": "View the case",
+    "faq": "Frequently asked questions",
+    "more": "Other services"
+  },
+  "items": {
+    "cybersecurity": {
+      "meta": {
+        "title": "Cybersecurity services for companies in Colombia",
+        "description": "Vulnerability management, monitoring and incident response for companies in Colombia and abroad. We assess, fix and measure risk with you."
+      },
+      "title": "Cybersecurity you operate, not just install",
+      "lead": "We find what is exposed, fix it with you and keep watching so it does not come back.",
+      "imageAlt": "Graphite and glass frames, one inside another, protect an orange cube at the center.",
+      "problems": [
+        "Nobody knows for sure what is exposed to the internet.",
+        "A client or an audit asks for proof of your security.",
+        "Logins are shared and backups have never been tested."
+      ],
+      "faq": [
+        {
+          "q": "Where should a company start if it has never reviewed its security?",
+          "a": "By knowing what it has to protect: devices, accounts, data and vendors. Then come four measures that cut a lot of risk with little effort: two-step verification, up-to-date software, least-privilege access and tested backups. On that base, a vulnerability assessment shows what to fix first. The [NIST guide for small businesses](https://csrc.nist.gov/pubs/sp/1300/final) is a good starting point."
+        },
+        {
+          "q": "What is the difference between a vulnerability assessment and a penetration test?",
+          "a": "The assessment looks for known weaknesses and delivers a prioritized list; it is worth repeating often. The penetration test tries to exploit those weaknesses, with authorization and a defined scope, to confirm how far an attacker could get. The first gives coverage and the second gives depth. Both are described in [NIST SP 800-115](https://csrc.nist.gov/pubs/sp/800/115/final)."
+        },
+        {
+          "q": "What should we do if we have already had an incident?",
+          "a": "Contain it without destroying evidence: isolate affected devices, keep the logs, change credentials and check backups before restoring. If personal data was involved, in Colombia the incident must be reported to the SIC, the data protection authority, no later than 15 business days after detection, according to its [incident management guide](https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Then fix the cause, not just the symptom."
+        }
+      ]
+    },
+    "software": {
+      "meta": {
+        "title": "Custom software development in Colombia",
+        "description": "We design, build and run custom software for companies in Colombia and abroad: web, mobile and integrations, from first sketch to production."
+      },
+      "title": "Software that fits your operation, not the other way around",
+      "lead": "First we learn how you work. Then we build only what moves the result.",
+      "imageAlt": "Five panels float one above another and an orange module slides into the middle one.",
+      "problems": [
+        "Your operation lives in spreadsheets only one person understands.",
+        "You pay for several tools that do not talk to each other.",
+        "The current system holds back what you want to sell."
+      ],
+      "faq": [
+        {
+          "q": "When does custom software make sense, and when an off-the-shelf tool?",
+          "a": "An off-the-shelf tool makes sense when the process is common, such as payroll, accounting or email. Custom software is justified when that process is what sets your business apart, or when you already spend more time adapting to the tool than using it. It is the [utility versus strategic](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) distinction described by Martin Fowler. If something existing solves your problem, we will tell you."
+        },
+        {
+          "q": "Who owns the code at the end?",
+          "a": "It depends on the contract. It defines, before starting, what becomes yours, from when, and which pre-existing or open source components keep their own license. In Colombia, the transfer of economic rights [must be made in writing](https://www.derechodeautor.gov.co/sites/default/files/2024-04/Concepto%20Rad.%2016628%20Abr%202024.pdf). Also ask for access to the repository, the documentation and the credentials."
+        },
+        {
+          "q": "Who maintains it after it goes live?",
+          "a": "That is agreed from the start. Your team can do it, with documentation and support during handover, or we can keep running it under a support service. All software in use needs security updates, backups, monitoring and adjustments, so it is best to budget for it from the beginning."
+        }
+      ]
+    },
+    "ai": {
+      "meta": {
+        "title": "AI implementation for companies",
+        "description": "We implement AI inside your operation: assistants, agents and RAG over your own sources, measured against an agreed business goal."
+      },
+      "title": "AI that goes from pilot to production",
+      "lead": "We put it where your team already works and measure it against a goal agreed at the start.",
+      "imageAlt": "Many data lines enter a cube of modules and leave as a single orange line toward a small cube.",
+      "problems": [
+        "You ran a pilot people liked, but nobody uses it.",
+        "Your team loses hours looking for information that already exists.",
+        "People already use AI, with no rules on what data can be shared."
+      ],
+      "faq": [
+        {
+          "q": "Why do so many AI pilots never reach production?",
+          "a": "It is usually what surrounds the model. [Gartner pointed to four causes](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025): poor data quality, inadequate risk controls, escalating costs and unclear business value. That is why it helps to start with one specific task, with a baseline and a measurable goal, and to test it with real data and users before expanding."
+        },
+        {
+          "q": "Is our data used to train third-party models?",
+          "a": "It depends on the provider and the plan. In their business services, [OpenAI](https://openai.com/enterprise-privacy/), [Google Cloud](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) and [Amazon Bedrock](https://aws.amazon.com/bedrock/faqs/) state that they do not train their models on customer data by default. Free or personal versions may follow different rules. Before choosing, we review the contract, the region, retention and which data is sent."
+        },
+        {
+          "q": "How do you keep AI from making up answers?",
+          "a": "The risk does not disappear completely, but it can be controlled. The system answers from your documents and shows the source, says when it does not have enough information, and is evaluated with real questions before and after launch. Sensitive decisions are reviewed by a person. NIST calls this “confabulation” and lists it among the [risks of generative AI](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)."
+        }
+      ]
+    },
+    "cloud": {
+      "meta": {
+        "title": "Cloud migration and services in Colombia",
+        "description": "Architecture, migration and optimization on Google Cloud, AWS and Azure for companies in Colombia and abroad, with security and costs under control."
+      },
+      "title": "The cloud, with architecture and costs under control",
+      "lead": "We migrate in stages, with a way back and a bill you can understand.",
+      "imageAlt": "An orange module climbs a rail from a graphite platform to a glass one.",
+      "problems": [
+        "Your servers are about to reach the end of their life.",
+        "The cloud bill keeps growing and nobody can explain why.",
+        "An application stayed in a test environment and now has users."
+      ],
+      "faq": [
+        {
+          "q": "How long does a cloud migration take?",
+          "a": "It depends on how many systems there are, how they depend on each other and how long they can stop. A small application may take weeks; a group of systems, several months. The prudent way is to move in phases, as AWS proposes: [assess, mobilize and migrate](https://docs.aws.amazon.com/wellarchitected/latest/migration-lens/definitions.html), with a pilot first and a plan to roll back."
+        },
+        {
+          "q": "How do you keep the cloud bill from spiraling?",
+          "a": "With visibility from day one: budgets and alerts, an owner for each resource, switching off what is not used, right-sizing and a monthly review. It is the FinOps cycle: [inform, optimize and operate](https://www.finops.org/framework/phases/), continuously."
+        },
+        {
+          "q": "Can we keep part of it on our own servers?",
+          "a": "Yes. It is a [hybrid model](https://csrc.nist.gov/pubs/sp/800/145/final): some workloads stay on your equipment and others go to the cloud, connected to each other. It makes sense when you have recent equipment, applications that need an immediate response or data that must stay on your premises. The connection, access and backups need care on both sides."
+        }
+      ]
+    },
+    "infrastructure": {
+      "meta": {
+        "title": "IT infrastructure services in Bogotá",
+        "description": "Networks, servers, backup and high availability for companies in Bogotá: design, installation and management with clear documentation."
+      },
+      "title": "Infrastructure that holds up in real operation",
+      "lead": "Networks, servers and backup designed for your scale, your budget and your team.",
+      "imageAlt": "Model of a data center with eight equipment towers connected by orange lines.",
+      "problems": [
+        "The network grew without diagrams and every change is scary.",
+        "If one server fails, the company stops.",
+        "There are backups, but nobody has tried to restore them."
+      ],
+      "faq": [
+        {
+          "q": "Own servers, cloud or a hybrid model?",
+          "a": "Own servers make sense when usage is stable, the response must be immediate or the data cannot leave. The cloud makes sense when demand varies or nobody can manage equipment. The hybrid model combines both. A fair comparison adds power, spare parts, licenses and administration hours, not just the purchase price."
+        },
+        {
+          "q": "How often should backups be tested?",
+          "a": "Regularly, and by really restoring them: a backup that has never been restored is no guarantee. CISA recommends encrypted, offline backups that are [tested regularly](https://www.cisa.gov/stopransomware/ransomware-guide), and the [3-2-1](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) rule: three copies, on two different media, with one off site. As a starting point, we suggest restoring critical data every three months and after every major change."
+        },
+        {
+          "q": "Can you manage the infrastructure we already have?",
+          "a": "Yes. It starts with an inventory and an assessment: what there is, what state it is in, what depends on what and which risks are urgent. With that we agree on what is managed, in which hours, with which response times and what should be renewed. You do not need to replace everything to begin."
+        }
+      ]
+    },
+    "critical": {
+      "meta": {
+        "title": "Critical systems support and operation with SLA",
+        "description": "Operation, monitoring and continuity of critical systems for companies in Colombia and abroad, with service agreements that are measured and met."
+      },
+      "title": "For the systems that cannot stop",
+      "lead": "We watch them, run them and answer with service agreements that are measured.",
+      "imageAlt": "Two identical connected cylindrical machines: one running with an orange ring and one on standby.",
+      "problems": [
+        "You learn about outages because a customer calls.",
+        "The system depends on one person answering the phone.",
+        "There is no written plan for the day it fails."
+      ],
+      "faq": [
+        {
+          "q": "What makes a system critical?",
+          "a": "That its failure stops the operation, causes losses, breaches an obligation or puts someone at risk. It is determined with an impact analysis, which defines how long it can be down (RTO) and how much data can be lost (RPO). The method is in the [NIST SP 800-34 contingency guide](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)."
+        },
+        {
+          "q": "What should a service level agreement (SLA) include?",
+          "a": "What is measured, how it is measured and what happens if it is not met. At a minimum: availability, coverage hours, response and resolution times by severity, contact channels, maintenance windows, exclusions and reports. As [Google](https://sre.google/sre-book/service-level-objectives/) explains, if there is no consequence for missing it, it is an objective, not an agreement."
+        },
+        {
+          "q": "What happens if something fails in the middle of the night?",
+          "a": "It depends on the agreed coverage. With extended coverage, monitoring raises an alert, a person [on call](https://sre.google/sre-book/being-on-call/) handles it with a written procedure and escalates it if needed. Without it, it is handled at the start of the next working period. That is why coverage is defined for each system according to its impact."
+        }
+      ]
+    }
+  }
+}

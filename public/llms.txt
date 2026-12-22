@@ -16,6 +16,14 @@ Sitio oficial / Official site: [español](https://web.axenorcorporations.com) ·
 - Servicios críticos / Critical services: Operación y soporte de sistemas de misión crítica con continuidad de negocio y cumplimiento de SLA. / Operation and support of mission-critical systems with business continuity and SLA compliance.
 - Solución de software / Software solutions: Desarrollo de software a la medida bajo estándares de calidad, escalabilidad y mantenibilidad. / Custom software development under quality, scalability and maintainability standards.
 
+### Página de cada servicio / Service pages
+- [Inteligencia Artificial](https://web.axenorcorporations.com/servicios/inteligencia-artificial) · [Artificial Intelligence](https://web.axenorcorporations.com/en/services/artificial-intelligence)
+- [Ciberseguridad](https://web.axenorcorporations.com/servicios/ciberseguridad) · [Cybersecurity](https://web.axenorcorporations.com/en/services/cybersecurity)
+- [Infraestructura](https://web.axenorcorporations.com/servicios/infraestructura) · [Infrastructure](https://web.axenorcorporations.com/en/services/infrastructure)
+- [Cloud](https://web.axenorcorporations.com/servicios/cloud) · [Cloud](https://web.axenorcorporations.com/en/services/cloud)
+- [Servicios críticos](https://web.axenorcorporations.com/servicios/servicios-criticos) · [Critical services](https://web.axenorcorporations.com/en/services/critical-services)
+- [Software a la medida](https://web.axenorcorporations.com/servicios/software-a-la-medida) · [Custom software](https://web.axenorcorporations.com/en/services/custom-software)
+
 ## Casos / Case studies
 - Faro (software a la medida con IA / custom software with AI): plataforma diseñada, construida y operada por Axenor para un programa de aceleración empresarial de 85 empresas: diagnóstico de 147 preguntas, 9 lienzos estratégicos, asesor de IA con 6 modos, mentorías y consola del programa. / Platform designed, built and run by Axenor for an 85-company business acceleration program. [Español](https://web.axenorcorporations.com/casos/faro) · [English](https://web.axenorcorporations.com/en/cases/faro)
 - Autodiagnóstico para emprendedores (cloud y ciberseguridad / cloud and cybersecurity): aplicación de un tercero que Axenor llevó a producción en Google Cloud, aseguró (mínimo privilegio, copias de seguridad, secretos administrados) y operó durante su campaña: 329 registros y 191 diagnósticos completos. / A third-party app Axenor took to production on Google Cloud, secured and ran for its campaign: 329 sign-ups and 191 completed assessments. [Español](https://web.axenorcorporations.com/casos/autodiagnostico-emprendedores) · [English](https://web.axenorcorporations.com/en/cases/entrepreneur-self-assessment)

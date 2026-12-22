@@ -7,6 +7,7 @@ import { PAGES, type PageId } from './lib/routes';
 // Cada página es un chunk independiente (code-splitting por ruta).
 const Home = lazy(() => import('./pages/Home'));
 const Services = lazy(() => import('./pages/Services'));
+const Service = lazy(() => import('./pages/Service'));
 const Cases = lazy(() => import('./pages/Cases'));
 const CaseFaro = lazy(() => import('./pages/CaseFaro'));
 const CaseHosting = lazy(() => import('./pages/CaseHosting'));
@@ -37,6 +38,8 @@ const PAGE_COMPONENTS: Record<PageId, ComponentType> = {
   privacy: PrivacyPolicy,
   terms: TermsAndConditions,
   insights: Insights,
+  // Todos los servicios montan el mismo componente; el servicio sale de la URL.
+  service: Service,
   // Todos los artículos montan el mismo componente; el artículo sale de la URL.
   article: InsightArticle,
 };

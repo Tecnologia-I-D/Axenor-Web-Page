@@ -1,0 +1,183 @@
+{
+  "labels": {
+    "breadcrumb": "Ruta de navegación",
+    "cta": "Cuéntanos tu reto",
+    "problems": "Cuándo tiene sentido",
+    "deliverables": "Qué hacemos",
+    "stack": "Con qué trabajamos",
+    "case": "Un caso real",
+    "viewCase": "Ver el caso",
+    "faq": "Preguntas frecuentes",
+    "more": "Otros servicios"
+  },
+  "items": {
+    "cybersecurity": {
+      "meta": {
+        "title": "Ciberseguridad para empresas en Bogotá",
+        "description": "Vulnerabilidades, monitoreo y respuesta a incidentes para empresas en Colombia. Diagnosticamos, corregimos y medimos el riesgo contigo."
+      },
+      "title": "Ciberseguridad que se opera, no que se instala",
+      "lead": "Encontramos lo que está expuesto, lo corregimos contigo y seguimos vigilando para que no vuelva.",
+      "imageAlt": "Marcos de grafito y vidrio, uno dentro de otro, protegen un cubo naranja en el centro.",
+      "problems": [
+        "Nadie sabe con certeza qué está expuesto a internet.",
+        "Un cliente o una auditoría pide pruebas de tu seguridad.",
+        "Hay accesos compartidos y copias que nunca se han probado."
+      ],
+      "faq": [
+        {
+          "q": "¿Por dónde empieza una empresa que nunca ha revisado su seguridad?",
+          "a": "Por saber qué tiene que proteger: equipos, cuentas, datos y proveedores. Después vienen cuatro medidas que reducen mucho riesgo con poco esfuerzo: verificación en dos pasos, actualizaciones al día, permisos mínimos y copias de seguridad probadas. Con esa base, un diagnóstico de vulnerabilidades indica qué corregir primero. La [guía del NIST para empresas pequeñas](https://csrc.nist.gov/pubs/sp/1300/final) es un buen punto de partida."
+        },
+        {
+          "q": "¿Qué diferencia hay entre un análisis de vulnerabilidades y una prueba de penetración?",
+          "a": "El análisis busca fallas conocidas y entrega una lista priorizada; conviene repetirlo con frecuencia. La prueba de penetración intenta explotar esas fallas, con autorización y un alcance definido, para confirmar hasta dónde llegaría un atacante. El primero da cobertura y la segunda, profundidad. Ambos se describen en la [guía técnica SP 800-115 del NIST](https://csrc.nist.gov/pubs/sp/800/115/final)."
+        },
+        {
+          "q": "¿Qué hacer si ya tuvimos un incidente?",
+          "a": "Contenerlo sin borrar la evidencia: aislar los equipos afectados, conservar los registros, cambiar las credenciales y revisar las copias antes de restaurar. Si hubo datos personales, en Colombia el incidente se reporta a la SIC a más tardar dentro de los 15 días hábiles siguientes a su detección, según su [guía de gestión de incidentes](https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Después se corrige la causa, no solo el síntoma."
+        }
+      ]
+    },
+    "software": {
+      "meta": {
+        "title": "Desarrollo de software a la medida en Colombia",
+        "description": "Diseñamos, construimos y operamos software a la medida para empresas en Colombia: web, móvil e integraciones, del primer boceto a producción."
+      },
+      "title": "Software que se ajusta a tu operación, no al revés",
+      "lead": "Primero entendemos cómo trabajas. Después construimos solo lo que mueve el resultado.",
+      "imageAlt": "Cinco paneles flotan uno sobre otro y un módulo naranja encaja en el del medio.",
+      "problems": [
+        "Tu operación vive en hojas de cálculo que solo una persona entiende.",
+        "Pagas varias herramientas que no se hablan entre sí.",
+        "El sistema actual frena lo que quieres vender."
+      ],
+      "faq": [
+        {
+          "q": "¿Cuándo conviene software a la medida y cuándo una herramienta ya hecha?",
+          "a": "Una herramienta ya hecha conviene cuando el proceso es común, como la nómina, la contabilidad o el correo. El software a la medida se justifica cuando ese proceso es lo que diferencia a tu negocio, o cuando ya gastas más tiempo adaptándote a la herramienta que usándola. Es la distinción entre [utilidad y estrategia](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) que propone Martin Fowler. Si algo existente resuelve tu problema, te lo diremos."
+        },
+        {
+          "q": "¿De quién es el código al terminar?",
+          "a": "Depende del contrato. Ahí se define, antes de empezar, qué queda a tu nombre, desde cuándo y qué componentes previos o de código abierto conservan su propia licencia. En Colombia, la transferencia de los derechos patrimoniales [debe constar por escrito](https://www.derechodeautor.gov.co/sites/default/files/2024-04/Concepto%20Rad.%2016628%20Abr%202024.pdf). Pide además acceso al repositorio, a la documentación y a las credenciales."
+        },
+        {
+          "q": "¿Quién lo mantiene después de salir a producción?",
+          "a": "Se acuerda desde el principio. Puede hacerlo tu equipo, con documentación y acompañamiento en la entrega, o podemos seguir operándolo con un servicio de soporte. Todo software en uso necesita actualizaciones de seguridad, copias, monitoreo y ajustes, así que conviene incluirlo en el presupuesto desde el inicio."
+        }
+      ]
+    },
+    "ai": {
+      "meta": {
+        "title": "Implementación de inteligencia artificial para empresas",
+        "description": "Implementamos IA dentro de tu operación: asistentes, agentes y RAG sobre tus propias fuentes, medidos contra una meta de negocio acordada."
+      },
+      "title": "IA que pasa de piloto a producción",
+      "lead": "La ponemos donde ya trabaja tu equipo y la medimos contra una meta acordada desde el inicio.",
+      "imageAlt": "Muchas líneas de datos entran a un cubo de módulos y salen como una sola línea naranja hacia un cubo pequeño.",
+      "problems": [
+        "Hicieron un piloto que gustó, pero nadie lo usa.",
+        "Tu equipo pierde horas buscando información que ya existe.",
+        "Ya usan IA, sin reglas sobre qué datos se pueden compartir."
+      ],
+      "faq": [
+        {
+          "q": "¿Por qué tantos pilotos de IA no llegan a producción?",
+          "a": "Suele ser por lo que rodea al modelo. [Gartner señaló cuatro causas](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025): datos de mala calidad, controles de riesgo insuficientes, costos crecientes y un valor de negocio poco claro. Por eso conviene empezar por una tarea concreta, con una línea base y una meta medible, y probarla con datos y usuarios reales antes de ampliarla."
+        },
+        {
+          "q": "¿Se usan nuestros datos para entrenar modelos de terceros?",
+          "a": "Depende del proveedor y del plan. En sus servicios para empresas, [OpenAI](https://openai.com/enterprise-privacy/), [Google Cloud](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) y [Amazon Bedrock](https://aws.amazon.com/bedrock/faqs/) declaran que no entrenan sus modelos con los datos del cliente por defecto. En versiones gratuitas o personales las reglas pueden ser otras. Antes de elegir se revisan el contrato, la región, la retención y qué datos se envían."
+        },
+        {
+          "q": "¿Cómo se controla que la IA no invente respuestas?",
+          "a": "El riesgo no desaparece del todo, pero se controla. El sistema responde a partir de tus documentos y muestra la fuente, avisa cuando no tiene información suficiente y se evalúa con preguntas reales antes y después de publicarlo. Las decisiones delicadas las revisa una persona. El NIST llama a este fenómeno «confabulación» y lo incluye entre los [riesgos de la IA generativa](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)."
+        }
+      ]
+    },
+    "cloud": {
+      "meta": {
+        "title": "Migración y servicios cloud para empresas en Colombia",
+        "description": "Arquitectura, migración y optimización en Google Cloud, AWS y Azure para empresas en Colombia, con seguridad y costos bajo control."
+      },
+      "title": "La nube, con arquitectura y costos bajo control",
+      "lead": "Migramos por etapas, con un plan para volver atrás y una factura que se entiende.",
+      "imageAlt": "Un módulo naranja sube por un riel desde una plataforma de grafito hasta una de vidrio.",
+      "problems": [
+        "Tus servidores están por cumplir su vida útil.",
+        "La factura de nube crece y nadie sabe explicar por qué.",
+        "Una aplicación quedó en un entorno de prueba y ya tiene usuarios."
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto tarda una migración a la nube?",
+          "a": "Depende de cuántos sistemas haya, de cómo dependen entre sí y de cuánto tiempo pueden detenerse. Una aplicación pequeña puede tomar semanas; un conjunto de sistemas, varios meses. Lo prudente es avanzar por fases, como propone AWS: [evaluar, preparar y migrar](https://docs.aws.amazon.com/wellarchitected/latest/migration-lens/definitions.html), con un piloto primero y un plan para volver atrás."
+        },
+        {
+          "q": "¿Cómo se evita que la factura de nube se dispare?",
+          "a": "Con visibilidad desde el primer día: presupuestos y alertas, un responsable por recurso, apagar lo que no se usa, ajustar los tamaños y revisar el gasto cada mes. Es el ciclo de FinOps: [informar, optimizar y operar](https://www.finops.org/framework/phases/), de forma continua."
+        },
+        {
+          "q": "¿Podemos dejar una parte en nuestros servidores?",
+          "a": "Sí. Es un [modelo híbrido](https://csrc.nist.gov/pubs/sp/800/145/final): algunas cargas siguen en tus equipos y otras van a la nube, conectadas entre sí. Conviene cuando hay equipos recientes, aplicaciones que necesitan respuesta inmediata o datos que deben quedarse en tus instalaciones. Exige cuidar la conexión, los accesos y las copias en ambos lados."
+        }
+      ]
+    },
+    "infrastructure": {
+      "meta": {
+        "title": "Infraestructura tecnológica para empresas en Bogotá",
+        "description": "Redes, servidores, respaldo y alta disponibilidad para empresas en Bogotá: diseño, montaje y administración con documentación clara."
+      },
+      "title": "Infraestructura que aguanta la operación real",
+      "lead": "Redes, servidores y respaldo diseñados para tu escala, tu presupuesto y tu equipo.",
+      "imageAlt": "Maqueta de un centro de datos con ocho torres de equipos conectadas por líneas naranjas.",
+      "problems": [
+        "La red creció sin planos y cada cambio da miedo.",
+        "Si un servidor falla, la empresa se detiene.",
+        "Hay copias de seguridad, pero nadie ha intentado restaurarlas."
+      ],
+      "faq": [
+        {
+          "q": "¿Servidores propios, nube o un modelo híbrido?",
+          "a": "Los servidores propios convienen cuando el uso es estable, la respuesta debe ser inmediata o los datos no pueden salir. La nube, cuando la demanda varía o no hay quien administre equipos. El modelo híbrido combina ambos. Para comparar bien hay que sumar energía, repuestos, licencias y horas de administración, no solo el precio de compra."
+        },
+        {
+          "q": "¿Cada cuánto se deben probar las copias de seguridad?",
+          "a": "Con regularidad, y restaurando de verdad: una copia que nunca se ha restaurado no es una garantía. La CISA recomienda copias cifradas y fuera de línea, [probadas periódicamente](https://www.cisa.gov/stopransomware/ransomware-guide), y la regla [3-2-1](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf): tres copias, en dos medios distintos y una fuera de la sede. Como punto de partida, sugerimos restaurar lo crítico cada tres meses y después de cada cambio grande."
+        },
+        {
+          "q": "¿Pueden administrar la infraestructura que ya tenemos?",
+          "a": "Sí. Se empieza con un inventario y un diagnóstico: qué hay, en qué estado está, qué depende de qué y qué riesgos son urgentes. Con eso se acuerda qué se administra, en qué horario, con qué tiempos de respuesta y qué conviene renovar. No hace falta cambiarlo todo para empezar."
+        }
+      ]
+    },
+    "critical": {
+      "meta": {
+        "title": "Soporte y operación de sistemas críticos con SLA",
+        "description": "Operación, monitoreo y continuidad de sistemas críticos para empresas en Colombia, con acuerdos de servicio que se miden y se cumplen."
+      },
+      "title": "Para los sistemas que no pueden detenerse",
+      "lead": "Los vigilamos, los operamos y respondemos con acuerdos de servicio que se miden.",
+      "imageAlt": "Dos máquinas cilíndricas iguales y conectadas: una encendida con un anillo naranja y otra de respaldo.",
+      "problems": [
+        "Te enteras de las caídas porque llama un cliente.",
+        "El sistema depende de que una sola persona conteste el teléfono.",
+        "No hay un plan escrito para el día en que falle."
+      ],
+      "faq": [
+        {
+          "q": "¿Qué hace que un sistema sea crítico?",
+          "a": "Que su caída detenga la operación, cause pérdidas, incumpla una obligación o ponga en riesgo a alguien. Se determina con un análisis de impacto, que define cuánto tiempo puede estar fuera de servicio (RTO) y cuántos datos se pueden perder (RPO). El método está en la [guía de contingencia SP 800-34 del NIST](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)."
+        },
+        {
+          "q": "¿Qué debe incluir un acuerdo de nivel de servicio (SLA)?",
+          "a": "Qué se mide, cómo se mide y qué pasa si no se cumple. Como mínimo: disponibilidad, horario de cobertura, tiempos de respuesta y de solución según la gravedad, canales de contacto, ventanas de mantenimiento, exclusiones e informes. Como explica [Google](https://sre.google/sre-book/service-level-objectives/), si no hay consecuencia por incumplir, es un objetivo y no un acuerdo."
+        },
+        {
+          "q": "¿Qué pasa si algo falla de madrugada?",
+          "a": "Depende de la cobertura acordada. Con cobertura extendida, el monitoreo genera una alerta, una persona [de guardia](https://sre.google/sre-book/being-on-call/) la atiende con un procedimiento escrito y la escala si hace falta. Sin ella, se atiende al inicio del siguiente horario. Por eso la cobertura se define para cada sistema según su impacto."
+        }
+      ]
+    }
+  }
+}

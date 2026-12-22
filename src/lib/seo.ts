@@ -38,7 +38,7 @@ interface PageMeta {
   bare?: boolean;
 }
 
-const META: Record<Exclude<PageId, 'article'>, PageMeta> = {
+const META: Record<Exclude<PageId, 'article' | 'service'>, PageMeta> = {
   home: { ns: 'home', bare: true },
   services: { ns: 'services' },
   how: { ns: 'how' },
@@ -56,7 +56,10 @@ const META: Record<Exclude<PageId, 'article'>, PageMeta> = {
 
 /** Los artículos comparten namespace: sus textos SEO van en insights.json, bajo articles.<id>. */
 function pageMeta(page: Page): PageMeta {
-  return page.id === 'article' ? { ns: 'insights', key: `articles.${page.article.id}` } : META[page.id];
+  if (page.id === 'article') return { ns: 'insights', key: `articles.${page.article.id}` };
+  // Los servicios también: service.json, bajo items.<clave>.
+  if (page.id === 'service') return { ns: 'service', key: `items.${page.service}` };
+  return META[page.id];
 }
 
 export function ogLocale(lng: Language): string {

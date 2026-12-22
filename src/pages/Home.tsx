@@ -5,7 +5,8 @@ import SectionHeading from '../components/ui/SectionHeading';
 import ServiceCard from '../components/ui/ServiceCard';
 import CTABanner from '../components/ui/CTABanner';
 import { SERVICE_ICONS } from '../components/ui/ServiceIcons';
-import { SERVICE_ANCHORS, SERVICE_KEYS } from '../data/services';
+import { SERVICE_KEYS } from '../data/services';
+import { servicePath } from '../lib/routes';
 import { useReveal } from '../hooks/useReveal';
 import ClientsMarquee from '../components/ui/ClientsMarquee';
 
@@ -21,7 +22,7 @@ export default function Home() {
     <>
       <Hero />
 
-      {/* Resumen de servicios: tarjetas que enlazan al detalle en /servicios */}
+      {/* Resumen de servicios: tarjetas que enlazan a la página de cada servicio */}
       <section id="servicios" className="relative scroll-mt-16 bg-surface py-24">
         <div className="mx-auto max-w-6xl px-6">
           <SectionHeading
@@ -39,7 +40,7 @@ export default function Home() {
                   description={t(`services:items.${key}.tagline`)}
                   visible={services.visible}
                   delay={index * 120}
-                  to={`/servicios#${SERVICE_ANCHORS[key]}`}
+                  to={servicePath(key, 'es')}
                   cta={t('home:services.viewDetail')}
                 />
               );

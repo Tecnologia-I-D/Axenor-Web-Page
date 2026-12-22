@@ -198,7 +198,7 @@ export default function CaseHosting() {
               {t('cta.primary')}
             </Link>
             <Link
-              to="/servicios#cloud"
+              to="/servicios/cloud"
               className="rounded-md border-2 border-paper/30 px-8 py-3 font-semibold text-paper transition hover:border-accent hover:text-accent-on-dark"
             >
               {t('cta.secondary')}

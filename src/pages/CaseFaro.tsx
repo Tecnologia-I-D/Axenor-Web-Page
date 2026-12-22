@@ -233,7 +233,7 @@ export default function CaseFaro() {
               {t('case.cta.primary')}
             </Link>
             <Link
-              to="/servicios#solucion-software"
+              to="/servicios/software-a-la-medida"
               className="rounded-md border-2 border-paper/30 px-8 py-3 font-semibold text-paper transition hover:border-accent hover:text-accent-on-dark"
             >
               {t('case.cta.secondary')}

@@ -1,3 +1,4 @@
+import type { ServiceKey } from '../data/services';
 import { DEFAULT_LANGUAGE, LANGUAGES, type Language } from '../i18n/config';
 
 /**
@@ -71,12 +72,38 @@ const ARTICLE_PAGES = ARTICLES.map((article) => ({
   paths: { es: articlePath(article, 'es'), en: articlePath(article, 'en') },
 }));
 
+/**
+ * Slug de cada servicio en cada idioma. La página vive en /servicios/<slug> y
+ * /en/services/<slug>; sus textos, en service.json (items.<clave>). Al cambiar
+ * uno: public/sitemap.xml, llms.txt, index.html (JSON-LD) y _redirects.
+ */
+const SERVICE_SLUGS: Record<ServiceKey, Record<Language, string>> = {
+  ai: { es: 'inteligencia-artificial', en: 'artificial-intelligence' },
+  cybersecurity: { es: 'ciberseguridad', en: 'cybersecurity' },
+  infrastructure: { es: 'infraestructura', en: 'infrastructure' },
+  cloud: { es: 'cloud', en: 'cloud' },
+  critical: { es: 'servicios-criticos', en: 'critical-services' },
+  software: { es: 'software-a-la-medida', en: 'custom-software' },
+};
+
+/** URL de un servicio en `lng`: /servicios/<slug> o /en/services/<slug>. */
+export function servicePath(service: ServiceKey, lng: Language): string {
+  return `${lng === 'en' ? '/en/services' : '/servicios'}/${SERVICE_SLUGS[service][lng]}`;
+}
+
+const SERVICE_PAGES = (Object.keys(SERVICE_SLUGS) as ServiceKey[]).map((service) => ({
+  id: 'service' as const,
+  service,
+  paths: { es: servicePath(service, 'es'), en: servicePath(service, 'en') },
+}));
+
+export type ServicePage = (typeof SERVICE_PAGES)[number];
 export type ArticlePage = (typeof ARTICLE_PAGES)[number];
-export type Page = (typeof SITE_PAGES)[number] | ArticlePage;
+export type Page = (typeof SITE_PAGES)[number] | ServicePage | ArticlePage;
 export type PageId = Page['id'];
 
-/** Todas las páginas: las del sitio y un artículo por entrada de ARTICLES. */
-export const PAGES: readonly Page[] = [...SITE_PAGES, ...ARTICLE_PAGES];
+/** Todas las páginas: las del sitio, una por servicio y un artículo por entrada de ARTICLES. */
+export const PAGES: readonly Page[] = [...SITE_PAGES, ...SERVICE_PAGES, ...ARTICLE_PAGES];
 
 const EN_PREFIX = '/en';
 
@@ -99,6 +126,12 @@ export function findPage(pathname: string): Page | undefined {
 export function findArticle(pathname: string): Article | undefined {
   const page = findPage(pathname);
   return page?.id === 'article' ? page.article : undefined;
+}
+
+/** Servicio de una URL de /servicios/<slug> (en cualquier idioma). */
+export function findService(pathname: string): ServiceKey | undefined {
+  const page = findPage(pathname);
+  return page?.id === 'service' ? page.service : undefined;
 }
 
 /**
