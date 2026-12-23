@@ -4,7 +4,7 @@ import { CLIENTS, type Client } from '../../data/clients';
 /**
  * Cuántas veces se repite la lista dentro de cada mitad de la pista. Cada
  * mitad debe ser más ancha que la pantalla para que el bucle no deje huecos:
- * con 3 logos, 3 repeticiones dan ~2.600 px por mitad (cubre monitores de
+ * con 4 logos, 3 repeticiones dan ~3.500 px por mitad (cubre monitores de
  * 2560 px). Si cambia, ajustar --animate-marquee en index.css.
  */
 const REPEAT_PER_HALF = 3;
@@ -31,9 +31,10 @@ const STATIC_HIDDEN = 'motion-reduce:hidden group-has-[:focus-visible]:hidden';
  * al pasar el ratón. Con prefers-reduced-motion, o al navegar con teclado por
  * los logos, se queda quieto en una fila centrada.
  *
- * Cada logo se pinta como silueta (mask-image) con el color paper de la
- * paleta, para que todos se lean igual sobre el fondo oscuro sea cual sea su
- * color original. Solo la primera copia de la lista es accesible: las
+ * Cada logo es una imagen pasada a blanco con un filtro (brightness + invert),
+ * para que todos se lean igual sobre el fondo oscuro sea cual sea su color
+ * original. No se usa mask-image con color de fondo: el modo oscuro forzado de
+ * algunos navegadores móviles oscurece ese fondo y los logos desaparecen. Solo la primera copia de la lista es accesible: las
  * repeticiones del bucle van con aria-hidden y fuera del orden de tabulación.
  */
 export default function ClientsMarquee() {
@@ -56,7 +57,6 @@ export default function ClientsMarquee() {
         <ul className={`flex w-max items-center animate-marquee group-hover:[animation-play-state:paused] ${STATIC_TRACK}`}>
           {TRACK.map(({ client, copy }) => {
             const isCopy = copy > 0;
-            const src = `url(${client.logo})`;
             return (
               <li
                 key={`${client.key}-${copy}`}
@@ -71,18 +71,15 @@ export default function ClientsMarquee() {
                   aria-label={`${client.name} ${t('clients.newTab')}`}
                   className="group/logo block rounded-md p-2"
                 >
-                  <span
+                  <img
+                    src={client.logo}
+                    alt=""
                     aria-hidden="true"
-                    className="block bg-paper/70 transition-colors [mask-position:center] [mask-repeat:no-repeat] [mask-size:contain] group-hover/logo:bg-paper"
-                    style={{
-                      width: Math.round(client.height * client.aspect),
-                      height: client.height,
-                      maskImage: src,
-                      WebkitMaskImage: src,
-                      WebkitMaskSize: 'contain',
-                      WebkitMaskRepeat: 'no-repeat',
-                      WebkitMaskPosition: 'center',
-                    }}
+                    width={Math.round(client.height * client.aspect)}
+                    height={client.height}
+                    loading="lazy"
+                    decoding="async"
+                    className="block max-w-none object-contain opacity-70 transition-opacity [filter:brightness(0)_invert(1)] group-hover/logo:opacity-100"
                   />
                 </a>
               </li>

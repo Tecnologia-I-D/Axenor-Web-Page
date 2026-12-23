@@ -25,6 +25,8 @@ export const CONTACT = {
 export const COMPANY_LINKEDIN =
   'https://www.linkedin.com/company/axenorcorporations/';
 
+export const COMPANY_INSTAGRAM = 'https://www.instagram.com/axenorcorp/';
+
 export interface TeamMember {
   name: string;
   initials: string;

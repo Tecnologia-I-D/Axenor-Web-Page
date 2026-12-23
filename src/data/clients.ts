@@ -36,6 +36,14 @@ export const CLIENTS = [
     aspect: 913 / 240,
     height: 32,
   },
+  {
+    key: 'bonillaGonzalez',
+    name: 'Bonilla González Abogados',
+    url: 'https://bonillagonzalezabogados.com/',
+    logo: '/clientes/bonilla-gonzalez-abogados.webp',
+    aspect: 737 / 118,
+    height: 34,
+  },
 ] as const;
 
 export type Client = (typeof CLIENTS)[number];

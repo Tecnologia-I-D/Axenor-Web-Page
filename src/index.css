@@ -43,7 +43,7 @@
   /* Carrusel de clientes (Home): la pista tiene dos mitades idénticas y se
      desplaza media pista para que el bucle no tenga salto. La duración va con
      el ancho de la mitad (ClientsMarquee REPEAT_PER_HALF): ~45 px/s. */
-  --animate-marquee: marquee 60s linear infinite;
+  --animate-marquee: marquee 80s linear infinite;
   @keyframes marquee {
     from {
       transform: translateX(0);

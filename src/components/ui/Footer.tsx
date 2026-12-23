@@ -1,8 +1,9 @@
 import { Link } from './LocalizedLink';
 import { useTranslation } from 'react-i18next';
+import InstagramIcon from './InstagramIcon';
 import LinkedInIcon from './LinkedInIcon';
 import Logo from './Logo';
-import { APPLY_ROUTE, COMPANY_LINKEDIN, CONTACT, NAV_ROUTES } from '../../data/company';
+import { APPLY_ROUTE, COMPANY_INSTAGRAM, COMPANY_LINKEDIN, CONTACT, NAV_ROUTES } from '../../data/company';
 import { usePrivacyStore } from '../../store/usePrivacyStore';
 import { trackContactClick } from '../../lib/tracking';
 
@@ -20,15 +21,26 @@ export default function Footer() {
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-paper/60">
             {t('footer.tagline')}
           </p>
-          <a
-            href={COMPANY_LINKEDIN}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-block text-paper/60 transition-colors hover:text-accent-on-dark"
-            aria-label="LinkedIn Axenor Corporations"
-          >
-            <LinkedInIcon className="h-5 w-5" />
-          </a>
+          <div className="mt-5 flex items-center gap-4">
+            <a
+              href={COMPANY_INSTAGRAM}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-paper/60 transition-colors hover:text-accent-on-dark"
+              aria-label="Instagram Axenor Corporations"
+            >
+              <InstagramIcon className="h-5 w-5" />
+            </a>
+            <a
+              href={COMPANY_LINKEDIN}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-paper/60 transition-colors hover:text-accent-on-dark"
+              aria-label="LinkedIn Axenor Corporations"
+            >
+              <LinkedInIcon className="h-5 w-5" />
+            </a>
+          </div>
         </div>
 
         <nav aria-label={t('footer.navTitle')}>
