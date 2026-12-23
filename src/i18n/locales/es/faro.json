@@ -169,11 +169,11 @@
         },
         "ai": {
           "title": "IA dentro de la nube del programa",
-          "text": "Modelo Gemini en Vertex AI, en la misma región que el resto de la infraestructura, con búsqueda semántica sobre pgvector."
+          "text": "Modelo de IA generativa en la misma nube y región que el resto de la infraestructura, con búsqueda semántica sobre una base de datos vectorial (RAG)."
         },
         "scale": {
           "title": "Escala automática",
-          "text": "Contenedores en Cloud Run que pasan de cero a diez instancias según la demanda, sin servidores que administrar."
+          "text": "Contenedores serverless que pasan de cero a diez instancias según la demanda, sin servidores que administrar."
         },
         "mobile": {
           "title": "Lista para el celular",

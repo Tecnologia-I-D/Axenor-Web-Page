@@ -169,11 +169,11 @@
         },
         "ai": {
           "title": "AI inside the program's cloud",
-          "text": "Gemini on Vertex AI, in the same region as the rest of the infrastructure, with semantic search on pgvector."
+          "text": "A generative AI model in the same cloud and region as the rest of the infrastructure, with semantic search on a vector database (RAG)."
         },
         "scale": {
           "title": "Automatic scaling",
-          "text": "Cloud Run containers that go from zero to ten instances on demand, with no servers to manage."
+          "text": "Serverless containers that go from zero to ten instances on demand, with no servers to manage."
         },
         "mobile": {
           "title": "Ready for mobile",

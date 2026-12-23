@@ -90,7 +90,7 @@ Plataforma diseñada y construida por Axenor para Aristo, que acompaña a labora
 URL: https://web.axenorcorporations.com/casos/aristo
 
 ### Autodiagnóstico para emprendedores: alojamiento y ciberseguridad
-Axenor no desarrolló esta aplicación: la llevó a producción, la aseguró y la operó. Era un test para fundadores hecho por un tercero sobre una plataforma de prototipado, con un QR ya impreso. Migración a Google Cloud (Cloud Run y Cloud SQL con PostgreSQL 17), redirección permanente del QR sin romper enlaces, dominio propio con TLS administrado, rol de base de datos de mínimo privilegio, copias automáticas y protección contra borrado, secretos en Secret Manager, tope de instancias y capacidad ajustada (de 50 a 8 conexiones, 160 sesiones simultáneas). Resultado: 329 registros y 191 diagnósticos completos, y cierre con respaldo completo verificado.
+Axenor no desarrolló esta aplicación: la llevó a producción, la aseguró y la operó. Era un test para fundadores hecho por un tercero sobre una plataforma de prototipado, con un QR ya impreso. Migración a la nube (contenedores serverless y base de datos administrada), redirección permanente del QR sin romper enlaces, dominio propio con TLS administrado, rol de base de datos de mínimo privilegio, copias automáticas y protección contra borrado, secretos en un gestor de secretos, tope de instancias y capacidad ajustada (de 50 a 8 conexiones, 160 sesiones simultáneas). Resultado: 329 registros y 191 diagnósticos completos, y cierre con respaldo completo verificado.
 URL: https://web.axenorcorporations.com/casos/autodiagnostico-emprendedores
 
 ## Cómo trabajamos
@@ -218,7 +218,7 @@ Platform designed and built by Axenor for Aristo, which guides clinical laborato
 URL: https://web.axenorcorporations.com/en/cases/aristo
 
 ### Self-assessment for entrepreneurs: hosting and cybersecurity
-Axenor did not build this app: it took it to production, secured it and ran it. It was a founder test built by a third party on a prototyping platform, with a QR code already printed. Migration to Google Cloud (Cloud Run and Cloud SQL with PostgreSQL 17), a permanent QR redirect without breaking links, a custom domain with managed TLS, a least-privilege database role, automatic backups and deletion protection, secrets in Secret Manager, an instance cap and tuned capacity (from 50 to 8 connections, 160 concurrent sessions). Result: 329 sign-ups and 191 completed assessments, and a shutdown with a complete verified backup.
+Axenor did not build this app: it took it to production, secured it and ran it. It was a founder test built by a third party on a prototyping platform, with a QR code already printed. Migration to the cloud (serverless containers and a managed database), a permanent QR redirect without breaking links, a custom domain with managed TLS, a least-privilege database role, automatic backups and deletion protection, secrets in a secrets manager, an instance cap and tuned capacity (from 50 to 8 connections, 160 concurrent sessions). Result: 329 sign-ups and 191 completed assessments, and a shutdown with a complete verified backup.
 URL: https://web.axenorcorporations.com/en/cases/entrepreneur-self-assessment
 
 ## How we work

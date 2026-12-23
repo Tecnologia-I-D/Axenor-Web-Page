@@ -73,15 +73,15 @@
           "text": "Redirección permanente que conserva enlaces y parámetros de campaña."
         },
         "domain": {
-          "title": "Dominio propio con TLS automático",
+          "title": "Dominio propio con certificado SSL/TLS automático",
           "text": "Certificado administrado y renovación sin intervención."
         },
         "run": {
-          "title": "Contenedor en Cloud Run",
+          "title": "Contenedor en una plataforma serverless",
           "text": "Sin servidores que mantener, máximo 4 instancias y 160 sesiones simultáneas."
         },
         "db": {
-          "title": "PostgreSQL 17 en Cloud SQL",
+          "title": "Base de datos administrada en la nube",
           "checks": [
             "Rol que solo puede consultar e insertar",
             "30 copias retenidas y un respaldo verificado",
@@ -90,7 +90,7 @@
         },
         "guards": {
           "title": "Guardas alrededor",
-          "text": "Credenciales en Secret Manager y un tope de instancias que contiene picos y abusos."
+          "text": "Credenciales en un gestor de secretos y un tope de instancias que contiene picos y abusos."
         }
       }
     }
@@ -105,7 +105,7 @@
       },
       "secrets": {
         "title": "Secretos fuera del código",
-        "text": "Las credenciales viven en Secret Manager y los archivos de entorno quedan excluidos del repositorio y de las imágenes."
+        "text": "Las credenciales viven en un gestor de secretos y los archivos de entorno quedan excluidos del repositorio y de las imágenes."
       },
       "backups": {
         "title": "Copias y protección contra borrado",

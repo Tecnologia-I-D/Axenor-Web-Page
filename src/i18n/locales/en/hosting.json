@@ -69,15 +69,15 @@
           "text": "Permanent redirect that keeps links and campaign parameters."
         },
         "domain": {
-          "title": "Custom domain with automatic TLS",
+          "title": "Custom domain with an automatic SSL/TLS certificate",
           "text": "Managed certificate with hands-off renewal."
         },
         "run": {
-          "title": "Container on Cloud Run",
+          "title": "Container on a serverless platform",
           "text": "No servers to maintain, 4 instances max and 160 concurrent sessions."
         },
         "db": {
-          "title": "PostgreSQL 17 on Cloud SQL",
+          "title": "Managed cloud database",
           "checks": [
             "Role that can only read and insert",
             "30 retained backups plus a verified one",
@@ -86,7 +86,7 @@
         },
         "guards": {
           "title": "Guards around it",
-          "text": "Credentials in Secret Manager and an instance cap that contains spikes and abuse."
+          "text": "Credentials in a secrets manager and an instance cap that contains spikes and abuse."
         }
       }
     }
@@ -101,7 +101,7 @@
       },
       "secrets": {
         "title": "Secrets out of the code",
-        "text": "Credentials live in Secret Manager and environment files are excluded from the repository and the images."
+        "text": "Credentials live in a secrets manager and environment files are excluded from the repository and the images."
       },
       "backups": {
         "title": "Backups and deletion protection",
