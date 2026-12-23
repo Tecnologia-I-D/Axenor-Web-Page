@@ -51,19 +51,6 @@ export const FARO_MODULES = [
   'console',
 ] as const;
 
-export const FARO_STACK = [
-  'Next.js',
-  'React 19',
-  'TypeScript',
-  'PostgreSQL',
-  'pgvector',
-  'Row-Level Security',
-  'Google Cloud Run',
-  'Vertex AI · Gemini',
-  'Cloud Storage',
-  'PWA + iOS',
-];
-
 export function faroScreen(key: FaroScreenKey) {
   return FARO_SCREENS.find((s) => s.key === key)!;
 }

@@ -149,17 +149,6 @@
       "Instrucciones para restaurar paso a paso"
     ]
   },
-  "stack": {
-    "title": "Stack",
-    "items": [
-      "Google Cloud Run",
-      "Cloud SQL · PostgreSQL 17",
-      "Secret Manager",
-      "Artifact Registry",
-      "Cloudflare DNS",
-      "TLS administrado"
-    ]
-  },
   "cta": {
     "title": "¿Tienes una aplicación que funciona pero no está lista para producción?",
     "text": "La alojamos, la aseguramos y la operamos, la hayamos construido nosotros o no.",

@@ -75,7 +75,6 @@
   "engineering": {
     "title": "The engineering behind the assessment",
     "subtitle": "The decisions that make a result nobody reviews by hand trustworthy.",
-    "stack": "Stack",
     "items": {
       "scoring": {
         "title": "Deterministic, tested scoring",
@@ -122,7 +121,7 @@
       },
       "secure": {
         "title": "Secure",
-        "text": "Our own audit before sales opened, fixes tested against the production image and a deployment guide for Google Cloud."
+        "text": "Our own audit before sales opened, fixes tested against the production image and a cloud deployment guide."
       }
     }
   },
@@ -135,7 +134,7 @@
       "AI grounded in documents",
       "Sensitive data and consent",
       "Two-language product",
-      "Deployment on Google Cloud"
+      "Cloud deployment"
     ]
   },
   "cta": {

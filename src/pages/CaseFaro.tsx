@@ -4,7 +4,7 @@ import CaseSchema from '../components/seo/CaseSchema';
 import SectionHeading from '../components/ui/SectionHeading';
 import RoleTour from '../components/faro/RoleTour';
 import { ScreenShot } from '../components/faro/ScreenStage';
-import { FARO_METRICS, FARO_MODULES, FARO_STACK } from '../data/faro';
+import { FARO_METRICS, FARO_MODULES } from '../data/faro';
 import { APPLY_ROUTE } from '../data/company';
 
 const FACT_KEYS = ['type', 'scope', 'status'] as const;
@@ -136,21 +136,6 @@ export default function CaseFaro() {
                 </p>
               </article>
             ))}
-          </div>
-          <div className="mt-12 text-center">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-carbon-soft/75">
-              {t('case.engineering.stack')}
-            </h3>
-            <ul className="mt-4 flex flex-wrap justify-center gap-2">
-              {FARO_STACK.map((tech) => (
-                <li
-                  key={tech}
-                  className="rounded-full border border-carbon/15 bg-paper px-3 py-1 text-xs font-semibold uppercase tracking-wide text-carbon-soft"
-                >
-                  {tech}
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </section>

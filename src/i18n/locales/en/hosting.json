@@ -145,17 +145,6 @@
       "Step-by-step restore instructions"
     ]
   },
-  "stack": {
-    "title": "Stack",
-    "items": [
-      "Google Cloud Run",
-      "Cloud SQL · PostgreSQL 17",
-      "Secret Manager",
-      "Artifact Registry",
-      "Cloudflare DNS",
-      "Managed TLS"
-    ]
-  },
   "cta": {
     "title": "Do you have an app that works but is not ready for production?",
     "text": "We host it, secure it and run it, whether we built it or not.",

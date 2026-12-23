@@ -75,7 +75,6 @@
   "engineering": {
     "title": "Ingeniería detrás del diagnóstico",
     "subtitle": "Las decisiones que hacen confiable un resultado que nadie revisa a mano.",
-    "stack": "Stack",
     "items": {
       "scoring": {
         "title": "Puntuación determinista y probada",
@@ -122,7 +121,7 @@
       },
       "secure": {
         "title": "Asegurar",
-        "text": "Auditoría propia antes de abrir la venta, correcciones probadas contra la imagen de producción y guía de despliegue en Google Cloud."
+        "text": "Auditoría propia antes de abrir la venta, correcciones probadas contra la imagen de producción y guía de despliegue en la nube."
       }
     }
   },
@@ -135,7 +134,7 @@
       "IA fundamentada en documentos",
       "Datos sensibles y consentimiento",
       "Producto en dos idiomas",
-      "Despliegue en Google Cloud"
+      "Despliegue en la nube"
     ]
   },
   "cta": {

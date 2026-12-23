@@ -20,7 +20,6 @@ const RELIABILITY_KEYS = ['connections', 'scale'] as const;
 export default function CaseHosting() {
   const { t } = useTranslation('hosting');
   const closure = t('closure.items', { returnObjects: true }) as string[];
-  const stack = t('stack.items', { returnObjects: true }) as string[];
 
   return (
     <>
@@ -166,19 +165,6 @@ export default function CaseHosting() {
                   <path d="M5 12l5 5 9-10" />
                 </svg>
                 <span className="leading-relaxed text-carbon">{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="mx-auto mt-16 max-w-6xl px-6 text-center">
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-carbon-soft/75">{t('stack.title')}</h3>
-          <ul className="mt-4 flex flex-wrap justify-center gap-2">
-            {stack.map((tech) => (
-              <li
-                key={tech}
-                className="rounded-full border border-carbon/15 bg-paper px-3 py-1 text-xs font-semibold uppercase tracking-wide text-carbon-soft"
-              >
-                {tech}
               </li>
             ))}
           </ul>

@@ -32,20 +32,6 @@ export const ARISTO_METRICS = [
   { key: 'services', value: '7' },
 ] as const;
 
-export const ARISTO_STACK = [
-  'Next.js 16',
-  'React 19',
-  'TypeScript',
-  'PostgreSQL · Prisma',
-  'Auth.js',
-  'Tailwind CSS',
-  'Google Cloud Run',
-  'Cloud SQL',
-  'Vertex AI · Gemini',
-  'Cloud Tasks',
-  'Secret Manager',
-];
-
 export function aristoScreen(key: AristoScreenKey) {
   return ARISTO_SCREENS.find((s) => s.key === key)!;
 }

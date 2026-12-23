@@ -162,7 +162,6 @@
     "engineering": {
       "title": "La ingeniería detrás",
       "subtitle": "Construida para proteger los datos de cada empresa y escalar sin sobresaltos.",
-      "stack": "Stack",
       "items": {
         "isolation": {
           "title": "Aislamiento en la base de datos",

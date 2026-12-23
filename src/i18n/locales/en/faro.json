@@ -162,7 +162,6 @@
     "engineering": {
       "title": "The engineering behind it",
       "subtitle": "Built to protect each company's data and to scale without surprises.",
-      "stack": "Stack",
       "items": {
         "isolation": {
           "title": "Isolation in the database",

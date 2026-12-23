@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import CaseSchema from '../components/seo/CaseSchema';
 import SectionHeading from '../components/ui/SectionHeading';
 import ScreenTour, { AristoShot } from '../components/aristo/ScreenTour';
-import { ARISTO_METRICS, ARISTO_STACK } from '../data/aristo';
+import { ARISTO_METRICS } from '../data/aristo';
 import { APPLY_ROUTE } from '../data/company';
 
 const FACT_KEYS = ['role', 'scope', 'status'] as const;
@@ -110,21 +110,6 @@ export default function CaseAristo() {
                 <p className="mt-3 leading-relaxed text-carbon-soft/80">{t(`engineering.items.${key}.text`)}</p>
               </article>
             ))}
-          </div>
-          <div className="mt-12 text-center">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-carbon-soft/75">
-              {t('engineering.stack')}
-            </h3>
-            <ul className="mt-4 flex flex-wrap justify-center gap-2">
-              {ARISTO_STACK.map((tech) => (
-                <li
-                  key={tech}
-                  className="rounded-full border border-carbon/15 bg-paper px-3 py-1 text-xs font-semibold uppercase tracking-wide text-carbon-soft"
-                >
-                  {tech}
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </section>
