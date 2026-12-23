@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Caso: Aristo, autodiagnóstico ISO 15189",
+    "description": "Cómo Axenor diseñó y construyó la plataforma de Aristo: autodiagnóstico ISO 15189:2022 para laboratorios clínicos, con motor de puntuación, informe redactado por IA y versión en inglés."
+  },
+  "frame": {
+    "label": "Aristo · entorno de demostración"
+  },
+  "hero": {
+    "kicker": "Caso · Software a la medida · IA",
+    "title": "Aristo",
+    "lead": "La metodología de una experta en acreditación, convertida en producto digital.",
+    "text": "Aristo acompaña a laboratorios clínicos de Latinoamérica hacia la acreditación ISO 15189:2022. Su diagnóstico vivía en hojas de cálculo y en un sitio WordPress. Diseñamos y construimos la plataforma que lo reemplaza: el laboratorio se registra, responde a su ritmo y recibe su nivel de implementación por capítulo, con un informe que redacta una IA dentro de la infraestructura de Aristo.",
+    "cta": "Cuéntanos tu reto",
+    "ctaSecondary": "Ver las pantallas"
+  },
+  "facts": {
+    "role": { "label": "Nuestro rol", "value": "Diseño de producto, desarrollo y seguridad" },
+    "scope": { "label": "Alcance", "value": "Sitio público, aplicación, informes y panel del equipo" },
+    "status": { "label": "Estado", "value": "En producción, en español e inglés" }
+  },
+  "story": {
+    "challenge": {
+      "title": "El reto",
+      "text": "El conocimiento estaba en dos instrumentos de evaluación en Excel, con sus reglas de puntuación y sus dependencias entre requisitos. Llevarlo a un servicio en línea exigía respetar esas reglas al pie de la letra y tratar con cuidado los datos de cada laboratorio."
+    },
+    "solution": {
+      "title": "La solución",
+      "text": "Pasamos los instrumentos a un banco de preguntas versionado y escribimos un motor de puntuación con pruebas automáticas. Alrededor montamos el registro con consentimiento, el diagnóstico gratuito de 40 preguntas, la evaluación completa de 208 requisitos, el informe y el agendamiento de la sesión con la experta."
+    },
+    "result": {
+      "title": "El resultado",
+      "text": "Un laboratorio obtiene su resultado sin que nadie del equipo de Aristo intervenga: porcentaje global, cumplimiento por capítulo y los apartados por donde conviene empezar. La evaluación completa entrega además un informe en PDF sobre la plantilla de la dirección científica."
+    }
+  },
+  "metrics": {
+    "requirements": "requisitos en la evaluación completa",
+    "questions": "preguntas en el diagnóstico gratuito",
+    "dependencies": "dependencias entre requisitos, aplicadas en cascada",
+    "chapters": "capítulos de la norma, del 4 al 8",
+    "languages": "idiomas: español e inglés",
+    "services": "servicios en el portafolio público"
+  },
+  "tour": {
+    "title": "La plataforma, pantalla por pantalla",
+    "subtitle": "Capturas de un entorno local con un laboratorio de demostración."
+  },
+  "screens": {
+    "results": {
+      "title": "Resultados",
+      "text": "Nivel de implementación sobre los requisitos que sí aplican, cumplimiento por capítulo y por apartado, y las brechas ordenadas de mayor a menor.",
+      "alt": "Pantalla de resultados de Aristo con el porcentaje global, el cumplimiento por etapa y los apartados con mayor brecha de un laboratorio de demostración"
+    },
+    "assessment": {
+      "title": "Autoevaluación",
+      "text": "Cuatro respuestas posibles por requisito, avance guardado y navegación por capítulo. Un «No» excluye del cálculo los requisitos que dependen de él.",
+      "alt": "Cuestionario de Aristo con los capítulos de la norma, el avance y las cuatro opciones de respuesta de cada requisito"
+    },
+    "dashboard": {
+      "title": "Panel del laboratorio",
+      "text": "Los dos diagnósticos, las evaluaciones terminadas y el próximo paso hacia el plan de acción.",
+      "alt": "Panel de un laboratorio de demostración en Aristo con sus evaluaciones completadas y el próximo paso"
+    },
+    "site": {
+      "title": "Sitio público",
+      "text": "La puerta de entrada: el diagnóstico gratuito y el portafolio de servicios, organizado por el problema del laboratorio.",
+      "alt": "Portada del sitio de Aristo con la invitación al autodiagnóstico gratuito y una muestra del resultado"
+    },
+    "english": {
+      "title": "Versión en inglés",
+      "text": "La misma plataforma bajo /en, con preguntas, resultados e informes traducidos y las cifras en formato local.",
+      "alt": "Pantalla de resultados de Aristo en inglés con el mismo laboratorio de demostración"
+    }
+  },
+  "engineering": {
+    "title": "Ingeniería detrás del diagnóstico",
+    "subtitle": "Las decisiones que hacen confiable un resultado que nadie revisa a mano.",
+    "stack": "Stack",
+    "items": {
+      "scoring": {
+        "title": "Puntuación determinista y probada",
+        "text": "El motor aplica la escala del instrumento, bloquea en cascada los requisitos que dependen de una respuesta negativa y los saca del numerador y del denominador. Una No Conformidad Mayor limita el resultado global. Todo tiene pruebas automáticas."
+      },
+      "grounded": {
+        "title": "IA que redacta, no que calcula",
+        "text": "Las cifras, las tablas y las prioridades del informe las produce el código. El modelo solo redacta, y en cada informe recibe el texto de las cláusulas implicadas, recuperado por numeral, sin reentrenar nada."
+      },
+      "queue": {
+        "title": "Informes en una cola persistente",
+        "text": "El informe no se genera dentro de la petición del usuario. Cada paso se guarda en la base de datos: si el servidor se reinicia, el trabajo sigue donde iba, y si la IA falla, el informe se entrega con textos de respaldo calculados."
+      },
+      "privacy": {
+        "title": "Datos del laboratorio bajo control",
+        "text": "El modelo corre dentro de la infraestructura en la nube de Aristo, nunca en una API pública de IA, y las respuestas no se usan para entrenar modelos. El consentimiento queda registrado con la versión del texto aceptado."
+      },
+      "access": {
+        "title": "Acceso verificado en cada acción",
+        "text": "Los permisos y la vigencia del plan se comprueban contra la base de datos en cada pantalla y en cada acción del servidor. El equipo entra con segundo factor y hay límite de intentos de ingreso. Antes de salir a producción auditamos la aplicación con análisis estático y pruebas dinámicas."
+      },
+      "bilingual": {
+        "title": "Dos idiomas sin duplicar páginas",
+        "text": "El inglés vive bajo /en con direcciones traducidas. Los textos van en diccionarios que el compilador obliga a mantener completos, y cada informe guarda el idioma en el que se pidió."
+      }
+    }
+  },
+  "process": {
+    "title": "Cómo lo construimos",
+    "subtitle": "El método de Axenor aplicado a este caso.",
+    "link": "Ver cómo trabajamos",
+    "items": {
+      "understand": {
+        "title": "Entender",
+        "text": "Partimos de los instrumentos originales y de las respuestas de la experta. Lo que ella confirmó y lo que decidió desarrollo quedó escrito por separado."
+      },
+      "design": {
+        "title": "Diseñar",
+        "text": "Interfaz nueva sobre la guía de marca de Aristo, con un sistema de diseño documentado dentro del repositorio."
+      },
+      "build": {
+        "title": "Construir",
+        "text": "Banco de preguntas generado desde los Excel, motor de puntuación con pruebas y el informe sobre la plantilla Word de la dirección científica."
+      },
+      "secure": {
+        "title": "Asegurar",
+        "text": "Auditoría propia antes de abrir la venta, correcciones probadas contra la imagen de producción y guía de despliegue en Google Cloud."
+      }
+    }
+  },
+  "capabilities": {
+    "title": "Lo que este caso demuestra",
+    "text": "Aristo es de nuestro cliente, no un producto de catálogo. Lo transferible es la capacidad de convertir una metodología experta en un producto que funciona sin supervisión.",
+    "items": [
+      "Metodologías convertidas en software",
+      "Motores de reglas con pruebas",
+      "IA fundamentada en documentos",
+      "Datos sensibles y consentimiento",
+      "Producto en dos idiomas",
+      "Despliegue en Google Cloud"
+    ]
+  },
+  "cta": {
+    "title": "¿Tu conocimiento experto vive en hojas de cálculo?",
+    "text": "Lo convertimos en un producto digital que tus clientes usan sin que tengas que estar presente.",
+    "primary": "Cuéntanos tu reto",
+    "secondary": "Ver software a la medida",
+    "also": "Ver servicios de inteligencia artificial"
+  }
+}

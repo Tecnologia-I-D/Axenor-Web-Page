@@ -16,6 +16,12 @@
       "text": "The platform we designed, built and run around one program's methodology: diagnostics, strategy canvases, an AI advisor, mentoring and a console for the whole cohort.",
       "imageAlt": "Faro screen showing a demo company's journey through the program phases"
     },
+    "aristo": {
+      "tag": "Custom software · AI",
+      "title": "Aristo: ISO 15189 self-assessment for laboratories",
+      "text": "An accreditation expert's methodology, turned into a platform: a free assessment, a full evaluation, automatic scoring and an AI-written report, in Spanish and English.",
+      "imageAlt": "Aristo results screen showing a demo laboratory's implementation level"
+    },
     "hosting": {
       "tag": "Cloud · Cybersecurity",
       "title": "Self-assessment for entrepreneurs",
@@ -23,5 +29,5 @@
       "imageAlt": "Landing page of the founder self-assessment tool"
     }
   },
-  "note": "Faro screenshots use demo data; the self-assessment image is its public landing page."
+  "note": "Faro and Aristo screenshots use demo data; the entrepreneur self-assessment image is its public landing page."
 }

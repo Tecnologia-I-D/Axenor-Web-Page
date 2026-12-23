@@ -10,6 +10,7 @@ const Services = lazy(() => import('./pages/Services'));
 const Service = lazy(() => import('./pages/Service'));
 const Cases = lazy(() => import('./pages/Cases'));
 const CaseFaro = lazy(() => import('./pages/CaseFaro'));
+const CaseAristo = lazy(() => import('./pages/CaseAristo'));
 const CaseHosting = lazy(() => import('./pages/CaseHosting'));
 const HowWeWork = lazy(() => import('./pages/HowWeWork'));
 const About = lazy(() => import('./pages/About'));
@@ -29,6 +30,7 @@ const PAGE_COMPONENTS: Record<PageId, ComponentType> = {
   services: Services,
   cases: Cases,
   caseFaro: CaseFaro,
+  caseAristo: CaseAristo,
   caseHosting: CaseHosting,
   how: HowWeWork,
   about: About,

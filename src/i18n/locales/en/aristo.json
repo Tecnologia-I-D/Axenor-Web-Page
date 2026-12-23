@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Case study: Aristo, ISO 15189 self-assessment",
+    "description": "How Axenor designed and built Aristo's platform: an ISO 15189:2022 self-assessment for clinical laboratories, with a scoring engine, an AI-written report and an English version."
+  },
+  "frame": {
+    "label": "Aristo · demo environment"
+  },
+  "hero": {
+    "kicker": "Case study · Custom software · AI",
+    "title": "Aristo",
+    "lead": "An accreditation expert's methodology, turned into a digital product.",
+    "text": "Aristo guides clinical laboratories in Latin America towards ISO 15189:2022 accreditation. Its assessment lived in spreadsheets and on a WordPress site. We designed and built the platform that replaces them: a laboratory signs up, answers at its own pace and gets its implementation level by chapter, with a report written by an AI model inside Aristo's own infrastructure.",
+    "cta": "Tell us your challenge",
+    "ctaSecondary": "See the screens"
+  },
+  "facts": {
+    "role": { "label": "Our role", "value": "Product design, development and security" },
+    "scope": { "label": "Scope", "value": "Public site, application, reports and team console" },
+    "status": { "label": "Status", "value": "In production, in Spanish and English" }
+  },
+  "story": {
+    "challenge": {
+      "title": "The challenge",
+      "text": "The knowledge sat in two assessment instruments in Excel, each with its scoring rules and its dependencies between requirements. Moving it online meant following those rules to the letter and handling every laboratory's data with care."
+    },
+    "solution": {
+      "title": "The solution",
+      "text": "We turned the instruments into a versioned question bank and wrote a scoring engine with automated tests. Around it we built sign-up with consent, the free 40-question assessment, the full 208-requirement evaluation, the report and the booking of the session with the expert."
+    },
+    "result": {
+      "title": "The result",
+      "text": "A laboratory gets its result without anyone on Aristo's team stepping in: an overall percentage, compliance by chapter and the areas to tackle first. The full evaluation also delivers a PDF report built on the scientific director's template."
+    }
+  },
+  "metrics": {
+    "requirements": "requirements in the full evaluation",
+    "questions": "questions in the free assessment",
+    "dependencies": "dependencies between requirements, applied in cascade",
+    "chapters": "chapters of the standard, 4 to 8",
+    "languages": "languages: Spanish and English",
+    "services": "services in the public portfolio"
+  },
+  "tour": {
+    "title": "The platform, screen by screen",
+    "subtitle": "Screenshots from a local environment with a demo laboratory."
+  },
+  "screens": {
+    "results": {
+      "title": "Results",
+      "text": "Implementation level over the requirements that apply, compliance by chapter and by area, and the gaps ranked from largest to smallest.",
+      "alt": "Aristo results screen showing a demo laboratory's overall percentage, compliance by stage and the areas with the largest gaps"
+    },
+    "assessment": {
+      "title": "Self-assessment",
+      "text": "Four possible answers per requirement, saved progress and navigation by chapter. A \"No\" removes the requirements that depend on it from the calculation.",
+      "alt": "Aristo questionnaire showing the chapters of the standard, the progress and the four answer options for each requirement"
+    },
+    "dashboard": {
+      "title": "Laboratory dashboard",
+      "text": "Both assessments, the completed evaluations and the next step towards an action plan.",
+      "alt": "A demo laboratory's dashboard in Aristo with its completed evaluations and next step"
+    },
+    "site": {
+      "title": "Public site",
+      "text": "The way in: the free assessment and the service portfolio, organized around the laboratory's problem.",
+      "alt": "Aristo home page inviting laboratories to the free self-assessment, with a sample result"
+    },
+    "english": {
+      "title": "English version",
+      "text": "The same platform under /en, with translated questions, results and reports, and figures in the local format.",
+      "alt": "Aristo results screen in English for the same demo laboratory"
+    }
+  },
+  "engineering": {
+    "title": "The engineering behind the assessment",
+    "subtitle": "The decisions that make a result nobody reviews by hand trustworthy.",
+    "stack": "Stack",
+    "items": {
+      "scoring": {
+        "title": "Deterministic, tested scoring",
+        "text": "The engine applies the instrument's scale, blocks in cascade the requirements that depend on a negative answer and takes them out of both numerator and denominator. A Major Nonconformity caps the overall result. All of it is covered by automated tests."
+      },
+      "grounded": {
+        "title": "AI that writes, not calculates",
+        "text": "The figures, tables and priorities in the report come from code. The model only writes, and for each report it receives the text of the clauses involved, retrieved by clause number, with no retraining."
+      },
+      "queue": {
+        "title": "Reports on a persistent queue",
+        "text": "The report is not generated inside the user's request. Each step is saved in the database: if the server restarts, the work resumes where it stopped, and if the AI fails, the report ships with computed fallback text."
+      },
+      "privacy": {
+        "title": "Laboratory data under control",
+        "text": "The model runs inside Aristo's own cloud infrastructure, never on a public AI API, and answers are not used to train models. Consent is recorded together with the version of the text that was accepted."
+      },
+      "access": {
+        "title": "Access checked on every action",
+        "text": "Permissions and plan validity are checked against the database on every screen and every server action. The team signs in with a second factor and sign-in attempts are limited. Before going live we audited the application with static analysis and dynamic testing."
+      },
+      "bilingual": {
+        "title": "Two languages without duplicate pages",
+        "text": "English lives under /en with translated addresses. Copy sits in dictionaries the compiler forces to stay complete, and each report keeps the language it was requested in."
+      }
+    }
+  },
+  "process": {
+    "title": "How we built it",
+    "subtitle": "Axenor's method applied to this case.",
+    "link": "See how we work",
+    "items": {
+      "understand": {
+        "title": "Understand",
+        "text": "We started from the original instruments and the expert's answers. What she confirmed and what development decided were written down separately."
+      },
+      "design": {
+        "title": "Design",
+        "text": "A new interface on Aristo's brand guide, with a design system documented inside the repository."
+      },
+      "build": {
+        "title": "Build",
+        "text": "A question bank generated from the Excel files, a tested scoring engine and the report on the scientific director's Word template."
+      },
+      "secure": {
+        "title": "Secure",
+        "text": "Our own audit before sales opened, fixes tested against the production image and a deployment guide for Google Cloud."
+      }
+    }
+  },
+  "capabilities": {
+    "title": "What this case shows",
+    "text": "Aristo belongs to our client; it is not a catalog product. What transfers is the ability to turn an expert methodology into a product that works unsupervised.",
+    "items": [
+      "Methodologies turned into software",
+      "Tested rule engines",
+      "AI grounded in documents",
+      "Sensitive data and consent",
+      "Two-language product",
+      "Deployment on Google Cloud"
+    ]
+  },
+  "cta": {
+    "title": "Does your expert knowledge live in spreadsheets?",
+    "text": "We turn it into a digital product your clients use without you having to be there.",
+    "primary": "Tell us your challenge",
+    "secondary": "See custom software",
+    "also": "See artificial intelligence services"
+  }
+}

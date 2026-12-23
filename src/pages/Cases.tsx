@@ -3,15 +3,24 @@ import { useTranslation } from 'react-i18next';
 import PageHeader from '../components/ui/PageHeader';
 import CTABanner from '../components/ui/CTABanner';
 import { FARO_ASPECT, FARO_METRICS, FARO_SCREEN_SIZE, faroScreen } from '../data/faro';
+import { ARISTO_ASPECT, ARISTO_METRICS, ARISTO_SCREEN_SIZE, aristoScreen } from '../data/aristo';
 import { TOOL_ASPECT, TOOL_COVER } from '../data/autodiagnostico';
 
 /** Cifras de cada tarjeta: las mismas de la página del caso (fuente única). */
 const FARO_FIGURES = ['companies', 'canvases', 'modes'] as const;
+const ARISTO_FIGURES = ['requirements', 'questions', 'languages'] as const;
 const HOSTING_FIGURES = ['registered', 'completed', 'reprints'] as const;
 
 /** Cada caso con su captura de portada, con el tamaño y la proporción de su propio set. */
 const CASES = [
   { key: 'faro', to: '/casos/faro', image: faroScreen('journey').src, size: FARO_SCREEN_SIZE, aspect: FARO_ASPECT },
+  {
+    key: 'aristo',
+    to: '/casos/aristo',
+    image: aristoScreen('results').src,
+    size: ARISTO_SCREEN_SIZE,
+    aspect: ARISTO_ASPECT,
+  },
   {
     key: 'hosting',
     to: '/casos/autodiagnostico-emprendedores',
@@ -23,26 +32,34 @@ const CASES = [
 
 /** Índice de casos: /casos */
 export default function Cases() {
-  // faro y hosting: las cifras del índice salen de los namespaces de cada caso.
-  const { t } = useTranslation(['cases', 'faro', 'hosting']);
+  // Las cifras del índice salen de los namespaces de cada caso.
+  const { t } = useTranslation(['cases', 'faro', 'aristo', 'hosting']);
 
-  const figuresOf = (key: (typeof CASES)[number]['key']) =>
-    key === 'faro'
-      ? FARO_FIGURES.map((k) => ({
-          value: FARO_METRICS.find((m) => m.key === k)!.value,
-          label: t(`faro:metrics.${k}`),
-        }))
-      : HOSTING_FIGURES.map((k) => ({
-          value: t(`hosting:stats.${k}.value`),
-          label: t(`hosting:stats.${k}.label`),
-        }));
+  const figuresOf = (key: (typeof CASES)[number]['key']) => {
+    if (key === 'faro') {
+      return FARO_FIGURES.map((k) => ({
+        value: FARO_METRICS.find((m) => m.key === k)!.value,
+        label: t(`faro:metrics.${k}`),
+      }));
+    }
+    if (key === 'aristo') {
+      return ARISTO_FIGURES.map((k) => ({
+        value: ARISTO_METRICS.find((m) => m.key === k)!.value,
+        label: t(`aristo:metrics.${k}`),
+      }));
+    }
+    return HOSTING_FIGURES.map((k) => ({
+      value: t(`hosting:stats.${k}.value`),
+      label: t(`hosting:stats.${k}.label`),
+    }));
+  };
 
   return (
     <>
       <PageHeader title={t('header.title')} subtitle={t('header.subtitle')} intro={t('header.intro')} />
 
       <section className="relative bg-surface py-20">
-        <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-2">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-2 lg:grid-cols-3">
           {CASES.map(({ key, to, image, size, aspect }) => {
             const figures = figuresOf(key);
             return (

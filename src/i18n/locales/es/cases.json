@@ -16,6 +16,12 @@
       "text": "La plataforma que diseñamos, construimos y operamos alrededor de la metodología de un programa concreto: diagnóstico, lienzos estratégicos, asesor de IA, mentorías y la consola de toda la cohorte.",
       "imageAlt": "Pantalla de Faro con el recorrido de una empresa de demostración por las fases del programa"
     },
+    "aristo": {
+      "tag": "Software a la medida · IA",
+      "title": "Aristo: autodiagnóstico ISO 15189 para laboratorios",
+      "text": "La metodología de una experta en acreditación, convertida en plataforma: diagnóstico gratuito, evaluación completa, puntuación automática e informe redactado por IA, en español e inglés.",
+      "imageAlt": "Pantalla de resultados de Aristo con el nivel de implementación de un laboratorio de demostración"
+    },
     "hosting": {
       "tag": "Cloud · Ciberseguridad",
       "title": "Autodiagnóstico para emprendedores",
@@ -23,5 +29,5 @@
       "imageAlt": "Portada de la herramienta de autodiagnóstico para fundadores"
     }
   },
-  "note": "Las capturas de Faro usan datos de demostración; la imagen del autodiagnóstico es su portada pública."
+  "note": "Las capturas de Faro y de Aristo usan datos de demostración; la imagen del autodiagnóstico para emprendedores es su portada pública."
 }

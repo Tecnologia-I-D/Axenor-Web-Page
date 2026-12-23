@@ -12,6 +12,7 @@ const SITE_PAGES = [
   { id: 'services', paths: { es: '/servicios', en: '/en/services' } },
   { id: 'cases', paths: { es: '/casos', en: '/en/cases' } },
   { id: 'caseFaro', paths: { es: '/casos/faro', en: '/en/cases/faro' } },
+  { id: 'caseAristo', paths: { es: '/casos/aristo', en: '/en/cases/aristo' } },
   {
     id: 'caseHosting',
     paths: {

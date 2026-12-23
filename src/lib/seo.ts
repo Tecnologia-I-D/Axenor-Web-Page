@@ -70,6 +70,7 @@ const META: Record<Exclude<PageId, 'article' | 'service'>, PageMeta> = {
   terms: { ns: 'legal', key: 'terminos' },
   cases: { ns: 'cases' },
   caseFaro: { ns: 'faro', key: 'case' },
+  caseAristo: { ns: 'aristo' },
   caseHosting: { ns: 'hosting' },
   insights: { ns: 'insights' },
 };
