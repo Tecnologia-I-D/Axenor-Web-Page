@@ -15,7 +15,27 @@ export default function LanguageSwitcher() {
   const current = useLanguage();
 
   return (
-    <div className="flex items-center gap-1.5" role="group" aria-label="Idioma / Language">
+    <div
+      className="inline-flex items-center gap-1.5 rounded-lg border border-paper/15 py-1.5 pl-2.5 pr-3"
+      role="group"
+      aria-label="Idioma / Language"
+    >
+      {/* Globo: señala el selector de idioma sin depender de leer "ES / EN". */}
+      <svg
+        viewBox="0 0 24 24"
+        className="h-4 w-4 shrink-0 text-paper/70"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <circle cx="12" cy="12" r="9" />
+        <path d="M3 12h18" />
+        <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" />
+      </svg>
       {LANGUAGES.map((lng, index) => (
         <span key={lng} className="flex items-center gap-1.5">
           {index > 0 && <span className="text-paper/30" aria-hidden="true">/</span>}
