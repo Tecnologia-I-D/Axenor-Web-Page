@@ -27,9 +27,22 @@ export const COMPANY_LINKEDIN =
 
 export const COMPANY_INSTAGRAM = 'https://www.instagram.com/axenorcorp/';
 
+/** Retrato cuadrado sobre fondo carbon para el círculo de la tarjeta de equipo: 900 px y su versión a 450 px (public/img/equipo). */
+export interface TeamPhoto {
+  src: string;
+  small: string;
+}
+
+const teamPhoto = (slug: string): TeamPhoto => ({
+  src: `/img/equipo/${slug}.webp`,
+  small: `/img/equipo/${slug}-450.webp`,
+});
+
 export interface TeamMember {
   name: string;
+  /** Respaldo de la tarjeta cuando no hay foto. */
   initials: string;
+  photo?: TeamPhoto;
   /** clave de rol en los recursos de i18n (about:team.roles.* y team.bios.*) */
   roleKey: 'ceo' | 'it' | 'legal';
   linkedin: string;
@@ -45,6 +58,7 @@ export const TEAM: TeamMember[] = [
   {
     name: 'Nicolas Ardila Barrera',
     initials: 'NA',
+    photo: teamPhoto('nicolas-ardila'),
     roleKey: 'ceo',
     linkedin: 'https://www.linkedin.com/in/nicolas-ardila-barrera-a79624330/',
     lead: true,
@@ -52,12 +66,14 @@ export const TEAM: TeamMember[] = [
   {
     name: 'Tomas Alberto Rodriguez Peña',
     initials: 'TR',
+    photo: teamPhoto('tomas-rodriguez'),
     roleKey: 'it',
     linkedin: 'https://www.linkedin.com/in/tomasalbertorodriguez/',
   },
   {
     name: 'Martin Gonzalez',
     initials: 'MG',
+    photo: teamPhoto('martin-gonzalez'),
     roleKey: 'legal',
     linkedin:
       'https://www.linkedin.com/in/martin-esteban-gonzalez-nu%C3%B1ez-09a912263/',

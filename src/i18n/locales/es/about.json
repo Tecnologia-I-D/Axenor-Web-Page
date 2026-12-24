@@ -40,6 +40,7 @@
     "linkedin": "Ver perfil en LinkedIn",
     "companyLinkedin": "Sigue a Axenor Corporations en LinkedIn",
     "flipHint": "Conocer más",
+    "photoAlt": "Retrato de {{name}}",
     "roles": {
       "ceo": "CEO",
       "it": "Manager de IT y Ciberseguridad",

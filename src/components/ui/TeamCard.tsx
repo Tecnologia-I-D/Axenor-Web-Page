@@ -3,6 +3,9 @@ import { useTranslation } from 'react-i18next';
 import LinkedInIcon from './LinkedInIcon';
 import type { TeamMember } from '../../data/company';
 
+/** Diámetro del círculo de la foto: en tableta (tres columnas angostas) baja para caber en la tarjeta. */
+const AVATAR_SIZE = 'h-44 w-44 shrink-0 md:h-36 md:w-36 lg:h-40 lg:w-40 xl:h-44 xl:w-44';
+
 interface TeamCardProps {
   member: TeamMember;
   visible: boolean;
@@ -32,7 +35,7 @@ export default function TeamCard({ member, visible, delay, className = '' }: Tea
 
   return (
     <div
-      className={`perspective h-80 transition-all duration-700 ease-out motion-reduce:transition-none md:h-[26rem] lg:h-80 ${className} ${
+      className={`perspective h-[24rem] transition-all duration-700 ease-out motion-reduce:transition-none md:h-[26rem] xl:h-[24rem] ${className} ${
         visible
           ? 'translate-y-0 opacity-100'
           : 'translate-y-10 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100'
@@ -78,14 +81,30 @@ export default function TeamCard({ member, visible, delay, className = '' }: Tea
         aria-pressed={flipped}
         aria-label={`${member.name} — ${role}`}
       >
-        {/* Cara frontal */}
-        <div className="flip-face absolute inset-0 flex flex-col items-center justify-center rounded-xl border border-carbon/10 bg-surface p-8 text-center shadow-sm">
-          <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-carbon to-carbon-soft ring-4 ring-accent/80">
-            <span className="text-2xl font-bold tracking-widest text-paper">
-              {member.initials}
-            </span>
-          </div>
-          <h3 className="mt-6 text-lg font-semibold text-carbon">{member.name}</h3>
+        {/* Cara frontal: la foto en el círculo; sin foto, las iniciales. Entre md y xl las tres
+            tarjetas van en fila y el nombre o el cargo pueden ocupar dos líneas: ahí el contenido
+            se alinea arriba, para que los círculos queden a la misma altura. */}
+        <div className="flip-face absolute inset-0 flex flex-col items-center justify-center rounded-xl border border-carbon/10 bg-surface p-8 text-center shadow-sm md:justify-start md:pt-12 xl:justify-center xl:pt-8">
+          {member.photo ? (
+            <img
+              src={member.photo.src}
+              srcSet={`${member.photo.small} 450w, ${member.photo.src} 900w`}
+              sizes="176px"
+              width={900}
+              height={900}
+              loading="lazy"
+              decoding="async"
+              alt={t('team.photoAlt', { name: member.name })}
+              className={`${AVATAR_SIZE} rounded-full bg-carbon object-cover ring-4 ring-accent/80`}
+            />
+          ) : (
+            <div className={`${AVATAR_SIZE} flex items-center justify-center rounded-full bg-gradient-to-br from-carbon to-carbon-soft ring-4 ring-accent/80`}>
+              <span className="text-3xl font-bold tracking-widest text-paper">
+                {member.initials}
+              </span>
+            </div>
+          )}
+          <h3 className="mt-6 text-pretty text-lg font-semibold leading-snug text-carbon">{member.name}</h3>
           <p className="mt-1 text-sm font-medium uppercase tracking-wide text-accent-text">{role}</p>
           <span className="mt-4 inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-carbon-soft/75">
             <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

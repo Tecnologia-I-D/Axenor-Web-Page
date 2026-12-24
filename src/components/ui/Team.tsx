@@ -22,6 +22,7 @@ export default function Team() {
       name: member.name,
       jobTitle: t(`team.roles.${member.roleKey}`),
       description: t(`team.bios.${member.roleKey}`),
+      ...(member.photo ? { image: `${SITE}${member.photo.src}` } : {}),
       worksFor: { '@id': `${SITE}/#organization` },
       sameAs: [member.linkedin],
     })),
