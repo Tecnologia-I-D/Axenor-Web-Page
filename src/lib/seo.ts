@@ -63,7 +63,6 @@ const META: Record<Exclude<PageId, 'article' | 'service'>, PageMeta> = {
   services: { ns: 'services' },
   how: { ns: 'how' },
   about: { ns: 'about' },
-  contact: { ns: 'contact' },
   apply: { ns: 'apply' },
   glossary: { ns: 'glossary' },
   privacy: { ns: 'legal', key: 'privacidad' },

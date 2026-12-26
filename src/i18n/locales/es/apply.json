@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Aplicar",
-    "description": "Aplica para trabajar con Axenor. Leemos cada solicitud personalmente y respondemos en un máximo de 3 días hábiles."
+    "title": "Aplicar y contacto",
+    "description": "Cuéntanos tu reto en tres pasos o escríbenos por correo o WhatsApp. Leemos cada solicitud personalmente y respondemos en un máximo de 3 días hábiles. Bogotá, Colombia."
   },
   "header": {
     "title": "Aplica para trabajar con nosotros.",
@@ -11,8 +11,6 @@
     "name": "Nombre",
     "email": "Email corporativo",
     "company": "Empresa (opcional)",
-    "challenge": "Cuéntanos tu reto",
-    "challengeHint": "Qué intentas resolver, dónde se estancó y qué cambiaría si funcionara.",
     "submit": "Enviar aplicación",
     "sending": "Enviando…",
     "confirmation": "¡Recibimos tu aplicación! La leemos personalmente y te respondemos en un máximo de 3 días hábiles.",
@@ -20,6 +18,73 @@
     "note": "No usamos formularios automáticos ni filtros de palabras clave: tu aplicación la lee una persona, no un bot.",
     "consent": "Autorizo a Axenor Corporations S.A.S a tratar mis datos personales para responder a mi solicitud, conforme a la <policy>Política de privacidad<newTab> (se abre en una pestaña nueva)</newTab></policy>.",
     "consentError": "Para enviar tu aplicación necesitamos tu autorización para tratar tus datos personales."
+  },
+  "wizard": {
+    "progressLabel": "Pasos del formulario",
+    "stepOf": "Paso {{current}} de {{total}}",
+    "optional": "(opcional)",
+    "next": "Continuar",
+    "back": "Atrás",
+    "edit": "Cambiar",
+    "steps": {
+      "need": "Necesidad",
+      "context": "Contexto",
+      "contact": "Contacto"
+    },
+    "need": {
+      "title": "¿Qué necesitas resolver?",
+      "hint": "Elige una o varias. Si todavía no lo tienes claro, también sirve.",
+      "unsure": "Aún no lo sé: quiero orientación"
+    },
+    "context": {
+      "title": "Cuéntanos el contexto",
+      "hint": "Dos toques y, si quieres, una línea. Con eso llegamos preparados a la conversación."
+    },
+    "contact": {
+      "title": "¿A quién le respondemos?",
+      "hint": "Leemos tu aplicación personalmente y respondemos en un máximo de 3 días hábiles."
+    },
+    "stage": {
+      "legend": "¿En qué punto está hoy?",
+      "options": {
+        "blocking": "Hay un problema que frena la operación",
+        "new": "Es un proyecto nuevo",
+        "improve": "Ya funciona y debe mejorar",
+        "exploring": "Estamos explorando opciones"
+      }
+    },
+    "timing": {
+      "legend": "¿Para cuándo lo necesitas?",
+      "options": {
+        "now": "Lo antes posible",
+        "quarter": "En los próximos tres meses",
+        "open": "Sin fecha definida"
+      }
+    },
+    "size": {
+      "legend": "¿Cuántas personas trabajan en la empresa?",
+      "options": {
+        "s": "1 a 10",
+        "m": "11 a 50",
+        "l": "51 a 200",
+        "xl": "Más de 200"
+      }
+    },
+    "detail": {
+      "label": "¿Algo que debamos saber?",
+      "placeholder": "Qué intentas resolver, dónde se estancó y qué cambiaría si funcionara."
+    },
+    "errors": {
+      "name": "Escribe tu nombre.",
+      "email": "Escribe un correo válido."
+    },
+    "summary": {
+      "need": "Necesidad",
+      "stage": "Punto de partida",
+      "timing": "Plazo",
+      "size": "Tamaño de la empresa",
+      "detail": "Detalle"
+    }
   },
   "steps": {
     "title": "Qué sigue después",
@@ -41,8 +106,12 @@
       }
     }
   },
-  "direct": {
+  "channels": {
     "title": "¿Prefieres escribirnos directo?",
-    "text": "También puedes contactarnos en"
+    "emailLabel": "Correo electrónico",
+    "phoneLabel": "Teléfono",
+    "whatsapp": "Escríbenos por WhatsApp",
+    "locationLabel": "Ubicación",
+    "location": "Bogotá, Colombia"
   }
 }

@@ -23,6 +23,16 @@
 /es/legal/privacidad       /legal/privacidad      301
 /es/legal/terminos/        /legal/terminos        301
 /es/legal/terminos         /legal/terminos        301
+/es/contacto/              /aplicar               301
+/es/contacto               /aplicar               301
 /es/*                      /:splat                301
 /sitemap-index.xml         /sitemap.xml           301
 /og.png                    /og-es.jpg             301
+
+# /contacto se unificó con /aplicar (dic-2026): el formulario guiado y los
+# canales directos viven en la misma página. Misma lista que RETIRED_PATHS en
+# src/lib/routes.ts.
+/contacto/                 /aplicar               301
+/contacto                  /aplicar               301
+/en/contact/               /en/apply              301
+/en/contact                /en/apply              301

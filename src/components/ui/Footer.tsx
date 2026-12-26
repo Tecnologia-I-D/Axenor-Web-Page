@@ -49,7 +49,7 @@ export default function Footer() {
           </h3>
           <ul className="mt-4 space-y-2.5">
             {links.map(({ path, key }) => (
-              <li key={path}>
+              <li key={key}>
                 <Link to={path} className="text-sm text-paper/70 transition-colors hover:text-accent-on-dark">
                   {t(`nav.${key}`)}
                 </Link>

@@ -1,8 +1,8 @@
 import { lazy, type ComponentType } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import Layout from './components/layout/Layout';
 import { LANGUAGES } from './i18n/config';
-import { PAGES, type PageId } from './lib/routes';
+import { PAGES, RETIRED_PATHS, type PageId } from './lib/routes';
 
 // Cada página es un chunk independiente (code-splitting por ruta).
 const Home = lazy(() => import('./pages/Home'));
@@ -14,7 +14,6 @@ const CaseAristo = lazy(() => import('./pages/CaseAristo'));
 const CaseHosting = lazy(() => import('./pages/CaseHosting'));
 const HowWeWork = lazy(() => import('./pages/HowWeWork'));
 const About = lazy(() => import('./pages/About'));
-const Contact = lazy(() => import('./pages/Contact'));
 const Apply = lazy(() => import('./pages/Apply'));
 const Glossary = lazy(() => import('./pages/Glossary'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
@@ -34,7 +33,6 @@ const PAGE_COMPONENTS: Record<PageId, ComponentType> = {
   caseHosting: CaseHosting,
   how: HowWeWork,
   about: About,
-  contact: Contact,
   apply: Apply,
   glossary: Glossary,
   privacy: PrivacyPolicy,
@@ -56,6 +54,10 @@ export default function App() {
             <Route key={page.paths[lng]} path={page.paths[lng]} element={<Page />} />
           ));
         })}
+        {/* URL retiradas (p. ej. /contacto): llevan a su página nueva. */}
+        {Object.entries(RETIRED_PATHS).map(([from, to]) => (
+          <Route key={from} path={from} element={<Navigate to={to} replace />} />
+        ))}
         {/* /en/... desconocido también cae aquí: NotFound sale en inglés. */}
         <Route path="*" element={<NotFound />} />
       </Route>

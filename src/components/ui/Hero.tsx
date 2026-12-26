@@ -24,7 +24,7 @@ export default function Hero() {
             {t('hero.ctaServices')}
           </Link>
           <Link
-            to="/contacto"
+            to="/aplicar"
             className="rounded-md border-2 border-carbon px-8 py-3 font-semibold text-carbon transition hover:border-accent hover:text-accent-text"
           >
             {t('hero.ctaContact')}

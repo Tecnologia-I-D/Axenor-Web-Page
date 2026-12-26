@@ -10,7 +10,8 @@ interface CTABannerProps {
 /** Llamado a la acción reutilizable: "El siguiente paso" → /aplicar. */
 export default function CTABanner({ secondary = 'how' }: CTABannerProps) {
   const { t } = useTranslation();
-  const secondaryPath = secondary === 'how' ? '/como-trabajamos' : '/contacto';
+  // «Contáctanos» baja a los canales directos de la misma página a la que lleva el botón principal.
+  const secondaryPath = secondary === 'how' ? '/como-trabajamos' : `${APPLY_ROUTE.path}#contacto`;
   const secondaryLabel = secondary === 'how' ? t('cta.secondaryHow') : t('cta.secondaryContact');
 
   return (

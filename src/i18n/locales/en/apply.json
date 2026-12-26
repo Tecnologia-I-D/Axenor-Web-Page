@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Apply",
-    "description": "Apply to work with Axenor. We read every application personally and respond within 3 business days."
+    "title": "Apply and contact",
+    "description": "Tell us your challenge in three steps, or reach us by email or WhatsApp. We read every application personally and respond within 3 business days. Bogotá, Colombia."
   },
   "header": {
     "title": "Apply to work with us.",
@@ -11,8 +11,6 @@
     "name": "Name",
     "email": "Corporate email",
     "company": "Company (optional)",
-    "challenge": "Tell us your challenge",
-    "challengeHint": "What you're trying to solve, where it stalled, and what would change if it worked.",
     "submit": "Submit application",
     "sending": "Sending…",
     "confirmation": "We received your application! We read it personally and respond within 3 business days.",
@@ -20,6 +18,73 @@
     "note": "We don't use automated forms or keyword filters: your application is read by a person, not a bot.",
     "consent": "I authorize Axenor Corporations S.A.S to process my personal data in order to respond to my application, in accordance with the <policy>Privacy Policy<newTab> (opens in a new tab)</newTab></policy>.",
     "consentError": "To submit your application, we need your authorization to process your personal data."
+  },
+  "wizard": {
+    "progressLabel": "Form steps",
+    "stepOf": "Step {{current}} of {{total}}",
+    "optional": "(optional)",
+    "next": "Continue",
+    "back": "Back",
+    "edit": "Change",
+    "steps": {
+      "need": "Need",
+      "context": "Context",
+      "contact": "Contact"
+    },
+    "need": {
+      "title": "What do you need to solve?",
+      "hint": "Pick one or several. If you're not sure yet, that works too.",
+      "unsure": "I'm not sure yet: I'd like guidance"
+    },
+    "context": {
+      "title": "Give us the context",
+      "hint": "Two taps and, if you like, one line. That way we arrive prepared for the conversation."
+    },
+    "contact": {
+      "title": "Who should we reply to?",
+      "hint": "We read your application personally and respond within 3 business days."
+    },
+    "stage": {
+      "legend": "Where does it stand today?",
+      "options": {
+        "blocking": "A problem is holding operations back",
+        "new": "It's a new project",
+        "improve": "It works and needs to improve",
+        "exploring": "We're exploring options"
+      }
+    },
+    "timing": {
+      "legend": "When do you need it?",
+      "options": {
+        "now": "As soon as possible",
+        "quarter": "Within the next three months",
+        "open": "No set date"
+      }
+    },
+    "size": {
+      "legend": "How many people work at the company?",
+      "options": {
+        "s": "1 to 10",
+        "m": "11 to 50",
+        "l": "51 to 200",
+        "xl": "More than 200"
+      }
+    },
+    "detail": {
+      "label": "Anything we should know?",
+      "placeholder": "What you're trying to solve, where it stalled, and what would change if it worked."
+    },
+    "errors": {
+      "name": "Enter your name.",
+      "email": "Enter a valid email."
+    },
+    "summary": {
+      "need": "Need",
+      "stage": "Starting point",
+      "timing": "Timing",
+      "size": "Company size",
+      "detail": "Detail"
+    }
   },
   "steps": {
     "title": "What happens next",
@@ -41,8 +106,12 @@
       }
     }
   },
-  "direct": {
+  "channels": {
     "title": "Prefer to write to us directly?",
-    "text": "You can also reach us at"
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "whatsapp": "Message us on WhatsApp",
+    "locationLabel": "Location",
+    "location": "Bogotá, Colombia"
   }
 }

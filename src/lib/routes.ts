@@ -22,7 +22,6 @@ const SITE_PAGES = [
   },
   { id: 'how', paths: { es: '/como-trabajamos', en: '/en/how-we-work' } },
   { id: 'about', paths: { es: '/nosotros', en: '/en/about' } },
-  { id: 'contact', paths: { es: '/contacto', en: '/en/contact' } },
   { id: 'apply', paths: { es: '/aplicar', en: '/en/apply' } },
   { id: 'glossary', paths: { es: '/glosario', en: '/en/glossary' } },
   { id: 'privacy', paths: { es: '/legal/privacidad', en: '/en/legal/privacy' } },
@@ -32,6 +31,18 @@ const SITE_PAGES = [
   id: string;
   paths: Record<Language, string>;
 }[];
+
+/**
+ * URL retiradas y la página a la que llevan ahora. /contacto se unificó con
+ * /aplicar (dic-2026): el formulario guiado y los canales directos viven en la
+ * misma página. El 301 lo hace public/_redirects; el router (App.tsx) lo repite
+ * para `vite dev` y `vite preview`, que no leen ese archivo. Al añadir una:
+ * también en _redirects.
+ */
+export const RETIRED_PATHS: Readonly<Record<string, string>> = {
+  '/contacto': '/aplicar',
+  '/en/contact': '/en/apply',
+};
 
 /**
  * Artículos de /insights, del más reciente al más antiguo. `id` es la clave

@@ -1,9 +1,14 @@
+import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import PageHeader from '../components/ui/PageHeader';
-import CTABanner from '../components/ui/CTABanner';
-import { CONTACT } from '../data/company';
-import { useReveal } from '../hooks/useReveal';
-import { trackContactClick } from '../lib/tracking';
+import { CONTACT } from '../../data/company';
+import { useReveal } from '../../hooks/useReveal';
+import { trackContactClick } from '../../lib/tracking';
+
+/**
+ * Canales directos (correo, teléfono y WhatsApp, ubicación) de la página de «Aplicar».
+ * Eran la página /contacto; desde dic-2026 viven aquí, debajo del formulario guiado.
+ * Los datos salen de data/company.ts y los textos de apply:channels.*
+ */
 
 function MailIcon({ className }: { className?: string }) {
   return (
@@ -31,14 +36,14 @@ function PinIcon({ className }: { className?: string }) {
   );
 }
 
-export default function Contact() {
-  const { t } = useTranslation('contact');
+export default function ContactChannels() {
+  const { t } = useTranslation('apply');
   const { ref, visible } = useReveal<HTMLDivElement>(0.1);
 
-  const cards = [
+  const cards: { icon: ReactNode; label: string; content: ReactNode }[] = [
     {
       icon: <MailIcon className="h-6 w-6" />,
-      label: t('emailLabel'),
+      label: t('channels.emailLabel'),
       content: (
         <a
           href={`mailto:${CONTACT.email}`}
@@ -51,7 +56,7 @@ export default function Contact() {
     },
     {
       icon: <PhoneIcon className="h-6 w-6" />,
-      label: t('phoneLabel'),
+      label: t('channels.phoneLabel'),
       content: (
         <div className="flex flex-col items-center gap-2">
           <a
@@ -68,50 +73,37 @@ export default function Contact() {
             onClick={() => trackContactClick('whatsapp')}
             className="text-sm font-medium text-accent-text underline-offset-4 hover:underline"
           >
-            {t('whatsapp')}
+            {t('channels.whatsapp')}
           </a>
         </div>
       ),
     },
     {
       icon: <PinIcon className="h-6 w-6" />,
-      label: t('locationLabel'),
-      content: <p className="font-medium text-carbon">{t('location')}</p>,
+      label: t('channels.locationLabel'),
+      content: <p className="font-medium text-carbon">{t('channels.location')}</p>,
     },
   ];
 
   return (
-    <>
-      <PageHeader title={t('header.title')} subtitle={t('header.subtitle')} />
-
-      <section className="relative bg-surface py-24">
-        <div className="mx-auto max-w-6xl px-6">
-          <div ref={ref} className="grid gap-8 md:grid-cols-3">
-            {cards.map(({ icon, label, content }, index) => (
-              <div
-                key={label}
-                className={`rounded-xl bg-paper p-8 text-center shadow-sm transition-all duration-700 ease-out motion-reduce:transition-none ${
-                  visible
-                    ? 'translate-y-0 opacity-100'
-                    : 'translate-y-10 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100'
-                }`}
-                style={{ transitionDelay: `${index * 120}ms` }}
-              >
-                <div className="mx-auto mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-accent/15 text-accent-text">
-                  {icon}
-                </div>
-                <h2 className="mb-3 text-sm font-semibold uppercase tracking-wider text-carbon-soft/75">
-                  {label}
-                </h2>
-                {content}
-              </div>
-            ))}
+    <div ref={ref} className="grid gap-8 md:grid-cols-3">
+      {cards.map(({ icon, label, content }, index) => (
+        <div
+          key={label}
+          className={`rounded-xl border border-carbon/10 bg-surface p-8 text-center shadow-sm transition-all duration-700 ease-out motion-reduce:transition-none ${
+            visible
+              ? 'translate-y-0 opacity-100'
+              : 'translate-y-10 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100'
+          }`}
+          style={{ transitionDelay: `${index * 120}ms` }}
+        >
+          <div className="mx-auto mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-accent/15 text-accent-text">
+            {icon}
           </div>
+          <h3 className="mb-3 text-sm font-semibold uppercase tracking-wider text-carbon-soft/75">{label}</h3>
+          {content}
         </div>
-      </section>
-
-      {/* Llamado a la acción en contacto */}
-      <CTABanner secondary="how" />
-    </>
+      ))}
+    </div>
   );
 }

@@ -43,8 +43,7 @@ Modelo Forward Deployed: nos embebemos en el contexto, el stack y los datos del 
 - [Nosotros](https://web.axenorcorporations.com/nosotros) · [About](https://web.axenorcorporations.com/en/about)
 - [Glosario](https://web.axenorcorporations.com/glosario) · [Glossary](https://web.axenorcorporations.com/en/glossary)
 - [Insights (español)](https://web.axenorcorporations.com/insights) · [Insights (English)](https://web.axenorcorporations.com/en/insights)
-- [Contacto](https://web.axenorcorporations.com/contacto) · [Contact](https://web.axenorcorporations.com/en/contact)
-- [Aplicar](https://web.axenorcorporations.com/aplicar) · [Apply](https://web.axenorcorporations.com/en/apply)
+- [Aplicar y contacto](https://web.axenorcorporations.com/aplicar) · [Apply and contact](https://web.axenorcorporations.com/en/apply)
 
 ## Contacto / Contact
 - Email: contact@axenorcorporations.com

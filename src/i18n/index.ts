@@ -21,7 +21,7 @@ export function initI18n(lng: Language): void {
     .init({
       ...baseOptions,
       lng,
-      ns: ['common', 'services', 'how', 'contact', 'apply', 'about'],
+      ns: ['common', 'services', 'how', 'apply', 'about'],
     });
 
   i18n.on('languageChanged', (changed) => {
