@@ -14,7 +14,6 @@ export const NAV_ROUTES = [
   { path: '/casos', key: 'casos' },
   { path: '/como-trabajamos', key: 'comoTrabajamos' },
   { path: '/nosotros', key: 'nosotros' },
-  { path: '/aplicar', key: 'contacto' },
 ] as const;
 
 export const APPLY_ROUTE = { path: '/aplicar', key: 'aplicar' } as const;
