@@ -41,3 +41,8 @@ En Search Console, rendimiento de los últimos tres meses:
 - **Ficha del negocio:** el pie y los datos estructurados llevan la sede de atención (`OFFICE`, en `src/data/company.ts`). Falta confirmar los días de atención para publicar el horario en los datos estructurados.
 - **Política de privacidad:** apartados nuevos 7.1 y 7.2 (derechos por ley, cómo ejercerlos y plazos). Borrador para revisión de Martín.
 - **Medición:** las variables están en `docs/MEDICION.md`.
+
+## Títulos y descripciones
+
+- **Título:** como máximo 60 caracteres con la marca incluida. `withBrand()` (en `src/lib/seo.ts`) añade «· Axenor Corporations»; si no cabe, «· Axenor»; si tampoco, deja el título solo. El nombre legal (S.A.S) no va en los títulos. La página de inicio lleva la marca escrita en su propio título.
+- **Descripción:** entre 110 y 160 caracteres, en los dos idiomas.

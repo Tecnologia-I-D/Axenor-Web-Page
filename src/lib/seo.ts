@@ -21,7 +21,20 @@ export const DEFAULT_IMAGES: Record<Language, ShareImage> = {
   },
 };
 
-const BRAND = 'Axenor Corporations S.A.S';
+// En los títulos va el nombre comercial; el nombre legal queda para los textos legales.
+const BRAND = 'Axenor Corporations';
+const BRAND_SHORT = 'Axenor';
+/** Largo del título que un buscador suele mostrar completo. */
+const TITLE_MAX = 60;
+
+/** Título con la marca al final. Si no cabe, la marca corta; si tampoco, el título solo. */
+export function withBrand(raw: string): string {
+  for (const brand of [BRAND, BRAND_SHORT]) {
+    const full = `${raw} · ${brand}`;
+    if (full.length <= TITLE_MAX) return full;
+  }
+  return raw;
+}
 
 const OG_LOCALES: Record<Language, string> = { es: 'es_CO', en: 'en_US' };
 
@@ -102,7 +115,7 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
   if (!page) {
     // Ruta desconocida (404): título genérico y noindex.
     return {
-      title: `${t('notFound.title')} · ${BRAND}`,
+      title: withBrand(t('notFound.title')),
       description: t('notFound.text'),
       path: pathname,
       lang,
@@ -115,7 +128,7 @@ export function routeSeo(pathname: string, t: (key: string) => string, lang: Lan
   const prefix = meta.key ? `${meta.key}.` : '';
   const rawTitle = t(`${prefix}meta.title`);
   return {
-    title: meta.bare ? rawTitle : `${rawTitle} · ${BRAND}`,
+    title: meta.bare ? rawTitle : withBrand(rawTitle),
     description: t(`${prefix}meta.description`),
     path: page.paths[lang],
     lang,

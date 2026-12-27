@@ -113,7 +113,7 @@
     "networkDown": {
       "meta": {
         "title": "Does your company network go down and nobody knows why?",
-        "description": "What to check when the network or the servers fail with no clear cause: measurement, design, segmentation and documentation. Infrastructure for companies in Bogotá."
+        "description": "What to check when the network or the servers fail with no clear cause: measurement, design, segmentation and documentation. Infrastructure in Bogotá."
       },
       "name": "The network goes down and nobody knows why",
       "title": "The network goes down or slows and nobody knows why?",

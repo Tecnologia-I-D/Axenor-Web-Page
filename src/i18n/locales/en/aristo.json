@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Case study: Aristo, ISO 15189 self-assessment",
-    "description": "How Axenor designed and built Aristo's platform: an ISO 15189:2022 self-assessment for clinical laboratories, with a scoring engine, an AI-written report and an English version."
+    "description": "How Axenor designed and built Aristo's platform: an ISO 15189:2022 self-assessment for clinical laboratories, with a scoring engine and an AI-written report."
   },
   "frame": {
     "label": "Aristo · demo environment"
