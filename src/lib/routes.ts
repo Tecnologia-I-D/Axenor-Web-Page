@@ -1,5 +1,6 @@
 import type { ServiceKey } from '../data/services';
 import { DEFAULT_LANGUAGE, LANGUAGES, type Language } from '../i18n/config';
+import ARTICLE_REGISTRY from '../data/articles.json';
 
 /**
  * Páginas del sitio y su URL en cada idioma: español sin prefijo (las URLs de
@@ -27,6 +28,7 @@ const SITE_PAGES = [
   { id: 'privacy', paths: { es: '/legal/privacidad', en: '/en/legal/privacy' } },
   { id: 'terms', paths: { es: '/legal/terminos', en: '/en/legal/terms' } },
   { id: 'insights', paths: { es: '/insights', en: '/en/insights' } },
+  { id: 'problems', paths: { es: '/problemas', en: '/en/problems' } },
 ] as const satisfies readonly {
   id: string;
   paths: Record<Language, string>;
@@ -45,33 +47,25 @@ export const RETIRED_PATHS: Readonly<Record<string, string>> = {
 };
 
 /**
- * Artículos de /insights, del más reciente al más antiguo. `id` es la clave
- * del artículo en insights.json (título, descripción y tarjeta del índice) y
- * el sufijo de su namespace propio, `insight-<id>` (el cuerpo). Cada artículo
- * se publica en los dos idiomas con un slug propio en cada uno; las fechas van
- * en ISO (AAAA-MM-DD) y alimentan el JSON-LD Article.
+ * Artículos de /insights, del más reciente al más antiguo. El registro es
+ * src/data/articles.json: `id` es la clave del artículo en insights.json
+ * (título, descripción y tarjeta del índice) y el sufijo de su namespace
+ * propio, `insight-<id>` (el cuerpo). Cada artículo se publica en los dos
+ * idiomas con un slug propio en cada uno; las fechas van en ISO (AAAA-MM-DD)
+ * y alimentan el JSON-LD Article.
  *
- * Artículo nuevo: entrada aquí, `articles.<id>` en insights.json (es/en), los
- * dos insight-<id>.json y sus URL en public/sitemap.xml y llms*.txt.
+ * Artículo nuevo: no se escribe a mano. Los artículos esperan en insights/cola
+ * y `npm run insights:publicar` pasa el siguiente: registro, textos, sitemap y
+ * llms*.txt (insights/LEEME.md).
  */
-export const ARTICLES = [
-  {
-    id: 'fde',
-    slugs: {
-      es: 'que-es-forward-deployed-engineering',
-      en: 'what-is-forward-deployed-engineering',
-    },
-    published: '2026-10-15',
-    modified: '2026-10-15',
-  },
-] as const satisfies readonly {
+export interface Article {
   id: string;
   slugs: Record<Language, string>;
   published: string;
   modified: string;
-}[];
+}
 
-export type Article = (typeof ARTICLES)[number];
+export const ARTICLES: readonly Article[] = ARTICLE_REGISTRY;
 
 /** URL de un artículo en `lng`: /insights/<slug> o /en/insights/<slug>. */
 export function articlePath(article: Article, lng: Language): string {
@@ -109,13 +103,66 @@ const SERVICE_PAGES = (Object.keys(SERVICE_SLUGS) as ServiceKey[]).map((service)
   paths: { es: servicePath(service, 'es'), en: servicePath(service, 'en') },
 }));
 
+/**
+ * Páginas por problema: dichas como las dice quien busca, y cada una lleva al
+ * servicio que lo resuelve. Viven en /problemas/<slug> y /en/problems/<slug>;
+ * sus textos, en problems.json (items.<clave>). Problema nuevo: entrada aquí y
+ * en PROBLEM_SERVICE, `items.<clave>` en problems.json (es/en) y sus URL en
+ * public/sitemap.xml y llms*.txt.
+ */
+const PROBLEM_SLUGS = {
+  exposed: { es: 'no-sabemos-que-esta-expuesto', en: 'we-do-not-know-what-is-exposed' },
+  aiPilot: { es: 'piloto-de-ia-que-no-llega-a-produccion', en: 'ai-pilot-stuck-before-production' },
+  cloudBill: { es: 'la-factura-de-la-nube-no-deja-de-subir', en: 'cloud-bill-keeps-growing' },
+  networkDown: { es: 'la-red-se-cae-y-nadie-sabe-por-que', en: 'network-keeps-going-down' },
+  singlePerson: { es: 'un-sistema-critico-depende-de-una-persona', en: 'critical-system-depends-on-one-person' },
+  spreadsheets: { es: 'la-operacion-vive-en-hojas-de-calculo', en: 'operations-run-on-spreadsheets' },
+  proof: { es: 'un-cliente-pide-pruebas-de-seguridad', en: 'a-customer-asks-for-proof-of-security' },
+  legacy: { es: 'un-sistema-heredado-que-nadie-se-atreve-a-tocar', en: 'a-legacy-system-nobody-dares-to-touch' },
+  backups: { es: 'las-copias-de-seguridad-nunca-se-han-probado', en: 'backups-have-never-been-tested' },
+  shadowAi: { es: 'el-equipo-usa-ia-sin-reglas', en: 'the-team-uses-ai-without-rules' },
+  migration: { es: 'migrar-a-la-nube-sin-detener-la-operacion', en: 'migrating-to-the-cloud-without-stopping-operations' },
+  outages: { es: 'nos-enteramos-de-las-caidas-por-los-clientes', en: 'we-find-out-about-outages-from-customers' },
+} as const satisfies Record<string, Record<Language, string>>;
+
+export type ProblemKey = keyof typeof PROBLEM_SLUGS;
+export const PROBLEM_KEYS = Object.keys(PROBLEM_SLUGS) as ProblemKey[];
+
+/** El servicio al que lleva cada problema. */
+export const PROBLEM_SERVICE: Record<ProblemKey, ServiceKey> = {
+  exposed: 'cybersecurity',
+  aiPilot: 'ai',
+  cloudBill: 'cloud',
+  networkDown: 'infrastructure',
+  singlePerson: 'critical',
+  spreadsheets: 'software',
+  proof: 'cybersecurity',
+  legacy: 'software',
+  backups: 'infrastructure',
+  shadowAi: 'ai',
+  migration: 'cloud',
+  outages: 'critical',
+};
+
+/** URL de un problema en `lng`: /problemas/<slug> o /en/problems/<slug>. */
+export function problemPath(problem: ProblemKey, lng: Language): string {
+  return `${lng === 'en' ? '/en/problems' : '/problemas'}/${PROBLEM_SLUGS[problem][lng]}`;
+}
+
+const PROBLEM_PAGES = PROBLEM_KEYS.map((problem) => ({
+  id: 'problem' as const,
+  problem,
+  paths: { es: problemPath(problem, 'es'), en: problemPath(problem, 'en') },
+}));
+
 export type ServicePage = (typeof SERVICE_PAGES)[number];
+export type ProblemPage = (typeof PROBLEM_PAGES)[number];
 export type ArticlePage = (typeof ARTICLE_PAGES)[number];
-export type Page = (typeof SITE_PAGES)[number] | ServicePage | ArticlePage;
+export type Page = (typeof SITE_PAGES)[number] | ServicePage | ArticlePage | ProblemPage;
 export type PageId = Page['id'];
 
 /** Todas las páginas: las del sitio, una por servicio y un artículo por entrada de ARTICLES. */
-export const PAGES: readonly Page[] = [...SITE_PAGES, ...SERVICE_PAGES, ...ARTICLE_PAGES];
+export const PAGES: readonly Page[] = [...SITE_PAGES, ...SERVICE_PAGES, ...ARTICLE_PAGES, ...PROBLEM_PAGES];
 
 const EN_PREFIX = '/en';
 
@@ -144,6 +191,12 @@ export function findArticle(pathname: string): Article | undefined {
 export function findService(pathname: string): ServiceKey | undefined {
   const page = findPage(pathname);
   return page?.id === 'service' ? page.service : undefined;
+}
+
+/** Problema de una URL de /problemas/<slug> (en cualquier idioma). */
+export function findProblem(pathname: string): ProblemKey | undefined {
+  const page = findPage(pathname);
+  return page?.id === 'problem' ? page.problem : undefined;
 }
 
 /**

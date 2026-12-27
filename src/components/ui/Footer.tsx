@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import InstagramIcon from './InstagramIcon';
 import LinkedInIcon from './LinkedInIcon';
 import Logo from './Logo';
-import { APPLY_ROUTE, COMPANY_INSTAGRAM, COMPANY_LINKEDIN, CONTACT, NAV_ROUTES } from '../../data/company';
+import { APPLY_ROUTE, COMPANY_INSTAGRAM, COMPANY_LINKEDIN, CONTACT, NAV_ROUTES, OFFICE } from '../../data/company';
 import { usePrivacyStore } from '../../store/usePrivacyStore';
 import { trackContactClick } from '../../lib/tracking';
 
@@ -61,6 +61,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/problemas" className="text-sm text-paper/70 transition-colors hover:text-accent-on-dark">
+                {t('footer.problems')}
+              </Link>
+            </li>
+            <li>
               <Link to="/glosario" className="text-sm text-paper/70 transition-colors hover:text-accent-on-dark">
                 {t('footer.glossary')}
               </Link>
@@ -83,7 +88,12 @@ export default function Footer() {
                 {CONTACT.phoneDisplay}
               </a>
             </li>
-            <li>Bogotá, Colombia</li>
+            <li>
+              {OFFICE.street}, {OFFICE.district}
+              <br />
+              {OFFICE.city}, Colombia
+            </li>
+            <li>{t('footer.hours')}</li>
           </ul>
         </div>
       </div>

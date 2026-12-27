@@ -8,7 +8,10 @@
     "build": "tsc --noEmit && tsc -p functions/tsconfig.json --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
-    "audit:prod": "npm audit --omit=dev --audit-level=high"
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "insights:revisar": "node scripts/insights.mjs revisar",
+    "insights:cola": "node scripts/insights.mjs cola",
+    "insights:publicar": "node scripts/insights.mjs publicar"
   },
   "dependencies": {
     "@react-three/fiber": "^9.0.0",

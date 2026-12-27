@@ -8,7 +8,13 @@
     "case": "Un caso real",
     "viewCase": "Ver el caso",
     "faq": "Preguntas frecuentes",
-    "more": "Otros servicios"
+    "more": "Otros servicios",
+    "audience": "Para quién es",
+    "related": "Casos frecuentes",
+    "viewProblem": "Ver qué hacer",
+    "process": "Cómo lo trabajamos",
+    "processLead": "Las cuatro fases de nuestro modelo, aplicadas a este servicio.",
+    "depth": "A fondo"
   },
   "items": {
     "cybersecurity": {
@@ -24,6 +30,101 @@
         "Un cliente o una auditoría pide pruebas de tu seguridad.",
         "Hay accesos compartidos y copias que nunca se han probado."
       ],
+      "audience": [
+        "Empresas que nunca han hecho un diagnóstico de seguridad.",
+        "Equipos a los que un cliente o un auditor les pide evidencia de sus controles.",
+        "Operaciones que ya tuvieron un incidente y no quieren repetirlo."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Acordamos el alcance y la métrica: qué sistemas entran, qué accesos necesitamos y cómo se medirá el avance, por ejemplo hallazgos críticos cerrados o tiempo de detección."
+        },
+        {
+          "title": "Discovery",
+          "text": "Levantamos el inventario y medimos la exposición real: lo publicado en internet, las cuentas, las actualizaciones pendientes y el estado de las copias."
+        },
+        {
+          "title": "Delivery",
+          "text": "Corregimos por riesgo y junto a tu equipo. Primero va lo que es fácil de aprovechar y toca datos o dinero. Cada corrección se verifica."
+        },
+        {
+          "title": "Medición",
+          "text": "Dejamos el monitoreo y el plan de respuesta funcionando, y reportamos contra la métrica acordada al inicio."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Qué revisamos primero",
+          "paragraphs": [
+            "Empezamos por donde empieza un atacante: lo que se ve desde fuera y las cuentas. En casi todas las empresas el orden es este:"
+          ],
+          "list": [
+            "**Exposición a internet:** servicios publicados, accesos remotos, paneles de administración y dominios olvidados.",
+            "**Identidades:** cuentas de administrador, cuentas compartidas, personas que ya no están y dónde falta la verificación en dos pasos.",
+            "**Actualizaciones:** sistemas y aplicaciones sin soporte o con parches pendientes.",
+            "**Copias de seguridad:** si existen, si están aisladas y si alguien probó restaurarlas.",
+            "**Terceros:** qué proveedores entran a tus sistemas y con qué permisos."
+          ]
+        },
+        {
+          "title": "Cómo priorizamos",
+          "paragraphs": [
+            "Un informe con cientos de hallazgos no protege a nadie. Ordenamos cada uno con dos preguntas: qué tan fácil es aprovecharlo y cuánto afectaría al negocio.",
+            "El resultado llega en dos niveles. Un resumen para la dirección, con el riesgo dicho en términos de operación. Y el detalle técnico para quien corrige. Lo que se decide no corregir queda escrito como riesgo aceptado, con un responsable."
+          ]
+        },
+        {
+          "title": "Qué queda funcionando",
+          "paragraphs": [
+            "El trabajo termina cuando la seguridad se sostiene sin nosotros en la sala:"
+          ],
+          "list": [
+            "Monitoreo con alertas que alguien atiende.",
+            "Un plan de respuesta escrito y probado.",
+            "Altas y bajas de accesos con un responsable.",
+            "Calendario de revisiones y de actualizaciones.",
+            "Evidencias ordenadas para clientes y auditorías."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Se repiten en empresas de todos los tamaños:"
+          ],
+          "list": [
+            "Comprar una herramienta antes de saber qué hay que proteger.",
+            "Hacer la prueba de penetración y archivar el informe.",
+            "Dejar la seguridad solo en manos de tecnología, sin la dirección.",
+            "Tener copias de seguridad que nunca se han restaurado.",
+            "Dar permisos de administrador «mientras tanto» y no retirarlos."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "Poco, pero imprescindible:"
+          ],
+          "list": [
+            "Una persona de contacto con autoridad para decidir.",
+            "Accesos de lectura a los sistemas que entran en el alcance.",
+            "El inventario que exista, aunque esté incompleto.",
+            "Una ventana acordada para las pruebas que puedan afectar el servicio."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Hallazgos críticos abiertos y tiempo en cerrarlos.",
+            "Cuentas con verificación en dos pasos.",
+            "Sistemas al día en actualizaciones.",
+            "Tiempo entre un evento y su detección."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Por dónde empieza una empresa que nunca ha revisado su seguridad?",
@@ -36,6 +137,18 @@
         {
           "q": "¿Qué hacer si ya tuvimos un incidente?",
           "a": "Contenerlo sin borrar la evidencia: aislar los equipos afectados, conservar los registros, cambiar las credenciales y revisar las copias antes de restaurar. Si hubo datos personales, en Colombia el incidente se reporta a la SIC a más tardar dentro de los 15 días hábiles siguientes a su detección, según su [guía de gestión de incidentes](https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Después se corrige la causa, no solo el síntoma."
+        },
+        {
+          "q": "¿Cada cuánto conviene revisar la seguridad?",
+          "a": "Depende de qué tanto cambie tu operación. Conviene revisarla después de cada cambio importante, como un sistema nuevo, una migración o una sede, y también de forma periódica aunque nada cambie, porque aparecen fallas nuevas en lo que ya tienes."
+        },
+        {
+          "q": "¿La ciberseguridad es solo un tema de tecnología?",
+          "a": "No. Buena parte del riesgo está en cómo se trabaja: quién tiene acceso a qué, cómo se aprueban los pagos y qué hace cada persona cuando recibe un correo extraño. Por eso el diagnóstico mira procesos y personas, además de equipos."
+        },
+        {
+          "q": "¿Necesitamos un equipo de seguridad propio?",
+          "a": "No necesariamente. Muchas empresas operan su seguridad con un responsable interno y un aliado que monitorea y responde. Lo que no puede faltar es alguien dentro de la empresa con autoridad para decidir cuando hay un incidente."
         }
       ]
     },
@@ -52,6 +165,94 @@
         "Pagas varias herramientas que no se hablan entre sí.",
         "El sistema actual frena lo que quieres vender."
       ],
+      "audience": [
+        "Empresas con un proceso propio que ninguna herramienta del mercado cubre.",
+        "Equipos que sostienen la operación con hojas de cálculo y tareas manuales.",
+        "Negocios que necesitan conectar sistemas que hoy no se hablan."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Definimos el problema, las personas que lo viven y la métrica: horas de un proceso, errores, tiempo de respuesta. Medimos cómo está hoy."
+        },
+        {
+          "title": "Discovery",
+          "text": "Recorremos el proceso real con quienes lo ejecutan, excepciones incluidas, y acotamos la primera versión."
+        },
+        {
+          "title": "Delivery",
+          "text": "Entregas cortas que se usan de verdad, con pruebas automatizadas y despliegues repetibles desde el primer día."
+        },
+        {
+          "title": "Medición",
+          "text": "Comparamos contra la línea base y, con ese dato, decidimos contigo qué sigue."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Cómo acotamos la primera versión",
+          "paragraphs": [
+            "La primera versión resuelve una sola cosa completa, de principio a fin, para un grupo pequeño de usuarios. Preferimos un flujo terminado a cinco a medias, porque solo lo que se usa enseña qué falta.",
+            "Todo lo demás queda en una lista ordenada por impacto, que se revisa después de cada entrega. Así los cambios de opinión llegan cuando todavía son baratos."
+          ]
+        },
+        {
+          "title": "Lo que no se ve y sostiene el sistema",
+          "paragraphs": [
+            "Buena parte del trabajo no aparece en ninguna pantalla, y es lo que permite cambiar el sistema sin romperlo:"
+          ],
+          "list": [
+            "**Pruebas automatizadas** que avisan cuando un cambio daña algo que funcionaba.",
+            "**Despliegues repetibles,** con vuelta atrás.",
+            "**Registros y monitoreo** para saber qué pasó antes de que alguien llame.",
+            "**Seguridad desde el diseño:** autenticación, permisos y manejo de datos.",
+            "**Documentación** para que otro equipo pueda continuarlo."
+          ]
+        },
+        {
+          "title": "Integrar antes que reemplazar",
+          "paragraphs": [
+            "Rara vez conviene botar lo que ya funciona. Conectamos el sistema nuevo con el contable, el CRM o las hojas de cálculo que la operación todavía necesita, y retiramos lo viejo por partes, cuando lo nuevo ya demostró que lo cubre."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Son los que más alargan un proyecto:"
+          ],
+          "list": [
+            "Escribir cien páginas de requisitos antes de mostrarle algo a un usuario.",
+            "Construir todo y salir a producción una sola vez, al final.",
+            "Dejar la seguridad y las pruebas para después.",
+            "No nombrar a alguien del negocio que decida prioridades.",
+            "Medir el avance solo por funciones entregadas."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "El software sale bien cuando el negocio participa:"
+          ],
+          "list": [
+            "Una persona del negocio que decida prioridades cada semana.",
+            "Acceso a los usuarios que van a usar el sistema.",
+            "Datos reales, o una copia anonimizada, para probar.",
+            "Acceso a los sistemas con los que hay que integrarse."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Tiempo que tarda el proceso de principio a fin.",
+            "Errores o reprocesos por semana.",
+            "Horas de trabajo manual que se liberan.",
+            "Uso real: cuántas personas lo abren y completan la tarea."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Cuándo conviene software a la medida y cuándo una herramienta ya hecha?",
@@ -64,6 +265,18 @@
         {
           "q": "¿Quién lo mantiene después de salir a producción?",
           "a": "Se acuerda desde el principio. Puede hacerlo tu equipo, con documentación y acompañamiento en la entrega, o podemos seguir operándolo con un servicio de soporte. Todo software en uso necesita actualizaciones de seguridad, copias, monitoreo y ajustes, así que conviene incluirlo en el presupuesto desde el inicio."
+        },
+        {
+          "q": "¿Cómo se decide qué entra en la primera versión?",
+          "a": "Por el problema que más pesa en la operación. La primera versión resuelve ese punto de principio a fin; lo demás se ordena por valor y entra en las entregas siguientes."
+        },
+        {
+          "q": "¿Qué pasa con el software después de la entrega?",
+          "a": "Queda documentado y con un plan de operación: quién lo mantiene, cómo se despliegan los cambios y cómo se atienden las fallas. Esa parte se acuerda antes de empezar, no al final."
+        },
+        {
+          "q": "¿Trabajan sobre un sistema que ya existe?",
+          "a": "Sí. Antes de proponer una reescritura revisamos el código, los datos y la forma en que se despliega. Muchas veces lo sensato es estabilizarlo, cubrirlo con pruebas y modernizarlo por partes."
         }
       ]
     },
@@ -80,6 +293,100 @@
         "Tu equipo pierde horas buscando información que ya existe.",
         "Ya usan IA, sin reglas sobre qué datos se pueden compartir."
       ],
+      "audience": [
+        "Empresas con un piloto de IA que no ha pasado a producción.",
+        "Equipos con mucha información en documentos y poco tiempo para consultarla.",
+        "Operaciones con tareas repetitivas de lectura, clasificación o respuesta."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Una tarea concreta, los datos a los que se puede acceder y la métrica, con su línea base medida antes de empezar."
+        },
+        {
+          "title": "Discovery",
+          "text": "Calidad y permisos de los datos, un conjunto de casos reales para evaluar y la lista de lo que el sistema no debe hacer."
+        },
+        {
+          "title": "Delivery",
+          "text": "Una primera versión con usuarios reales, con límites, registro de cada respuesta y revisión humana donde hace falta."
+        },
+        {
+          "title": "Medición",
+          "text": "Calidad, costo y tiempo de respuesta contra la línea base. Con ese dato se decide si se amplía."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Cómo se elige el primer caso",
+          "paragraphs": [
+            "El mejor primer caso rara vez es el más ambicioso. Buscamos uno que cumpla esto:"
+          ],
+          "list": [
+            "Una tarea que ya se hace a mano y se repite.",
+            "Información disponible y con permisos claros.",
+            "Un error que se pueda detectar y corregir.",
+            "Alguien del negocio que responda por el resultado.",
+            "Una medida de antes y de después."
+          ]
+        },
+        {
+          "title": "Lo que separa una demo de un sistema",
+          "paragraphs": [
+            "Una demo funciona con diez preguntas elegidas. Un sistema funciona con las que nadie previó. La diferencia está en lo que rodea al modelo:"
+          ],
+          "list": [
+            "Un conjunto de evaluación con casos reales, que se corre antes de cada cambio.",
+            "Límites sobre lo que el sistema puede hacer y con qué datos.",
+            "Registro de cada respuesta, con su fuente.",
+            "Una persona que revisa las decisiones delicadas."
+          ]
+        },
+        {
+          "title": "Costos y dependencia bajo control",
+          "paragraphs": [
+            "El costo de un sistema de IA depende del volumen, de cuánto se le envía al modelo y del modelo elegido. Lo medimos por tarea resuelta y usamos el modelo más pequeño que cumple la calidad acordada.",
+            "La arquitectura separa tu lógica y tus datos del proveedor del modelo, para poder cambiarlo cuando aparezca uno que rinda más o cueste menos."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Explican buena parte de los pilotos que se quedan en piloto:"
+          ],
+          "list": [
+            "Empezar por el modelo y buscarle después un problema.",
+            "Probar con diez ejemplos bonitos y dar el piloto por bueno.",
+            "Dejar que cada persona use la herramienta que quiera, sin reglas sobre los datos.",
+            "No medir cómo se hacía la tarea antes.",
+            "Automatizar decisiones delicadas sin revisión humana."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "La tecnología es la parte fácil. Lo que no podemos poner nosotros:"
+          ],
+          "list": [
+            "Una persona del negocio que conozca la tarea y responda por el resultado.",
+            "Acceso a los documentos o datos, con sus permisos.",
+            "Ejemplos reales de preguntas y de respuestas correctas.",
+            "Las reglas sobre qué información no puede salir de la empresa."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Respuestas correctas en el conjunto de evaluación.",
+            "Tiempo que tarda la tarea, antes y después.",
+            "Costo por tarea resuelta.",
+            "Casos que todavía necesitan a una persona."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Por qué tantos pilotos de IA no llegan a producción?",
@@ -92,6 +399,18 @@
         {
           "q": "¿Cómo se controla que la IA no invente respuestas?",
           "a": "El riesgo no desaparece del todo, pero se controla. El sistema responde a partir de tus documentos y muestra la fuente, avisa cuando no tiene información suficiente y se evalúa con preguntas reales antes y después de publicarlo. Las decisiones delicadas las revisa una persona. El NIST llama a este fenómeno «confabulación» y lo incluye entre los [riesgos de la IA generativa](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)."
+        },
+        {
+          "q": "¿Qué necesita una empresa antes de usar IA?",
+          "a": "Un problema concreto, datos o documentos accesibles y una forma de medir si la operación mejoró. Sin esas tres cosas, un proyecto de IA se queda en demostración."
+        },
+        {
+          "q": "¿Dónde quedan los datos de la empresa?",
+          "a": "Se define antes de empezar: qué información puede salir de tu infraestructura, cuál no y con qué proveedor se procesa. Esa decisión condiciona la arquitectura y por eso va primero."
+        },
+        {
+          "q": "¿Necesitamos entrenar un modelo propio?",
+          "a": "Casi nunca al comienzo. La mayoría de los casos se resuelve conectando un modelo existente a tus documentos y a tus sistemas. Entrenar o ajustar un modelo tiene sentido cuando hay muchos datos propios y una tarea muy específica que los modelos generales no resuelven bien."
         }
       ]
     },
@@ -108,6 +427,106 @@
         "La factura de nube crece y nadie sabe explicar por qué.",
         "Una aplicación quedó en un entorno de prueba y ya tiene usuarios."
       ],
+      "audience": [
+        "Empresas que van a migrar a la nube sin detener la operación.",
+        "Equipos cuya factura de nube crece sin que nadie sepa por qué.",
+        "Operaciones en la nube que nunca han revisado su arquitectura ni su seguridad."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Inventario de cargas, accesos y métrica: disponibilidad, costo mensual o tiempo de despliegue. Medimos el punto de partida."
+        },
+        {
+          "title": "Discovery",
+          "text": "Clasificamos cada carga: se mueve tal cual, se ajusta, se rediseña, se queda o se retira. Mapeamos sus dependencias."
+        },
+        {
+          "title": "Delivery",
+          "text": "Migramos por etapas, cada una con su prueba y su plan para volver atrás. La infraestructura queda definida como código."
+        },
+        {
+          "title": "Medición",
+          "text": "Costos por servicio, alertas de presupuesto y una revisión periódica contra la métrica acordada."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Qué se decide antes de mover nada",
+          "paragraphs": [
+            "Una migración sale bien o mal en la planeación. Antes de tocar un servidor dejamos resuelto:"
+          ],
+          "list": [
+            "Qué cargas van primero y cuáles no van.",
+            "Dónde quedan los datos y qué regulación les aplica.",
+            "Cómo se conecta la nube con lo que sigue en tus instalaciones.",
+            "Quién puede crear recursos y con qué límites.",
+            "Cómo se vuelve atrás si una etapa falla.",
+            "Qué pasa con las licencias que hoy están atadas a tus servidores."
+          ]
+        },
+        {
+          "title": "Por qué sube la factura",
+          "paragraphs": [
+            "La nube cobra por lo que se deja encendido, se use o no. Las causas se repiten: máquinas más grandes de lo necesario, entornos de prueba que nunca se apagan, discos y copias que nadie borra, y tráfico de salida que no estaba en las cuentas.",
+            "El control empieza por etiquetar cada recurso con su dueño y su propósito, poner presupuestos con alertas y revisar el gasto como se revisa cualquier otro costo de operación.",
+            "La nube tampoco es siempre la respuesta. Hay cargas estables y predecibles que cuestan menos en servidores propios, y un modelo híbrido deja cada cosa donde rinde más. Esa cuenta se hace antes de migrar, con los números de tu operación."
+          ]
+        },
+        {
+          "title": "Lo que queda al terminar",
+          "paragraphs": [
+            "Además de las cargas funcionando, tu equipo recibe:"
+          ],
+          "list": [
+            "Infraestructura definida como código y versionada.",
+            "Despliegues automáticos, con vuelta atrás.",
+            "Copias y recuperación probadas.",
+            "Un tablero de costos por servicio.",
+            "Documentación de arquitectura y de operación.",
+            "Un procedimiento de recuperación ante desastres, ensayado.",
+            "Una revisión de permisos: quién puede hacer qué."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Casi todos se pagan en la factura o en una caída:"
+          ],
+          "list": [
+            "Mover todo tal cual y esperar que salga más barato.",
+            "Migrar sin un plan para volver atrás.",
+            "Dar permisos amplios para ir más rápido y no revisarlos después.",
+            "No etiquetar los recursos: nadie sabe de quién es cada gasto.",
+            "Tratar la nube como un proyecto que termina, cuando es una operación que continúa."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "Para planear sin suposiciones:"
+          ],
+          "list": [
+            "El inventario de aplicaciones y servidores, con sus responsables.",
+            "Acceso de lectura a la infraestructura actual y a la facturación.",
+            "Las ventanas en que se puede intervenir cada sistema.",
+            "Una persona que decida prioridades entre costo, velocidad y riesgo."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Costo mensual por servicio, comparado con la línea base.",
+            "Disponibilidad de cada carga migrada.",
+            "Tiempo para desplegar un cambio.",
+            "Tiempo para recuperar un servicio desde una copia.",
+            "Recursos sin dueño o sin etiqueta."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Cuánto tarda una migración a la nube?",
@@ -120,6 +539,18 @@
         {
           "q": "¿Podemos dejar una parte en nuestros servidores?",
           "a": "Sí. Es un [modelo híbrido](https://csrc.nist.gov/pubs/sp/800/145/final): algunas cargas siguen en tus equipos y otras van a la nube, conectadas entre sí. Conviene cuando hay equipos recientes, aplicaciones que necesitan respuesta inmediata o datos que deben quedarse en tus instalaciones. Exige cuidar la conexión, los accesos y las copias en ambos lados."
+        },
+        {
+          "q": "¿Todo debe ir a la nube?",
+          "a": "No. Hay cargas que conviene dejar en servidores propios por costo, por latencia o por regulación. La decisión se toma sistema por sistema."
+        },
+        {
+          "q": "¿Qué es lo primero en una migración?",
+          "a": "El inventario: qué sistemas hay, de qué dependen y cuáles no pueden detenerse. Con eso se define el orden y se prueba la vuelta atrás antes de mover lo crítico."
+        },
+        {
+          "q": "¿Con qué proveedor de nube trabajan?",
+          "a": "Con el que mejor se ajuste a tu caso. La elección depende de lo que ya usas, de dónde deben quedar los datos, de las habilidades de tu equipo y del costo total. Trabajamos sobre las principales nubes públicas y sobre entornos híbridos."
         }
       ]
     },
@@ -136,6 +567,101 @@
         "Si un servidor falla, la empresa se detiene.",
         "Hay copias de seguridad, pero nadie ha intentado restaurarlas."
       ],
+      "audience": [
+        "Empresas que abren o renuevan una sede.",
+        "Operaciones cuya red o cuyos servidores fallan sin una causa clara.",
+        "Equipos que dependen de una sola persona para mantener la infraestructura."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Levantamiento inicial, accesos y métrica: disponibilidad, tiempo de recuperación o incidentes por mes."
+        },
+        {
+          "title": "Discovery",
+          "text": "Inventario, diagrama de la red tal como está hoy, puntos únicos de falla y estado real de las copias."
+        },
+        {
+          "title": "Delivery",
+          "text": "Cambios en ventanas acordadas, cada uno con su plan para deshacerlo. Primero, lo que puede detener a la empresa."
+        },
+        {
+          "title": "Medición",
+          "text": "Monitoreo permanente, pruebas de restauración e informe contra la métrica acordada."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Lo que levantamos primero",
+          "paragraphs": [
+            "Antes de proponer una compra necesitamos saber qué hay y en qué estado está:"
+          ],
+          "list": [
+            "El diagrama de la red tal como está hoy.",
+            "El inventario de equipos, con su antigüedad y su soporte.",
+            "Los puntos únicos de falla: qué equipo detiene a la empresa si se apaga.",
+            "Las copias: qué se respalda, dónde y cuándo se probó por última vez.",
+            "Los accesos de administración y quién los tiene.",
+            "La energía y el enfriamiento del cuarto de equipos.",
+            "Los contratos con los proveedores de internet y sus tiempos de respuesta."
+          ]
+        },
+        {
+          "title": "Disponibilidad a la medida del negocio",
+          "paragraphs": [
+            "No todos los sistemas necesitan redundancia completa. Con la dirección definimos, para cada uno, cuánto tiempo puede estar caído y cuánta información se puede perder.",
+            "De esas dos respuestas salen el diseño y la inversión: qué se duplica, qué se respalda y con qué frecuencia. Así el presupuesto va a lo que de verdad detiene la operación.",
+            "Esas definiciones se prueban. Una copia de seguridad solo cuenta cuando se restauró con éxito, y un equipo de respaldo solo cuenta cuando ya asumió la carga alguna vez. Por eso dejamos un calendario de pruebas y registramos el resultado de cada una."
+          ]
+        },
+        {
+          "title": "Segmentar y documentar",
+          "paragraphs": [
+            "En una red plana, un equipo comprometido alcanza todos los demás. Separamos usuarios, servidores, invitados y dispositivos como cámaras o impresoras, y dejamos pasar solo el tráfico que el trabajo necesita.",
+            "Todo queda escrito: diagramas, direccionamiento, reglas y procedimientos. La infraestructura deja de depender de la memoria de una persona.",
+            "El acceso remoto se resuelve con el mismo criterio: quién entra, a qué y desde dónde, sin publicar servicios internos a internet."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Son los que convierten un fallo pequeño en una parada:"
+          ],
+          "list": [
+            "Crecer conectando equipos donde haya un puerto libre.",
+            "Usar la misma red para servidores, usuarios e invitados.",
+            "Confiar en copias que nunca se han restaurado.",
+            "Depender de una sola persona que conoce las claves y la configuración.",
+            "Renovar equipos sin un diseño: lo nuevo hereda los problemas de lo viejo.",
+            "Dejar los equipos de red con la configuración de fábrica."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "Para levantar la información sin interrumpir el trabajo:"
+          ],
+          "list": [
+            "Acceso físico y remoto a los equipos, con acompañamiento.",
+            "Los contratos de soporte y de conectividad vigentes.",
+            "Qué sistemas son críticos y en qué horario.",
+            "Una persona de contacto para aprobar las ventanas de cambio."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Disponibilidad de la red y de los servicios.",
+            "Tiempo real de restauración en las pruebas.",
+            "Incidentes por mes y su causa.",
+            "Equipos fuera de soporte que quedan por reemplazar.",
+            "Cambios hechos dentro de la ventana acordada."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Servidores propios, nube o un modelo híbrido?",
@@ -148,6 +674,18 @@
         {
           "q": "¿Pueden administrar la infraestructura que ya tenemos?",
           "a": "Sí. Se empieza con un inventario y un diagnóstico: qué hay, en qué estado está, qué depende de qué y qué riesgos son urgentes. Con eso se acuerda qué se administra, en qué horario, con qué tiempos de respuesta y qué conviene renovar. No hace falta cambiarlo todo para empezar."
+        },
+        {
+          "q": "¿Cuándo conviene renovar la red?",
+          "a": "Cuando falla sin causa clara, cuando no soporta el crecimiento o cuando sus equipos ya no reciben actualizaciones de seguridad. Antes de comprar conviene medir: a veces el problema es de diseño y no de equipos."
+        },
+        {
+          "q": "¿Qué debe quedar documentado?",
+          "a": "El diagrama de la red, el direccionamiento, las reglas entre segmentos, el lugar seguro donde se guardan las credenciales de administración y el procedimiento de respaldo y recuperación."
+        },
+        {
+          "q": "¿Trabajan con los equipos que ya compramos?",
+          "a": "Sí, siempre que se puedan administrar y sigan con soporte del fabricante. En el levantamiento decimos qué se aprovecha, qué conviene reconfigurar y qué ya es un riesgo mantener."
         }
       ]
     },
@@ -164,6 +702,100 @@
         "El sistema depende de que una sola persona conteste el teléfono.",
         "No hay un plan escrito para el día en que falle."
       ],
+      "audience": [
+        "Empresas con un sistema del que depende la operación diaria.",
+        "Equipos que necesitan acuerdos de servicio que se midan y se cumplan.",
+        "Operaciones que necesitan saber quién responde cuando algo falla."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Qué sistemas entran, en qué horario, con qué contactos y contra qué acuerdo de servicio se va a medir."
+        },
+        {
+          "title": "Discovery",
+          "text": "Dependencias, historial de incidentes y procedimientos que faltan. Operamos junto a quien lo lleva hoy."
+        },
+        {
+          "title": "Delivery",
+          "text": "Monitoreo, procedimientos escritos, turnos de atención y gestión de cambios en marcha."
+        },
+        {
+          "title": "Medición",
+          "text": "Informe periódico de cumplimiento del acuerdo, con la causa raíz de cada incidente."
+        }
+      ],
+      "depth": [
+        {
+          "title": "Qué recibimos antes de operar",
+          "paragraphs": [
+            "Asumir un sistema crítico sin conocerlo es trasladar el riesgo de sitio. Antes de firmar el acuerdo pedimos:"
+          ],
+          "list": [
+            "El diagrama del sistema y de sus dependencias.",
+            "Accesos nominales, con registro.",
+            "El historial de incidentes y de cambios.",
+            "Los procedimientos que existan, aunque estén incompletos.",
+            "Contactos y niveles de escalamiento de tu lado.",
+            "Los acuerdos de servicio de los proveedores de los que depende el sistema.",
+            "Las copias de seguridad y la última prueba de restauración."
+          ]
+        },
+        {
+          "title": "Cómo se atiende un incidente",
+          "paragraphs": [
+            "Cada alerta tiene un dueño y un procedimiento escrito. Cuando algo falla, primero se restablece el servicio y se informa a quien corresponde, con una hora para la siguiente actualización.",
+            "Después se busca la causa raíz, sin buscar culpables, y se convierte en una acción concreta: un cambio, una alerta nueva o un paso más en el procedimiento. El mismo incidente no debería repetirse por la misma razón.",
+            "Durante el incidente hay una sola persona a cargo de coordinar y otra de comunicar. Parece un detalle, y es lo que evita que cinco personas hagan cambios a la vez sobre un sistema que ya está fallando."
+          ]
+        },
+        {
+          "title": "Cambios sin sorpresas",
+          "paragraphs": [
+            "La mayoría de las caídas empieza con un cambio. Por eso cada cambio se planea: qué se va a hacer, en qué ventana, cómo se prueba y cómo se deshace.",
+            "Los cambios urgentes también se registran, después de hechos. Con el tiempo, ese registro es la mejor explicación de por qué el sistema se comporta como se comporta.",
+            "Las ventanas de mantenimiento se acuerdan con el negocio, lejos de sus horas de más carga."
+          ]
+        },
+        {
+          "title": "Errores frecuentes",
+          "paragraphs": [
+            "Aparecen con frecuencia en sistemas que ya están en producción:"
+          ],
+          "list": [
+            "Un acuerdo de servicio que promete disponibilidad pero no dice cómo se mide.",
+            "Alertas que llegan a un buzón que nadie mira de noche.",
+            "Procedimientos que solo existen en la cabeza de una persona.",
+            "Cambios en producción un viernes en la tarde, sin plan de reversa.",
+            "Cerrar el incidente cuando vuelve el servicio, sin buscar la causa."
+          ]
+        },
+        {
+          "title": "Qué necesitamos de tu equipo",
+          "paragraphs": [
+            "Operar bien exige reglas claras de los dos lados:"
+          ],
+          "list": [
+            "Un responsable del sistema de tu lado, con suplente.",
+            "Los horarios en los que el negocio no admite interrupciones.",
+            "Acceso a los ambientes de prueba y de producción.",
+            "Acuerdo sobre qué puede hacer el equipo de turno sin pedir permiso."
+          ]
+        },
+        {
+          "title": "Cómo sabrás que funcionó",
+          "paragraphs": [
+            "La métrica se acuerda al inicio y se revisa en cada entrega. Algunos ejemplos:"
+          ],
+          "list": [
+            "Disponibilidad medida contra el acuerdo.",
+            "Tiempo de respuesta y de solución por prioridad.",
+            "Incidentes repetidos por la misma causa.",
+            "Cambios hechos sin incidente.",
+            "Tiempo que pasa entre una falla y su detección."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "¿Qué hace que un sistema sea crítico?",
@@ -176,6 +808,18 @@
         {
           "q": "¿Qué pasa si algo falla de madrugada?",
           "a": "Depende de la cobertura acordada. Con cobertura extendida, el monitoreo genera una alerta, una persona [de guardia](https://sre.google/sre-book/being-on-call/) la atiende con un procedimiento escrito y la escala si hace falta. Sin ella, se atiende al inicio del siguiente horario. Por eso la cobertura se define para cada sistema según su impacto."
+        },
+        {
+          "q": "¿Qué es un acuerdo de nivel de servicio?",
+          "a": "Es el compromiso medible sobre un servicio: cuánto tiempo debe estar disponible, en cuánto tiempo se atiende una falla y cómo se reporta. Si no se mide, no es un acuerdo."
+        },
+        {
+          "q": "¿Qué pasa cuando un sistema crítico falla?",
+          "a": "Se sigue un procedimiento definido de antemano: quién recibe la alerta, qué se revisa primero, a quién se informa y cuándo se escala. Después se analiza la causa para que no se repita."
+        },
+        {
+          "q": "¿Pueden operar un sistema que construyó otro proveedor?",
+          "a": "Sí. Empezamos con un periodo de traspaso: revisamos la documentación, los accesos y el código, operamos junto al equipo anterior cuando es posible y dejamos por escrito lo que falta. Solo después asumimos el acuerdo de servicio."
         }
       ]
     }

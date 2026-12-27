@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "title": "Common technology problems in companies",
+    "description": "Nobody knows what is exposed, the AI pilot never reaches production, the cloud bill keeps growing or the network goes down: find your case and where to start."
+  },
+  "header": {
+    "title": "Find your case",
+    "subtitle": "Situations that keep coming up in companies, said the way they are said at the office.",
+    "intro": "Each one has its signs, what to do first and the Axenor capability that solves it."
+  },
+  "labels": {
+    "breadcrumb": "Breadcrumb",
+    "signals": "How it shows",
+    "steps": "Where to start",
+    "service": "The capability that solves it",
+    "viewService": "View the service",
+    "faq": "Frequently asked questions",
+    "more": "Other cases",
+    "view": "See what to do",
+    "cta": "Tell us your challenge"
+  },
+  "items": {
+    "exposed": {
+      "meta": {
+        "title": "Not sure what your company has exposed to the internet?",
+        "description": "Signs that your company is exposed and where to start: inventory, access, updates and tested backups. Cybersecurity for companies in Bogotá."
+      },
+      "name": "We do not know what is exposed",
+      "title": "Nobody knows for sure what is exposed to the internet?",
+      "lead": "Not knowing is the most common starting point. A company's exposure is not guessed: it is measured with an inventory and an orderly review.",
+      "signals": [
+        "There is no complete list of devices, accounts and services.",
+        "People who no longer work at the company still have access.",
+        "Passwords are shared and backups have never been tested."
+      ],
+      "steps": [
+        "Start with the inventory: which devices, accounts and services exist, and which can be reached from the internet. You cannot protect what you do not know exists.",
+        "With the inventory comes the vulnerability assessment, ordered by risk: what would happen if it failed and how easily it could fail.",
+        "The urgent part is usually small: access, updates, two-step verification and tested backups. The rest goes into a dated plan."
+      ],
+      "serviceText": "We assess what is exposed, fix it with you and keep watching.",
+      "faq": [
+        {
+          "q": "Do small companies get attacked too?",
+          "a": "Yes. Many attacks are automated and do not choose a victim by size, but by what they find open."
+        },
+        {
+          "q": "Does the operation have to stop for the review?",
+          "a": "No. The assessment is planned so work is not interrupted, and the fixes that do affect it are scheduled with you."
+        }
+      ]
+    },
+    "aiPilot": {
+      "meta": {
+        "title": "Is your AI pilot stuck before production?",
+        "description": "Why an artificial intelligence pilot stays a demo and what it takes to bring it into operation: a specific problem, data and a metric."
+      },
+      "name": "The AI pilot never reaches production",
+      "title": "The AI pilot worked in the demo and stayed there?",
+      "lead": "A pilot shows that something is possible. Production asks for something else: that it works every day, with real data, and that someone responds when it fails.",
+      "signals": [
+        "People liked the demo, but nobody uses it in daily work.",
+        "The pilot runs on sample data, not on the operation's data.",
+        "There is no agreed figure to tell whether it worked."
+      ],
+      "steps": [
+        "Go back to the problem: which specific task must change and how it is done today. A pilot without a task that owns it has nobody to adopt it.",
+        "Define the metric before going further: time, errors, cases handled. Without it there is no way to decide whether to scale or to stop.",
+        "Then comes the engineering the pilot skipped: real data, permissions, monitoring of answer quality and a plan for when the model is wrong."
+      ],
+      "serviceText": "We take AI from pilot to production, measured against an agreed business goal.",
+      "faq": [
+        {
+          "q": "Do we have to start from scratch?",
+          "a": "Not always. What the pilot taught about the problem and the data is reused. What usually gets rebuilt is the part that makes it operable."
+        },
+        {
+          "q": "How do we know whether it is worth continuing?",
+          "a": "With the agreed metric. If the pilot cannot move that figure with real data, it is better to know early."
+        }
+      ]
+    },
+    "cloudBill": {
+      "meta": {
+        "title": "Does your cloud bill grow every month?",
+        "description": "Why cloud costs grow and how to regain control: resource inventory, owners, right-sizing and a regular review."
+      },
+      "name": "The cloud bill keeps growing",
+      "title": "The cloud bill grows every month and nobody knows why?",
+      "lead": "In the cloud you pay for what is switched on, not for what is used. When nobody keeps track of what is on, the cost grows by itself.",
+      "signals": [
+        "Nobody can say which project each charge belongs to.",
+        "Resources from tests that ended months ago are still running.",
+        "Servers were sized for the worst day and stayed that way."
+      ],
+      "steps": [
+        "First comes visibility: tag resources by project and by owner, so every charge has an owner.",
+        "Then switch off what is left over and size what remains to real use.",
+        "And set the routine: a regular spending review, with alerts when it leaves the expected range. Without that routine the cost grows back."
+      ],
+      "serviceText": "Cloud architecture, migration and optimization, with security and costs under control.",
+      "faq": [
+        {
+          "q": "Does lowering the cost affect performance?",
+          "a": "It should not. What gets adjusted is what is oversized or unused, and each change is measured before and after."
+        },
+        {
+          "q": "Should we leave the cloud?",
+          "a": "Sometimes, for certain workloads. The decision is made system by system, comparing cost, operation and risk."
+        }
+      ]
+    },
+    "networkDown": {
+      "meta": {
+        "title": "Does your company network go down and nobody knows why?",
+        "description": "What to check when the network or the servers fail with no clear cause: measurement, design, segmentation and documentation. Infrastructure for companies in Bogotá."
+      },
+      "name": "The network goes down and nobody knows why",
+      "title": "The network goes down or slows and nobody knows why?",
+      "lead": "A network that fails without explanation is almost always a network nobody measures or has documented. Before buying equipment, find out what is happening.",
+      "signals": [
+        "Outages are solved by restarting and nobody records the cause.",
+        "There is no up-to-date network diagram.",
+        "Everything shares one network: computers, servers, cameras and guests."
+      ],
+      "steps": [
+        "Start by measuring: which devices exist, how they are connected, how much traffic flows and where it is lost. Without data, any purchase is a bet.",
+        "With the measurement, review the design: segmentation, single points of failure and capacity. Sometimes the problem is the design, not the equipment.",
+        "And everything gets documented, so the next failure does not depend on one person's memory."
+      ],
+      "serviceText": "Networks, servers, backup and high availability, with clear documentation.",
+      "faq": [
+        {
+          "q": "Does all the equipment have to be replaced?",
+          "a": "Not necessarily. It depends on what the measurement shows. Often it is enough to reorganize and replace only what no longer has support."
+        },
+        {
+          "q": "Can it be fixed without stopping the operation?",
+          "a": "Changes are planned in stages and at agreed times, with a plan to roll back if something goes wrong."
+        }
+      ]
+    },
+    "singlePerson": {
+      "meta": {
+        "title": "Does a critical system depend on a single person?",
+        "description": "The risk of a system the operation lives on depending on one person, and how to reduce it: documentation, monitoring, backup and service agreements."
+      },
+      "name": "A critical system depends on one person",
+      "title": "The system that cannot stop depends on a single person?",
+      "lead": "As long as that person is available, everything works. The risk shows the day they are ill, on holiday or change jobs.",
+      "signals": [
+        "Only one person knows how it is restarted, restored or deployed.",
+        "There is no documentation, or it is out of date.",
+        "Failures are found when a user calls, not before."
+      ],
+      "steps": [
+        "The first step is getting the knowledge out of that person's head: written procedures to operate, restore and escalate.",
+        "Then monitoring: the system warns before a user does, and the alert reaches more than one person.",
+        "And a service agreement that says who responds, how quickly and how it is reported. What is not agreed cannot be demanded."
+      ],
+      "serviceText": "Operation, monitoring and continuity of critical systems, with service agreements that are measured.",
+      "faq": [
+        {
+          "q": "Does this replace the person who maintains it today?",
+          "a": "No. It removes the burden of being the single point of failure and makes their knowledge available to the rest of the team."
+        },
+        {
+          "q": "What gets documented first?",
+          "a": "What would be needed on the worst day: how to restore the system from a backup and who to notify."
+        }
+      ]
+    },
+    "spreadsheets": {
+      "meta": {
+        "title": "Does your company's operation run on spreadsheets?",
+        "description": "When a spreadsheet stops being enough and how to move to a custom system without stopping the operation: process, data, first version and adoption."
+      },
+      "name": "The operation runs on spreadsheets",
+      "title": "The operation runs on spreadsheets that can no longer cope?",
+      "lead": "A spreadsheet is a good first tool. It stops being one when several people edit it at once, when there are different versions and when a mistake costs money.",
+      "signals": [
+        "There are several copies of the same file and nobody knows which is the right one.",
+        "Someone spends hours copying data from one system to another.",
+        "The process depends on formulas only one person understands."
+      ],
+      "steps": [
+        "Write the process as it is done today, step by step. What can be written can become a system; what is decided differently every time must be put in order first.",
+        "Pick the point that hurts most and solve it completely in a first version. Not every spreadsheet has to be replaced on the same day.",
+        "Plan the adoption: who uses it first, how the data is migrated and when the spreadsheet stops being used."
+      ],
+      "serviceText": "We design, build and operate custom software, from the first sketch to production.",
+      "faq": [
+        {
+          "q": "Would an off-the-shelf tool not do?",
+          "a": "If it solves the process well, yes, and it is usually better. Custom software makes sense when the process is the company's own or several systems must be connected."
+        },
+        {
+          "q": "What happens to the data already in the spreadsheets?",
+          "a": "It is cleaned and migrated as part of the project. That task usually reveals inconsistencies worth fixing before automating."
+        }
+      ]
+    },
+    "proof": {
+      "meta": {
+        "title": "A customer asks you to prove your security?",
+        "description": "What customer questionnaires and audits ask for, how to answer with evidence and what to put in order first so you do not lose the contract."
+      },
+      "name": "A customer asks for proof of security",
+      "title": "Is a customer asking you to prove your security before signing?",
+      "lead": "A security questionnaire or an audit clause tends to arrive when the contract is almost closed. Whatever you answer stands as a statement by your company, so it pays to answer with evidence.",
+      "signals": [
+        "A questionnaire arrived with hundreds of questions and a few days to answer.",
+        "Some controls are in place, but they are not written down and cannot be shown.",
+        "Each area gives a different answer to the same question."
+      ],
+      "steps": [
+        "Group the questions by topic: access, backups, incidents, vendors and development. Almost every questionnaire asks for the same things in different words.",
+        "Answer with what you can prove. Where something is missing, a dated plan is worth more than a claim a later review will disprove.",
+        "Turn the answers into a system: written policies, owners and organized evidence. It serves the next customer and a certification."
+      ],
+      "serviceText": "Assessment, gap closure and evidence for customers and audits.",
+      "faq": [
+        {
+          "q": "Do we need a certification to answer?",
+          "a": "Not always. Many customers accept answers with evidence and a remediation plan. A certification saves work once questionnaires become frequent."
+        },
+        {
+          "q": "What if we do not meet something today?",
+          "a": "You state it and attach a plan with an owner and a date. Customers tend to accept an acknowledged gap. What they do not accept is discovering it later."
+        }
+      ]
+    },
+    "legacy": {
+      "meta": {
+        "title": "A legacy system nobody dares to touch?",
+        "description": "What to do with an old system the operation depends on: understand it, cover it with tests and modernize it in parts, without stopping the business."
+      },
+      "name": "A system nobody dares to touch",
+      "title": "Is there a system everything depends on that nobody dares to touch?",
+      "lead": "It works, it holds the operation up, and whoever built it is gone. Every small change takes weeks because nobody knows what else it might break.",
+      "signals": [
+        "There is no documentation and there are no automated tests.",
+        "It runs on versions that no longer receive security updates.",
+        "The improvements the business asks for keep getting postponed."
+      ],
+      "steps": [
+        "The first step is to understand it: what it does, what it connects to, where the data lives and how it is deployed. That gets documented while reading the code.",
+        "Then it gets a safety net: backups that can be restored and tests over what the business cannot afford to lose.",
+        "And it is modernized in parts. One module is replaced, checked in use, and then the next one follows, without betting everything on a rewrite."
+      ],
+      "serviceText": "Custom software: review, testing and part-by-part modernization of systems in use.",
+      "faq": [
+        {
+          "q": "Is it not better to rewrite it completely?",
+          "a": "Sometimes. But rewriting without understanding the current system repeats its problems and loses business rules nobody remembered. First you understand, then you decide."
+        },
+        {
+          "q": "Can it be modernized without stopping the operation?",
+          "a": "Yes. The new system grows around the old one and takes over its functions one by one, until the old one can be switched off."
+        }
+      ]
+    },
+    "backups": {
+      "meta": {
+        "title": "Have your backups ever been tested?",
+        "description": "Why a backup that has never been restored does not count, what a backup should cover and how to test it before it is needed."
+      },
+      "name": "The backups have never been tested",
+      "title": "Are there backups, but nobody has ever tried to restore them?",
+      "lead": "You get to know a backup the day you have to use it. If that day is the first time anyone tries to restore it, the company is betting its operation.",
+      "signals": [
+        "Nobody remembers the last full restore.",
+        "The backups sit on the same server or the same network as the data.",
+        "The backup system sends alerts nobody reads."
+      ],
+      "steps": [
+        "Start with the list: what is backed up and what is not. Systems, databases, shared files, email and configurations.",
+        "Keep at least one copy out of an attacker's reach: isolated from the network or in a service that does not allow it to be deleted or modified.",
+        "Test a full restore in a separate environment, measure how long it takes and repeat it on a fixed schedule. That time is how long the company would be stopped."
+      ],
+      "serviceText": "Infrastructure with backup, tested recovery and documentation.",
+      "faq": [
+        {
+          "q": "Is having files synced to the cloud a backup?",
+          "a": "No. If a file is deleted or encrypted, that change syncs too. A backup keeps earlier versions and sits out of reach of the affected machine."
+        },
+        {
+          "q": "How often should a restore be tested?",
+          "a": "It depends on how much the data changes and how much information the company can afford to lose. What matters is that the test has a date, an owner and a written result."
+        }
+      ]
+    },
+    "shadowAi": {
+      "meta": {
+        "title": "Is your team using AI with no rules about data?",
+        "description": "The risks of unmanaged AI tools in a company and how to bring order: which data can be used, with which tools and for which tasks."
+      },
+      "name": "The team uses AI without rules",
+      "title": "Is your team already using AI, with nobody having set the rules?",
+      "lead": "AI has already entered the company, with or without permission. Each person uses the tool they prefer, with whatever account is at hand and with the information they need to finish their work.",
+      "signals": [
+        "Contracts, customer data or code get pasted into personal tools.",
+        "Nobody knows which tools are in use or with which accounts.",
+        "AI answers reach customers without anyone reviewing them."
+      ],
+      "steps": [
+        "First you look at what is really happening: which tools are used, for which tasks and with what information. Banning without knowing only hides the use.",
+        "Then short rules are set: which data never leaves the company, which tools and plans are approved and which outputs need human review.",
+        "And you offer something better than the informal option: an approved tool, connected to the company's sources, for the two or three tasks where it is used most."
+      ],
+      "serviceText": "AI inside your operation, with rules about data, evaluation and traceability.",
+      "faq": [
+        {
+          "q": "Should we ban AI while we decide?",
+          "a": "It rarely works. The use continues, only hidden. It is usually better to approve a few tools and some clear rules early."
+        },
+        {
+          "q": "Do providers train their models on our data?",
+          "a": "It depends on the provider and on the plan. Business plans usually exclude it by default, and free or personal ones may have other rules. It is checked in each tool's contract."
+        }
+      ]
+    },
+    "migration": {
+      "meta": {
+        "title": "How to migrate to the cloud without stopping?",
+        "description": "How to plan a cloud migration in stages: what goes first, how it is tested, how to roll back and what to decide before moving the first system."
+      },
+      "name": "Migrating without stopping operations",
+      "title": "Do you have to migrate to the cloud while the operation cannot stop?",
+      "lead": "The servers reach end of life, the provider changes its terms or the business needs to grow. The migration is unavoidable, and the worry is the day of the switch.",
+      "signals": [
+        "There is a deadline and still no inventory of what will be moved.",
+        "Nobody is clear on which systems depend on which.",
+        "There is no plan to roll back if something goes wrong."
+      ],
+      "steps": [
+        "Start with the inventory and the dependencies: which systems exist, who uses them, what they connect to and when they can be worked on.",
+        "Migrate in stages, from least critical to most critical. Each stage has its test, its agreed window and its rollback plan.",
+        "Leave operations sorted from day one: backups, monitoring, permissions and a cost dashboard. A migration that ends without them gets paid for later."
+      ],
+      "serviceText": "Architecture, staged migration and cloud operations, with costs under control.",
+      "faq": [
+        {
+          "q": "Does everything have to move at the same time?",
+          "a": "No, and it is almost never a good idea. A staged migration lowers the risk and lets you learn on the less critical systems."
+        },
+        {
+          "q": "What if something fails after the switch?",
+          "a": "Each stage is planned with a tested way back. If verification does not pass, you return to the previous state and fix it before trying again."
+        }
+      ]
+    },
+    "outages": {
+      "meta": {
+        "title": "Do you learn about outages from your customers?",
+        "description": "How to go from finding out late about failures to detecting them before your customers do: what to watch, who responds and how an incident is handled."
+      },
+      "name": "We find out about outages from customers",
+      "title": "Do you find out about outages because a customer calls?",
+      "lead": "By the time the customer reports it, the failure has been going on for a while. Without monitoring, without someone on call and without a procedure, every outage is handled as if it were the first.",
+      "signals": [
+        "There are no alerts, or so many that nobody looks at them.",
+        "When something fails, the first task is finding out who knows about it.",
+        "The same incidents come back every so often."
+      ],
+      "steps": [
+        "Watch what the user feels: that the service responds, how long it takes and whether the task completes. A few well-chosen alerts are worth more than hundreds.",
+        "Define who responds and how: one owner per shift, a written procedure per type of failure and a channel to inform those affected.",
+        "After each incident, find the cause and turn it into an action. That is how the same problem stops coming back."
+      ],
+      "serviceText": "Operation and support of critical systems, with monitoring and service agreements that get measured.",
+      "faq": [
+        {
+          "q": "What should be monitored first?",
+          "a": "Whatever affects the customer directly: availability, response time and errors in the main operations. Internal metrics come later."
+        },
+        {
+          "q": "Do we need 24-hour coverage?",
+          "a": "It depends on when your customers use the system and on what an hour of downtime costs. Those two answers define the coverage hours."
+        }
+      ]
+    }
+  }
+}

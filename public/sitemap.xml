@@ -361,4 +361,238 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/servicios/software-a-la-medida" />
   </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/we-do-not-know-what-is-exposed" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/we-do-not-know-what-is-exposed</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/we-do-not-know-what-is-exposed" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/ai-pilot-stuck-before-production" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/ai-pilot-stuck-before-production</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/ai-pilot-stuck-before-production" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/cloud-bill-keeps-growing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/cloud-bill-keeps-growing</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/cloud-bill-keeps-growing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/network-keeps-going-down" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/network-keeps-going-down</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/network-keeps-going-down" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/critical-system-depends-on-one-person" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/critical-system-depends-on-one-person</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/critical-system-depends-on-one-person" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/operations-run-on-spreadsheets" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/a-customer-asks-for-proof-of-security" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/a-legacy-system-nobody-dares-to-touch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/backups-have-never-been-tested" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/the-team-uses-ai-without-rules" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/migrating-to-the-cloud-without-stopping-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/we-find-out-about-outages-from-customers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/operations-run-on-spreadsheets</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/operations-run-on-spreadsheets" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/a-customer-asks-for-proof-of-security</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/a-customer-asks-for-proof-of-security" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/a-legacy-system-nobody-dares-to-touch</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/a-legacy-system-nobody-dares-to-touch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/backups-have-never-been-tested</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/backups-have-never-been-tested" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/the-team-uses-ai-without-rules</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/the-team-uses-ai-without-rules" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/migrating-to-the-cloud-without-stopping-operations</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/migrating-to-the-cloud-without-stopping-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion" />
+  </url>
+  <url>
+    <loc>https://web.axenorcorporations.com/en/problems/we-find-out-about-outages-from-customers</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.axenorcorporations.com/en/problems/we-find-out-about-outages-from-customers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes" />
+  </url>
 </urlset>

@@ -27,8 +27,10 @@
     "privacy": "Privacidad",
     "terms": "Términos",
     "legalLabel": "Enlaces legales",
+    "hours": "Todos los días, de 7:00 a. m. a 8:00 p. m.",
     "rights": "Todos los derechos reservados.",
-    "privacyChoices": "No vender ni compartir mi información personal"
+    "privacyChoices": "No vender ni compartir mi información personal",
+    "problems": "Problemas frecuentes"
   },
   "notFound": {
     "title": "Página no encontrada",
@@ -38,6 +40,7 @@
   "cookies": {
     "label": "Consentimiento de privacidad",
     "text": "Usamos cookies de analítica y publicidad para entender cómo se usa el sitio y medir nuestras campañas. Con tu permiso, también usamos datos anonimizados para mejorar nuestros modelos de IA. Estas cookies solo se activan si las aceptas.",
+    "textOutside": "Usamos cookies de analítica para entender cómo se usa el sitio. Si sigues navegando, entendemos que las aceptas. Las de publicidad y el uso de datos anonimizados para mejorar nuestros modelos de IA solo se activan si los aceptas aquí.",
     "policy": "Política de privacidad",
     "preferences": "Preferencias",
     "rejectAll": "Rechazar todo",

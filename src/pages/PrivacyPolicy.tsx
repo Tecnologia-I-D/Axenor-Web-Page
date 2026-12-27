@@ -82,13 +82,19 @@ const COOKIES_ES: readonly CookieRow[] = [
     name: '_ga',
     provider: 'Google Analytics',
     purpose: 'Distinguir a los visitantes para elaborar estadísticas de uso del sitio.',
-    when: 'Solo con su consentimiento de analítica.',
+    when: 'Con su consentimiento de analítica. Fuera de Europa, también si usted sigue navegando después del aviso.',
   },
   {
     name: '_ga_<id>',
     provider: 'Google Analytics',
     purpose: 'Mantener el estado de la sesión para esas mismas estadísticas.',
-    when: 'Solo con su consentimiento de analítica.',
+    when: 'Con su consentimiento de analítica. Fuera de Europa, también si usted sigue navegando después del aviso.',
+  },
+  {
+    name: 'Sin cookie',
+    provider: 'Cloudflare Web Analytics',
+    purpose: 'Contar visitas y medir la velocidad del sitio de forma agregada. No guarda ni lee nada en su navegador y no lo identifica.',
+    when: 'Fuera de Europa, siempre. En Europa, solo con su consentimiento de analítica.',
   },
   {
     name: '_gcl_au',
@@ -116,13 +122,19 @@ const COOKIES_EN: readonly CookieRow[] = [
     name: '_ga',
     provider: 'Google Analytics',
     purpose: 'Distinguish visitors in order to compile website usage statistics.',
-    when: 'Only with your analytics consent.',
+    when: 'With your analytics consent. Outside Europe, also if you keep browsing after the notice.',
   },
   {
     name: '_ga_<id>',
     provider: 'Google Analytics',
     purpose: 'Keep the session state for those same statistics.',
-    when: 'Only with your analytics consent.',
+    when: 'With your analytics consent. Outside Europe, also if you keep browsing after the notice.',
+  },
+  {
+    name: 'No cookie',
+    provider: 'Cloudflare Web Analytics',
+    purpose: 'Count visits and measure site speed in aggregate. It stores and reads nothing in your browser and does not identify you.',
+    when: 'Outside Europe, always. In Europe, only with your analytics consent.',
   },
   {
     name: '_gcl_au',
@@ -157,7 +169,7 @@ function PrivacyPolicyEs() {
       <section className="relative bg-paper pb-24">
         <div className="mx-auto max-w-4xl px-6">
           <p className="text-sm text-carbon-soft/75">Fecha de entrada en vigor: 25 de junio de 2026</p>
-          <p className="mt-1 text-sm text-carbon-soft/75">Última actualización: 16 de diciembre de 2026</p>
+          <p className="mt-1 text-sm text-carbon-soft/75">Última actualización: 27 de diciembre de 2026</p>
 
           <div className="mt-10 space-y-12 text-carbon-soft/80">
             <div>
@@ -239,6 +251,27 @@ function PrivacyPolicyEs() {
                 <li><strong>Supresión:</strong> Solicitar la eliminación de su cuenta, sujeta a la política de <em>Soft-Delete</em> por cumplimiento legal detallada en la Sección 5.</li>
                 <li><strong>Oposición y Restricción:</strong> Oponerse al procesamiento de datos para fines de marketing directo o uso en modelos de ADMT.</li>
               </ul>
+
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">7.1. Derechos Adicionales Según la Ley Aplicable</h3>
+              <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Ley 1581 de 2012 (Colombia):</strong> Conocer, actualizar y rectificar sus datos; solicitar prueba de la autorización otorgada; ser informado sobre el uso que se les ha dado; revocar la autorización o solicitar la supresión cuando no exista un deber legal o contractual de conservarlos; y acceder de forma gratuita a los datos que hayan sido objeto de tratamiento.</li>
+                <li><strong>GDPR (Unión Europea):</strong> Además de los anteriores, retirar su consentimiento en cualquier momento sin afectar el tratamiento previo, limitar el tratamiento y presentar una reclamación ante la autoridad de protección de datos de su país de residencia.</li>
+                <li><strong>CCPA / CPRA (California):</strong> Conocer qué categorías de información recopilamos y con qué fin, pedir su corrección o eliminación, excluirse de la venta o el intercambio de su información (Sección 4) y no recibir un trato discriminatorio por ejercer estos derechos. Este sitio reconoce la señal Global Privacy Control de su navegador como una solicitud de exclusión.</li>
+              </ul>
+
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">7.2. Cómo Ejercer sus Derechos y Plazos de Respuesta</h3>
+              <p className="leading-relaxed mb-4">
+                Envíe su solicitud a <EmailLink /> con su nombre, un medio de contacto, la descripción de lo que solicita y, si aplica, los documentos que la soportan. Podemos pedirle información adicional para verificar su identidad antes de responder.
+              </p>
+              <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Consultas (Ley 1581, art. 14):</strong> Respondemos en un máximo de diez (10) días hábiles desde la fecha de recibo. Si no es posible, le informaremos los motivos y la nueva fecha, que no superará los cinco (5) días hábiles siguientes al vencimiento del primer plazo.</li>
+                <li><strong>Reclamos (Ley 1581, art. 15):</strong> Respondemos en un máximo de quince (15) días hábiles contados desde el día siguiente al recibo. Si no es posible, le informaremos los motivos y la nueva fecha, que no superará los ocho (8) días hábiles siguientes. Si el reclamo está incompleto, le pediremos dentro de los cinco (5) días siguientes que lo complete; pasados dos (2) meses sin respuesta, se entenderá que desistió.</li>
+                <li><strong>GDPR:</strong> Respondemos en un (1) mes, prorrogable por dos (2) meses más cuando la solicitud sea compleja; en ese caso se lo informaremos dentro del primer mes.</li>
+                <li><strong>CCPA / CPRA:</strong> Respondemos en cuarenta y cinco (45) días calendario, prorrogables por otros cuarenta y cinco (45) cuando sea razonablemente necesario, con aviso previo.</li>
+              </ul>
+              <p className="mt-4 leading-relaxed">
+                En Colombia, una vez agotado el trámite de consulta o reclamo ante Axenor, usted puede presentar una queja ante la Superintendencia de Industria y Comercio (SIC), autoridad de protección de datos personales.
+              </p>
             </div>
 
             <div>
@@ -260,9 +293,12 @@ function PrivacyPolicyEs() {
                 El sitio se aloja y se entrega mediante proveedores de alojamiento y de red de distribución de contenidos (CDN), como <strong>Cloudflare</strong>, entre otros, que también pueden ejecutar el envío del formulario Aplicar. Para servir y proteger el sitio, estos proveedores procesan datos técnicos de cada visita, como la dirección IP y la información que su navegador envía con cada solicitud.
               </p>
 
-              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.3. Analítica y Publicidad, Solo con su Consentimiento</h3>
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.3. Analítica y Publicidad, con su Autorización</h3>
               <p className="leading-relaxed mb-4">
-                El sitio no carga herramientas de analítica ni de publicidad hasta que usted lo autoriza en el aviso de cookies o en el Centro de privacidad, y puede conceder cada permiso por separado:
+                El sitio no carga herramientas de publicidad hasta que usted lo autoriza en el aviso de cookies o en el Centro de privacidad. Las de analítica dependen del lugar donde usted se encuentre. En el Espacio Económico Europeo, el Reino Unido y Suiza tampoco se cargan sin su consentimiento expreso. En el resto del mundo, el aviso le informa y, si usted sigue navegando, entendemos que las autoriza: es una conducta inequívoca en los términos del artículo 7 del Decreto 1377 de 2013. Puede rechazarlas en el mismo aviso o después, en el Centro de privacidad, y en ese caso se borran. El sitio determina dónde se encuentra por la zona horaria de su navegador, sin consultar su dirección IP.
+              </p>
+              <p className="leading-relaxed mb-4">
+                Además, el sitio puede contar visitas con una herramienta que no usa cookies ni guarda nada en su navegador (Cloudflare Web Analytics). Como no identifica al visitante, fuera de Europa está siempre activa. Cada permiso puede concederse por separado:
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li><strong>Analítica:</strong> Herramientas como Google Analytics y Google Tag Manager, para medir las visitas, el uso del sitio y su rendimiento.</li>
@@ -271,7 +307,7 @@ function PrivacyPolicyEs() {
 
               <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.4. Cookies y Almacenamiento Local</h3>
               <p className="leading-relaxed mb-4">
-                A modo de ejemplo, estas son algunas de las cookies que pueden instalar las herramientas anteriores (entre otras, según los proveedores activos), únicamente si usted las autoriza, y el dato que el propio sitio guarda en su navegador:
+                A modo de ejemplo, estas son algunas de las cookies que pueden instalar las herramientas anteriores (entre otras, según los proveedores activos), con la autorización descrita en 8.3, y el dato que el propio sitio guarda en su navegador:
               </p>
               <CookieTable
                 caption="Ejemplos de cookies y almacenamiento local del sitio"
@@ -281,7 +317,7 @@ function PrivacyPolicyEs() {
 
               <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.5. Cómo Cambiar o Retirar su Consentimiento</h3>
               <p className="leading-relaxed mb-4">
-                Puede cambiar o retirar su consentimiento de analítica y de publicidad en cualquier momento desde el <PrivacyCenterButton>Centro de privacidad</PrivacyCenterButton>, también disponible en el pie de página del sitio. Los cambios se aplican de inmediato en este navegador. Las cookies que ya se hubieran instalado pueden eliminarse desde la configuración de su navegador.
+                Puede cambiar o retirar su consentimiento de analítica y de publicidad en cualquier momento desde el <PrivacyCenterButton>Centro de privacidad</PrivacyCenterButton>, también disponible en el pie de página del sitio. Los cambios se aplican de inmediato en este navegador y, al retirar un permiso, el sitio borra las cookies que ese permiso hubiera instalado.
               </p>
               <p className="leading-relaxed">
                 Para revocar la autorización que otorgó en el formulario Aplicar o ejercer sus derechos sobre esos datos, escríbanos al correo indicado en la Sección 9.
@@ -292,6 +328,9 @@ function PrivacyPolicyEs() {
               <h2 className="text-2xl font-bold text-carbon mb-4">9. Contacto</h2>
               <p className="leading-relaxed">
                 Para ejercer cualquiera de sus derechos, presentar una queja sobre el manejo de sus datos o realizar solicitudes a través de plataformas DROP, debe comunicarse directamente con nuestro equipo de cumplimiento de privacidad mediante el correo electrónico oficial: <EmailLink />. Atenderemos su solicitud dentro de los plazos estipulados por la ley correspondiente a su país de residencia.
+              </p>
+              <p className="mt-4 leading-relaxed">
+                También puede comunicarse con el teléfono <a href={CONTACT.phoneHref} className={linkClass}>{CONTACT.phoneDisplay}</a>. Esta política rige desde la fecha de entrada en vigor indicada al inicio. Las bases de datos se conservan mientras subsista la finalidad del tratamiento y durante los plazos de la Sección 5. Todo cambio sustancial se publicará en esta página con su fecha de actualización.
               </p>
             </div>
           </div>
@@ -309,7 +348,7 @@ function PrivacyPolicyEn() {
       <section className="relative bg-paper pb-24">
         <div className="mx-auto max-w-4xl px-6">
           <p className="text-sm text-carbon-soft/75">Effective date: June 25, 2026</p>
-          <p className="mt-1 text-sm text-carbon-soft/75">Last updated: December 16, 2026</p>
+          <p className="mt-1 text-sm text-carbon-soft/75">Last updated: December 27, 2026</p>
           <p className="mt-2 text-sm text-carbon-soft/75">
             This English version is provided for convenience. In the event of any discrepancy, the Spanish version shall prevail.
           </p>
@@ -394,6 +433,27 @@ function PrivacyPolicyEn() {
                 <li><strong>Erasure:</strong> Request the deletion of your account, subject to the <em>Soft-Delete</em> policy for legal compliance described in Section 5.</li>
                 <li><strong>Objection and Restriction:</strong> Object to the processing of your data for direct marketing purposes or for use in ADMT models.</li>
               </ul>
+
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">7.1. Additional Rights Under the Applicable Law</h3>
+              <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Law 1581 of 2012 (Colombia):</strong> Know, update and rectify your data; request proof of the authorization you granted; be informed of the use given to your data; revoke the authorization or request erasure where there is no legal or contractual duty to keep the data; and access, free of charge, the data that has been processed.</li>
+                <li><strong>GDPR (European Union):</strong> In addition to the above, withdraw your consent at any time without affecting prior processing, restrict processing and lodge a complaint with the data protection authority of your country of residence.</li>
+                <li><strong>CCPA / CPRA (California):</strong> Know which categories of information we collect and why, request its correction or deletion, opt out of the sale or sharing of your information (Section 4) and not be discriminated against for exercising these rights. This site treats your browser's Global Privacy Control signal as an opt-out request.</li>
+              </ul>
+
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">7.2. How to Exercise Your Rights and Response Times</h3>
+              <p className="leading-relaxed mb-4">
+                Send your request to <EmailLink /> with your name, a way to contact you, a description of what you are requesting and, where applicable, supporting documents. We may ask for additional information to verify your identity before responding.
+              </p>
+              <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Inquiries (Law 1581, art. 14):</strong> We respond within a maximum of ten (10) business days from the date of receipt. If that is not possible, we will tell you why and give a new date, no later than five (5) business days after the first term expires.</li>
+                <li><strong>Claims (Law 1581, art. 15):</strong> We respond within a maximum of fifteen (15) business days counted from the day after receipt. If that is not possible, we will tell you why and give a new date, no later than eight (8) further business days. If the claim is incomplete, we will ask you to complete it within five (5) days of receiving it; after two (2) months without a reply, the claim is deemed withdrawn.</li>
+                <li><strong>GDPR:</strong> We respond within one (1) month, extendable by two (2) further months for complex requests; in that case we will inform you within the first month.</li>
+                <li><strong>CCPA / CPRA:</strong> We respond within forty-five (45) calendar days, extendable by another forty-five (45) where reasonably necessary, with prior notice.</li>
+              </ul>
+              <p className="mt-4 leading-relaxed">
+                In Colombia, once the inquiry or claim procedure with Axenor has been exhausted, you may file a complaint with the Superintendence of Industry and Commerce (SIC), the personal data protection authority.
+              </p>
             </div>
 
             <div>
@@ -415,9 +475,12 @@ function PrivacyPolicyEn() {
                 The website is hosted and delivered through hosting and content delivery network (CDN) providers, such as <strong>Cloudflare</strong>, among others, which may also run the submission of the Apply form. To serve and protect the website, these providers process technical data from each visit, such as your IP address and the information your browser sends with each request.
               </p>
 
-              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.3. Analytics and Advertising, Only with Your Consent</h3>
+              <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.3. Analytics and Advertising, with Your Authorization</h3>
               <p className="leading-relaxed mb-4">
-                The website does not load any analytics or advertising tools until you allow them in the cookie notice or in the Privacy center, and you can grant each permission separately:
+                The website does not load any advertising tools until you allow them in the cookie notice or in the Privacy center. Analytics tools depend on where you are. In the European Economic Area, the United Kingdom and Switzerland they are not loaded without your express consent either. In the rest of the world, the notice informs you and, if you keep browsing, we take it that you authorize them: this is unequivocal conduct under article 7 of Colombian Decree 1377 of 2013. You can reject them in the same notice or later in the Privacy center, and in that case they are deleted. The website determines where you are from your browser's time zone, without looking up your IP address.
+              </p>
+              <p className="leading-relaxed mb-4">
+                In addition, the website may count visits with a tool that uses no cookies and stores nothing in your browser (Cloudflare Web Analytics). Because it does not identify the visitor, it is always on outside Europe. Each permission can be granted separately:
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li><strong>Analytics:</strong> Tools such as Google Analytics and Google Tag Manager, to measure visits, website usage and performance.</li>
@@ -426,7 +489,7 @@ function PrivacyPolicyEn() {
 
               <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.4. Cookies and Local Storage</h3>
               <p className="leading-relaxed mb-4">
-                By way of example, these are some of the cookies the tools above may set (among others, depending on the active providers), only if you allow them, and the item the website itself stores in your browser:
+                By way of example, these are some of the cookies the tools above may set (among others, depending on the active providers), with the authorization described in 8.3, and the item the website itself stores in your browser:
               </p>
               <CookieTable
                 caption="Examples of website cookies and local storage"
@@ -436,7 +499,7 @@ function PrivacyPolicyEn() {
 
               <h3 className="mt-8 mb-3 text-lg font-semibold text-carbon">8.5. How to Change or Withdraw Your Consent</h3>
               <p className="leading-relaxed mb-4">
-                You can change or withdraw your analytics and advertising consent at any time from the <PrivacyCenterButton>Privacy center</PrivacyCenterButton>, which is also available in the website footer. Changes take effect immediately in this browser. Cookies that have already been set can be deleted from your browser settings.
+                You can change or withdraw your analytics and advertising consent at any time from the <PrivacyCenterButton>Privacy center</PrivacyCenterButton>, which is also available in the website footer. Changes take effect immediately in this browser and, when you withdraw a permission, the website deletes the cookies that permission had set.
               </p>
               <p className="leading-relaxed">
                 To revoke the authorization you gave in the Apply form or to exercise your rights over that data, write to us at the email address given in Section 9.
@@ -447,6 +510,9 @@ function PrivacyPolicyEn() {
               <h2 className="text-2xl font-bold text-carbon mb-4">9. Contact</h2>
               <p className="leading-relaxed">
                 To exercise any of your rights, file a complaint about the handling of your data or submit requests through DROP platforms, you must contact our privacy compliance team directly at the official email address: <EmailLink />. We will respond to your request within the time limits set by the law applicable in your country of residence.
+              </p>
+              <p className="mt-4 leading-relaxed">
+                You can also reach us by phone at <a href={CONTACT.phoneHref} className={linkClass}>{CONTACT.phoneDisplay}</a>. This policy applies from the effective date shown at the top. Databases are kept for as long as the purpose of the processing remains and for the periods in Section 5. Any material change will be published on this page with its update date.
               </p>
             </div>
           </div>

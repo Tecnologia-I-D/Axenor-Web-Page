@@ -58,7 +58,7 @@ interface PageMeta {
   bare?: boolean;
 }
 
-const META: Record<Exclude<PageId, 'article' | 'service'>, PageMeta> = {
+const META: Record<Exclude<PageId, 'article' | 'service' | 'problem'>, PageMeta> = {
   home: { ns: 'home', bare: true },
   services: { ns: 'services' },
   how: { ns: 'how' },
@@ -72,6 +72,7 @@ const META: Record<Exclude<PageId, 'article' | 'service'>, PageMeta> = {
   caseAristo: { ns: 'aristo' },
   caseHosting: { ns: 'hosting' },
   insights: { ns: 'insights' },
+  problems: { ns: 'problems' },
 };
 
 /** Los artículos comparten namespace: sus textos SEO van en insights.json, bajo articles.<id>. */
@@ -79,6 +80,8 @@ function pageMeta(page: Page): PageMeta {
   if (page.id === 'article') return { ns: 'insights', key: `articles.${page.article.id}` };
   // Los servicios también: service.json, bajo items.<clave>.
   if (page.id === 'service') return { ns: 'service', key: `items.${page.service}` };
+  // Y los problemas: problems.json, bajo items.<clave>.
+  if (page.id === 'problem') return { ns: 'problems', key: `items.${page.problem}` };
   return META[page.id];
 }
 
