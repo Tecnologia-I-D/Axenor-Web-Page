@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { applyConsent, hasTracking, trackPageView } from '../../lib/tracking';
+import { applyConsent, hasCookieless, hasTracking, loadCloudflareBeacon, trackPageView } from '../../lib/tracking';
 import CookieConsent from './CookieConsent';
 import { usePrivacyStore } from '../../store/usePrivacyStore';
 
@@ -13,6 +13,9 @@ export default function Analytics() {
   // (p. ej. entrenamiento de IA) no vuelve a ejecutar los efectos.
   const analytics = usePrivacyStore((s) => Boolean(s.consent?.analytics));
   const ads = usePrivacyStore((s) => Boolean(s.consent?.ads));
+  const undecided = usePrivacyStore((s) => s.consent === null);
+  const europe = usePrivacyStore((s) => s.europe);
+  const gpc = usePrivacyStore((s) => s.gpc);
   const [mounted, setMounted] = useState(false);
   const { pathname } = useLocation();
 
@@ -32,7 +35,42 @@ export default function Analytics() {
     if (analytics || ads) trackPageView(pathname);
   }, [analytics, ads, pathname]);
 
-  if (!mounted || !hasTracking) return null;
+  // Conteo de visitas sin cookies: siempre fuera de Europa; en Europa, solo con permiso.
+  useEffect(() => {
+    if (mounted && hasCookieless && (!europe || analytics)) loadCloudflareBeacon();
+  }, [mounted, europe, analytics]);
+
+  // Fuera de Europa, seguir navegando después de ver el aviso autoriza la
+  // analítica (nunca la publicidad). El aviso debe llevar un momento a la vista,
+  // y un clic dentro del propio aviso o del Centro de privacidad no cuenta.
+  useEffect(() => {
+    if (!mounted || !hasTracking || !undecided || europe || gpc) return;
+    let seen = false;
+    const wait = window.setTimeout(() => {
+      seen = true;
+    }, 1500);
+    const { continueBrowsing } = usePrivacyStore.getState();
+    const onScroll = () => {
+      if (seen && window.scrollY > 300) continueBrowsing();
+    };
+    const onClick = (e: MouseEvent) => {
+      if (seen && !(e.target instanceof Element && e.target.closest('[data-privacy]'))) continueBrowsing();
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    document.addEventListener('click', onClick);
+    return () => {
+      window.clearTimeout(wait);
+      window.removeEventListener('scroll', onScroll);
+      document.removeEventListener('click', onClick);
+    };
+  }, [mounted, undecided, europe, gpc]);
+
+  // El aviso que quedó a la vista tras aceptar al navegar se retira al cambiar de página.
+  useEffect(() => {
+    usePrivacyStore.getState().noticeSeen();
+  }, [pathname]);
+
+  if (!mounted || !(hasTracking || (hasCookieless && europe))) return null;
 
   return <CookieConsent />;
 }

@@ -20,6 +20,8 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const Insights = lazy(() => import('./pages/Insights'));
 const InsightArticle = lazy(() => import('./pages/InsightArticle'));
+const Problems = lazy(() => import('./pages/Problems'));
+const Problem = lazy(() => import('./pages/Problem'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 // Cada página existe en los dos idiomas (src/lib/routes.ts): /servicios y
@@ -38,6 +40,9 @@ const PAGE_COMPONENTS: Record<PageId, ComponentType> = {
   privacy: PrivacyPolicy,
   terms: TermsAndConditions,
   insights: Insights,
+  problems: Problems,
+  // Todos los problemas montan el mismo componente; el problema sale de la URL.
+  problem: Problem,
   // Todos los servicios montan el mismo componente; el servicio sale de la URL.
   service: Service,
   // Todos los artículos montan el mismo componente; el artículo sale de la URL.

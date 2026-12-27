@@ -8,6 +8,8 @@ export default function CookieConsent() {
   const consent = usePrivacyStore((s) => s.consent);
   const setConsent = usePrivacyStore((s) => s.setConsent);
   const isPrivacyCenterOpen = usePrivacyStore((s) => s.isPrivacyCenterOpen);
+  const europe = usePrivacyStore((s) => s.europe);
+  const noticeVisible = usePrivacyStore((s) => s.noticeVisible);
   const [showPreferences, setShowPreferences] = useState(false);
 
   const [localConsent, setLocalConsent] = useState({
@@ -18,7 +20,8 @@ export default function CookieConsent() {
 
   // El Centro de privacidad es modal: mientras está abierto el banner se oculta
   // para no taparlo, y vuelve al cerrarlo si sigue sin haber decisión.
-  if (consent !== null || isPrivacyCenterOpen) return null;
+  // Tras aceptar al seguir navegando, el aviso se queda en esa página para poder rechazar.
+  if ((consent !== null && !noticeVisible) || isPrivacyCenterOpen) return null;
 
   const handleAcceptAll = () => {
     setConsent({
@@ -54,13 +57,14 @@ export default function CookieConsent() {
     <div
       role="dialog"
       aria-label={t('cookies.label')}
+      data-privacy
       className="fixed inset-x-0 bottom-0 z-[60] border-t border-paper/10 bg-carbon/95 p-4 shadow-2xl backdrop-blur-md md:p-6"
     >
       <div className="mx-auto max-w-6xl">
         {!showPreferences ? (
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="text-sm leading-relaxed text-paper/80 md:max-w-2xl">
-              {t('cookies.text')}{' '}
+              {t(europe ? 'cookies.text' : 'cookies.textOutside')}{' '}
               <Link
                 to="/legal/privacidad"
                 className="font-medium text-accent-on-dark underline-offset-4 hover:underline"

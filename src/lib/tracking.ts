@@ -26,12 +26,34 @@ export const TRACKING = {
   META_PIXEL_ID: (env.VITE_META_PIXEL_ID as string | undefined) ?? '',
   GOOGLE_ADS_ID: (env.VITE_GOOGLE_ADS_ID as string | undefined) ?? '',
   GOOGLE_ADS_LABEL: (env.VITE_GOOGLE_ADS_CONVERSION_LABEL as string | undefined) ?? '',
+  /** Cloudflare Web Analytics: cuenta visitas sin cookies ni identificadores. */
+  CF_BEACON_TOKEN: (env.VITE_CF_BEACON_TOKEN as string | undefined) ?? '',
 } as const;
 
 /** true si hay al menos un sistema configurado (define si se muestra el banner). */
 export const hasTracking = Boolean(
   TRACKING.GA_ID || TRACKING.GTM_ID || TRACKING.META_PIXEL_ID || TRACKING.GOOGLE_ADS_ID,
 );
+
+/** true si está configurada la medición sin cookies. No necesita aviso fuera de Europa. */
+export const hasCookieless = Boolean(TRACKING.CF_BEACON_TOKEN);
+
+let cloudflareLoaded = false;
+
+/**
+ * Carga el contador de visitas de Cloudflare (una sola vez). No guarda ni lee
+ * nada en el navegador: ni cookies ni almacenamiento local. Quién lo llama
+ * decide cuándo: siempre fuera de Europa y, en Europa, solo con permiso.
+ */
+export function loadCloudflareBeacon(): void {
+  if (cloudflareLoaded || !hasCookieless || typeof document === 'undefined') return;
+  cloudflareLoaded = true;
+  const s = document.createElement('script');
+  s.defer = true;
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({ token: TRACKING.CF_BEACON_TOKEN }));
+  document.head.appendChild(s);
+}
 
 export interface TrackingScopes {
   analytics: boolean;

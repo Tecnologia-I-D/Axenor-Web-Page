@@ -1,0 +1,337 @@
+{
+  "id": "comprar-o-construir",
+  "slugs": {
+    "es": "software-a-la-medida-o-software-comercial",
+    "en": "custom-software-or-off-the-shelf"
+  },
+  "es": {
+    "title": "Software a la medida o software comercial: cómo decidir",
+    "tag": "Software a la medida",
+    "excerpt": "Comprar una herramienta que ya existe o construir la tuya. Cuándo conviene cada camino, qué cuesta de verdad cada uno y cinco preguntas para decidir sin arrepentirte.",
+    "meta": {
+      "title": "Software a la medida o comercial: cómo decidir",
+      "description": "Cuándo conviene comprar un software que ya existe y cuándo construir uno a la medida: criterios, costos que no se ven y cinco preguntas para decidir."
+    },
+    "llms": "Criterios para elegir entre comprar un software comercial y construir uno a la medida: ajuste al proceso, costo en el tiempo, dependencia del proveedor, integración y propiedad de los datos.",
+    "lead": "Antes de construir un sistema propio conviene hacerse una pregunta incómoda: ¿ya existe una herramienta que resuelve esto? A veces la respuesta es sí y lo sensato es comprarla. Otras veces el proceso es tan propio que ninguna plantilla le queda. Aquí están los criterios para distinguir un caso del otro.",
+    "sections": [
+      {
+        "id": "empieza-por-el-proceso",
+        "title": "Empieza por el proceso, no por la herramienta",
+        "blocks": [
+          "La decisión entre comprar y construir se toma mal cuando empieza por una demostración. Una demo muestra lo que el producto hace bien y deja por fuera lo que tu operación necesita. El orden que funciona es el contrario: primero se describe el proceso tal como ocurre hoy, con sus excepciones, y después se mira qué herramienta lo soporta.",
+          "Ese ejercicio suele revelar dos cosas. La primera, que buena parte del proceso es estándar: facturar, llevar inventario, registrar clientes o pagar nómina se parecen mucho entre empresas. La segunda, que hay una parte pequeña que no se parece a la de nadie y que es justo la que te hace competir. La decisión casi nunca es todo o nada: es saber cuál parte es cuál.",
+          "En Axenor a esto le decimos **contexto antes que código**. Es la primera fase de [cómo trabajamos](/como-trabajamos) y existe para evitar el error más caro: construir con cuidado lo que se podía comprar."
+        ]
+      },
+      {
+        "id": "cuando-conviene-comprar",
+        "title": "Cuándo conviene comprar",
+        "blocks": [
+          "Un software comercial es la mejor opción cuando el problema ya está resuelto en el mercado y tu forma de trabajar puede adaptarse a él sin perder nada importante. Las señales:",
+          {
+            "list": [
+              "**El proceso es estándar.** Contabilidad, nómina, correo, mesa de ayuda o gestión de clientes tienen productos maduros. Reescribirlos rara vez se justifica.",
+              "**Necesitas empezar pronto.** Una herramienta existente se configura y se usa. Un desarrollo necesita entender, diseñar y probar antes de entregar la primera versión.",
+              "**La regulación cambia con frecuencia.** En facturación electrónica o nómina, el proveedor asume la actualización normativa. Si lo construyes, esa tarea es tuya.",
+              "**No tienes quién lo sostenga.** Todo sistema propio necesita a alguien que lo mantenga, lo actualice y responda cuando falla.",
+              "**Adaptarte al producto no te quita ventaja.** Si cambiar tu proceso para que encaje en la herramienta no afecta lo que el cliente valora, adáptate."
+            ]
+          },
+          "Comprar también tiene letra pequeña. Revisa cómo se cobra cuando crezcan los usuarios o el volumen, qué tan fácil es sacar tus datos si decides irte y qué tanto puedes integrar la herramienta con lo que ya usas."
+        ]
+      },
+      {
+        "id": "cuando-conviene-construir",
+        "title": "Cuándo conviene construir",
+        "blocks": [
+          "Construir tiene sentido cuando el proceso es parte de lo que vendes o de cómo lo entregas, y forzarlo dentro de una plantilla lo empeora. Las señales:",
+          {
+            "list": [
+              "**Ninguna herramienta cubre el proceso sin rodeos.** El equipo termina llenando lo que falta con hojas de cálculo, correos y pasos manuales. Si te suena, mira el caso de [la operación que vive en hojas de cálculo](/problemas/la-operacion-vive-en-hojas-de-calculo).",
+              "**El proceso es tu diferencia.** La forma en que cotizas, programas, despachas o atiendes es la razón por la que te eligen. Igualarla a la de todos es perderla.",
+              "**Tienes varios sistemas que no se hablan.** La misma información se digita dos y tres veces y nadie confía en el dato. A veces lo que falta es la pieza que los conecta, más que un sistema nuevo.",
+              "**El costo por usuario dejó de tener sentido.** Hay productos que resultan razonables con diez personas y difíciles de sostener con doscientas.",
+              "**Necesitas controlar los datos.** Por regulación, por confidencialidad o porque de ellos depende lo que quieres hacer después con analítica o inteligencia artificial."
+            ]
+          },
+          "Construir exige algo a cambio: una persona del negocio que decida prioridades y tiempo para probar con uso real. Sin eso, un [desarrollo a la medida](/servicios/software-a-la-medida) termina siendo un software que nadie pidió."
+        ]
+      },
+      {
+        "id": "lo-que-cuesta-cada-camino",
+        "title": "Lo que cuesta de verdad cada camino",
+        "blocks": [
+          "El precio de entrada engaña en los dos sentidos. Lo comercial parece barato porque el primer pago es pequeño, y lo propio parece caro porque el esfuerzo va al comienzo. La comparación útil mira varios años y varias dimensiones:",
+          {
+            "table": {
+              "caption": "Software comercial y software a la medida, criterio por criterio.",
+              "head": [
+                "Criterio",
+                "Software comercial",
+                "Software a la medida"
+              ],
+              "rows": [
+                [
+                  "Tiempo para empezar",
+                  "Corto: se configura y se usa",
+                  "Mayor: hay que entender, diseñar y probar"
+                ],
+                [
+                  "Ajuste al proceso",
+                  "Tú te adaptas al producto",
+                  "El sistema se adapta a tu operación"
+                ],
+                [
+                  "Costo en el tiempo",
+                  "Pago recurrente que suele crecer con usuarios o volumen",
+                  "Esfuerzo inicial y después mantenimiento"
+                ],
+                [
+                  "Cambios y mejoras",
+                  "Dependen de los planes del proveedor",
+                  "Los decides tú, según tus prioridades"
+                ],
+                [
+                  "Integración",
+                  "La que el producto permita",
+                  "La que tu operación necesite"
+                ],
+                [
+                  "Datos y salida",
+                  "Sujetos a las condiciones del proveedor",
+                  "Bajo tu control, si así se pacta"
+                ],
+                [
+                  "Responsable del soporte",
+                  "El proveedor",
+                  "Tu equipo o el aliado que elijas"
+                ]
+              ]
+            }
+          },
+          "En los dos caminos hay costos que no aparecen en la propuesta: capacitar al equipo, migrar la información histórica, ajustar procesos y sostener el sistema cuando la persona que lo conocía se va. Ponlos en la cuenta antes de comparar."
+        ]
+      },
+      {
+        "id": "el-camino-intermedio",
+        "title": "El camino intermedio: comprar la base y construir lo propio",
+        "blocks": [
+          "La mayoría de las empresas no elige un extremo. Compra lo estándar y construye solo la parte que la distingue, conectada a lo que compró. Un sistema contable comercial puede convivir con un módulo propio de cotización, con un tablero que une datos de tres fuentes o con una automatización que elimina la doble digitación.",
+          "Este camino reduce el riesgo, porque lo construido es pequeño y se puede poner en uso por partes. Cada parte se entrega como un hito corto y verificable: se usa, se mide y con ese resultado se decide lo siguiente. Si quieres ver cómo se trabaja así, con un equipo que responde por el resultado, lee [qué es Forward Deployed Engineering](/insights/que-es-forward-deployed-engineering)."
+        ]
+      },
+      {
+        "id": "cinco-preguntas-para-decidir",
+        "title": "Cinco preguntas para decidir",
+        "blocks": [
+          "Si tienes que tomar la decisión esta semana, estas preguntas ordenan la conversación:",
+          {
+            "list": [
+              "**¿Qué parte del proceso es estándar y cuál es propia?** Dibújalo con quienes lo ejecutan, con las excepciones incluidas.",
+              "**¿Qué pierdo si me adapto a una herramienta?** Si la respuesta es nada, compra.",
+              "**¿Cuánto me costará en tres años?** Incluye usuarios nuevos, integraciones, capacitación y mantenimiento.",
+              "**¿Quién lo va a sostener?** Con nombre propio, sea del proveedor, de tu equipo o de un aliado.",
+              "**¿Cómo sabré que funcionó?** Define una métrica del negocio antes de empezar: tiempo de respuesta, errores, horas liberadas."
+            ]
+          },
+          "Si después de responderlas sigues con dudas, [cuéntanos tu reto](/aplicar). Revisamos el proceso contigo y te decimos con franqueza si lo tuyo se resuelve comprando."
+        ]
+      }
+    ],
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Cuánto tarda un desarrollo a la medida?",
+          "a": "Depende del alcance. Lo que sí se puede acordar desde el inicio es una primera versión pequeña y útil, y construir el resto por hitos cortos sobre uso real. Desconfía de un plazo cerrado para un sistema que todavía nadie ha descrito."
+        },
+        {
+          "q": "¿De quién es el código de un software a la medida?",
+          "a": "De quien diga el contrato. Antes de firmar, deja por escrito quién es dueño del código, de los datos y de la documentación, y cómo se entrega todo si la relación termina."
+        },
+        {
+          "q": "¿Sirven las herramientas low-code o no-code?",
+          "a": "Sirven para procesos sencillos, prototipos y automatizaciones internas. Se quedan cortas cuando hay muchas reglas de negocio, volumen alto o integraciones delicadas. También generan dependencia de una plataforma."
+        },
+        {
+          "q": "¿Puedo empezar con un software comercial y pasar a uno propio después?",
+          "a": "Sí, y suele ser una buena ruta. Usar un producto durante un tiempo te enseña qué necesitas de verdad. Cuida desde el primer día que puedas exportar tus datos completos."
+        },
+        {
+          "q": "¿Qué pasa con el mantenimiento de un sistema propio?",
+          "a": "Hay que presupuestarlo. Un sistema en uso necesita actualizaciones de seguridad, ajustes y soporte. Define quién responde, con qué tiempos y qué documentación recibe tu equipo."
+        },
+        {
+          "q": "¿Ya tengo un ERP: tiene sentido construir algo más?",
+          "a": "Puede tenerlo si el ERP cubre lo estándar y la parte que te distingue quedó por fuera. En ese caso se construye solo esa pieza y se conecta al ERP, sin reemplazarlo."
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Custom software or off-the-shelf: how to decide",
+    "tag": "Custom software",
+    "excerpt": "Buy a tool that already exists or build your own. When each path makes sense, what each one really costs and five questions to decide without regrets.",
+    "meta": {
+      "title": "Custom software or off-the-shelf: how to decide",
+      "description": "When to buy an existing product and when to build custom software: criteria, the costs nobody quotes and five questions to make the call."
+    },
+    "llms": "Criteria for choosing between buying off-the-shelf software and building custom software: process fit, cost over time, vendor dependence, integration and data ownership.",
+    "lead": "Before building your own system, ask an uncomfortable question: does a tool that solves this already exist? Sometimes the answer is yes and the sensible move is to buy it. Other times the process is so specific that no template fits. These are the criteria to tell one case from the other.",
+    "sections": [
+      {
+        "id": "start-with-the-process",
+        "title": "Start with the process, not the tool",
+        "blocks": [
+          "The buy-or-build decision goes wrong when it starts with a demo. A demo shows what the product does well and leaves out what your operation needs. The order that works is the opposite: first describe the process as it happens today, exceptions included, and then look at which tool supports it.",
+          "That exercise usually reveals two things. First, a large part of the process is standard: invoicing, inventory, customer records and payroll look much the same from one company to the next. Second, a small part looks like nobody else's, and it is exactly the part that lets you compete. The decision is rarely all or nothing: it is about knowing which part is which.",
+          "At Axenor we call this **context before code**. It is the first phase of [how we work](/como-trabajamos), and it exists to avoid the most expensive mistake: carefully building something you could have bought."
+        ]
+      },
+      {
+        "id": "when-to-buy",
+        "title": "When buying makes sense",
+        "blocks": [
+          "Off-the-shelf software is the right choice when the market has already solved the problem and your way of working can adapt to it without losing anything important. The signs:",
+          {
+            "list": [
+              "**The process is standard.** Accounting, payroll, email, help desk and customer management have mature products. Rewriting them is rarely justified.",
+              "**You need to start soon.** An existing tool gets configured and used. A custom build needs understanding, design and testing before the first version ships.",
+              "**Regulation changes often.** In electronic invoicing or payroll, the vendor absorbs regulatory updates. If you build it, that job is yours.",
+              "**You have nobody to maintain it.** Every in-house system needs someone to maintain it, update it and answer when it fails.",
+              "**Adapting to the product costs you no advantage.** If changing your process to fit the tool does not affect what the customer values, adapt."
+            ]
+          },
+          "Buying has fine print too. Check how pricing behaves as users or volume grow, how easy it is to get your data out if you decide to leave, and how far the tool can integrate with what you already use."
+        ]
+      },
+      {
+        "id": "when-to-build",
+        "title": "When building makes sense",
+        "blocks": [
+          "Building makes sense when the process is part of what you sell or how you deliver it, and forcing it into a template makes it worse. The signs:",
+          {
+            "list": [
+              "**No tool covers the process without workarounds.** The team fills the gaps with spreadsheets, emails and manual steps. If that sounds familiar, see the case of [operations that run on spreadsheets](/problemas/la-operacion-vive-en-hojas-de-calculo).",
+              "**The process is your difference.** The way you quote, schedule, dispatch or serve is the reason customers choose you. Making it the same as everyone else's means losing it.",
+              "**You have several systems that do not talk to each other.** The same information is typed two or three times and nobody trusts the data. Sometimes what is missing is the piece that connects them, rather than a new system.",
+              "**The per-user cost stopped making sense.** Some products are reasonable with ten people and hard to sustain with two hundred.",
+              "**You need control over the data.** Because of regulation, confidentiality, or because what you plan to do later with analytics or artificial intelligence depends on it."
+            ]
+          },
+          "Building asks for something in return: a person from the business who sets priorities, and time to test with real use. Without that, [custom development](/servicios/software-a-la-medida) ends up as software nobody asked for."
+        ]
+      },
+      {
+        "id": "what-each-path-costs",
+        "title": "What each path really costs",
+        "blocks": [
+          "The entry price misleads in both directions. Off-the-shelf looks cheap because the first payment is small, and custom looks expensive because the effort comes up front. A useful comparison looks at several years and several dimensions:",
+          {
+            "table": {
+              "caption": "Off-the-shelf and custom software, criterion by criterion.",
+              "head": [
+                "Criterion",
+                "Off-the-shelf software",
+                "Custom software"
+              ],
+              "rows": [
+                [
+                  "Time to start",
+                  "Short: configure and use",
+                  "Longer: understand, design and test first"
+                ],
+                [
+                  "Process fit",
+                  "You adapt to the product",
+                  "The system adapts to your operation"
+                ],
+                [
+                  "Cost over time",
+                  "Recurring payment that tends to grow with users or volume",
+                  "Up-front effort, then maintenance"
+                ],
+                [
+                  "Changes and improvements",
+                  "Depend on the vendor's roadmap",
+                  "You decide, based on your priorities"
+                ],
+                [
+                  "Integration",
+                  "Whatever the product allows",
+                  "Whatever your operation needs"
+                ],
+                [
+                  "Data and exit",
+                  "Subject to the vendor's terms",
+                  "Under your control, if agreed that way"
+                ],
+                [
+                  "Who owns support",
+                  "The vendor",
+                  "Your team or the partner you choose"
+                ]
+              ]
+            }
+          },
+          "Both paths carry costs that never show up in the proposal: training the team, migrating historical information, adjusting processes and keeping the system alive when the person who knew it leaves. Put them on the table before you compare."
+        ]
+      },
+      {
+        "id": "the-middle-path",
+        "title": "The middle path: buy the base, build what is yours",
+        "blocks": [
+          "Most companies do not pick an extreme. They buy what is standard and build only the part that sets them apart, connected to what they bought. A commercial accounting system can live alongside a custom quoting module, a dashboard that joins data from three sources, or an automation that removes double entry.",
+          "This path lowers the risk, because what gets built is small and can go into use in parts. Each part ships as a short, verifiable milestone: it is used, it is measured, and that result decides what comes next. To see how that works with a team that answers for the outcome, read [what Forward Deployed Engineering is](/insights/que-es-forward-deployed-engineering)."
+        ]
+      },
+      {
+        "id": "five-questions-to-decide",
+        "title": "Five questions to decide",
+        "blocks": [
+          "If you have to make the call this week, these questions organize the conversation:",
+          {
+            "list": [
+              "**Which part of the process is standard and which is yours?** Map it with the people who run it, exceptions included.",
+              "**What do I lose if I adapt to a tool?** If the answer is nothing, buy.",
+              "**What will it cost me over three years?** Include new users, integrations, training and maintenance.",
+              "**Who will keep it running?** By name, whether from the vendor, your team or a partner.",
+              "**How will I know it worked?** Define a business metric before you start: response time, errors, hours freed."
+            ]
+          },
+          "If you still have doubts after answering them, [tell us your challenge](/aplicar). We review the process with you and tell you frankly whether buying solves it."
+        ]
+      }
+    ],
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "How long does custom development take?",
+          "a": "It depends on the scope. What you can agree on from the start is a small, useful first version, with the rest built in short milestones on top of real use. Be wary of a fixed deadline for a system nobody has described yet."
+        },
+        {
+          "q": "Who owns the code of custom software?",
+          "a": "Whoever the contract says. Before signing, put in writing who owns the code, the data and the documentation, and how everything is handed over if the relationship ends."
+        },
+        {
+          "q": "Are low-code or no-code tools a good option?",
+          "a": "They work for simple processes, prototypes and internal automations. They fall short when there are many business rules, high volume or delicate integrations. They also create dependence on a platform."
+        },
+        {
+          "q": "Can I start with an off-the-shelf product and move to my own later?",
+          "a": "Yes, and it is often a good route. Using a product for a while teaches you what you really need. From day one, make sure you can export all of your data."
+        },
+        {
+          "q": "What about maintaining an in-house system?",
+          "a": "It has to be budgeted. A system in use needs security updates, adjustments and support. Define who answers, how fast, and what documentation your team receives."
+        },
+        {
+          "q": "I already have an ERP: does it make sense to build anything else?",
+          "a": "It can, if the ERP covers what is standard and the part that sets you apart was left out. In that case you build only that piece and connect it to the ERP, without replacing it."
+        }
+      ]
+    }
+  }
+}

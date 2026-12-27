@@ -3,18 +3,30 @@ import { useTranslation } from 'react-i18next';
 import { Link } from '../components/ui/LocalizedLink';
 import CTABanner from '../components/ui/CTABanner';
 import ServicePhotoCard from '../components/ui/ServicePhotoCard';
-import { Inline } from '../components/insights/ArticleContent';
+import { ArticleBlockView, Inline } from '../components/insights/ArticleContent';
 import { APPLY_ROUTE } from '../data/company';
 import { SERVICE_CASES } from '../data/serviceCases';
 import { SERVICE_KEYS, servicePhoto } from '../data/services';
 import { useLanguage } from '../hooks/useLanguage';
 import { plainText } from '../lib/insights';
-import { findService, localizePath, servicePath } from '../lib/routes';
+import { PROBLEM_KEYS, PROBLEM_SERVICE, findService, localizePath, problemPath, servicePath } from '../lib/routes';
 import { SITE } from '../lib/seo';
 
 interface FaqItem {
   q: string;
   a: string;
+}
+
+interface ProcessStep {
+  title: string;
+  text: string;
+}
+
+/** Sección de profundidad: párrafos y, si hace falta, una lista. */
+interface DepthSection {
+  title: string;
+  paragraphs: string[];
+  list?: string[];
 }
 
 /**
@@ -29,13 +41,17 @@ export default function Service() {
   const key = findService(pathname)!;
   const lang = useLanguage();
   const caseStudy = SERVICE_CASES[key];
-  const { t } = useTranslation(['service', 'services', 'cases', 'common']);
+  const { t } = useTranslation(['service', 'services', 'cases', 'common', 'problems']);
 
   const name = t(`services:items.${key}.name`);
   const problems = t(`items.${key}.problems`, { returnObjects: true }) as string[];
   const bullets = t(`services:items.${key}.bullets`, { returnObjects: true }) as string[];
   const stack = t(`services:items.${key}.stack`, { returnObjects: true }) as string[];
   const faq = t(`items.${key}.faq`, { returnObjects: true }) as FaqItem[];
+  const audience = t(`items.${key}.audience`, { returnObjects: true }) as string[];
+  const process = t(`items.${key}.process`, { returnObjects: true }) as ProcessStep[];
+  const depth = t(`items.${key}.depth`, { returnObjects: true }) as DepthSection[];
+  const relatedProblems = PROBLEM_KEYS.filter((problem) => PROBLEM_SERVICE[problem] === key);
 
   const url = SITE + servicePath(key, lang);
   const schema = {
@@ -140,6 +156,43 @@ export default function Service() {
         </div>
       </section>
 
+      {/* Para quién es, y los casos frecuentes que llevan a este servicio */}
+      <section className="relative bg-paper pb-20">
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-[2fr_1fr]">
+          <div>
+            <h2 className="text-2xl font-bold tracking-tight text-carbon md:text-3xl">{t('labels.audience')}</h2>
+            <ul className="mt-8 space-y-4">
+              {audience.map((item) => (
+                <li key={item} className="flex items-start gap-4 text-lg leading-relaxed text-carbon-soft/90">
+                  <span className="mt-2.5 h-2 w-2 shrink-0 rotate-45 bg-accent" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          {relatedProblems.length > 0 && (
+            <div>
+              <h2 className="text-sm font-semibold text-carbon-soft/80">{t('labels.related')}</h2>
+              <ul className="mt-4 space-y-4">
+                {relatedProblems.map((problem) => (
+                  <li key={problem}>
+                    <Link
+                      to={problemPath(problem, 'es')}
+                      className="group block rounded-xl border border-carbon/10 bg-surface p-5 transition-colors hover:border-accent"
+                    >
+                      <span className="block font-semibold leading-snug text-carbon">{t(`problems:items.${problem}.title`)}</span>
+                      <span className="mt-3 inline-block text-sm font-semibold text-accent-text underline decoration-accent/40 underline-offset-4 transition-colors group-hover:decoration-accent">
+                        {t('labels.viewProblem')}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </section>
+
       {/* Qué hacemos y con qué */}
       <section className="relative bg-surface py-20">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-[1fr_2fr]">
@@ -165,6 +218,43 @@ export default function Service() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* Cómo lo trabajamos: las cuatro fases del modelo, dichas para este servicio */}
+      <section className="relative bg-paper py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <h2 className="text-2xl font-bold tracking-tight text-carbon md:text-3xl">{t('labels.process')}</h2>
+          <p className="mt-3 text-carbon-soft/80">{t('labels.processLead')}</p>
+          <ol className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {process.map((step, index) => (
+              <li key={step.title} className="rounded-xl border-t-4 border-accent bg-surface p-6">
+                <span className="text-sm font-semibold tabular-nums text-accent-text">{String(index + 1).padStart(2, '0')}</span>
+                <h3 className="mt-2 text-lg font-bold text-carbon">{step.title}</h3>
+                <p className="mt-2 leading-relaxed text-carbon-soft/85">{step.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* A fondo: lo que alguien quiere saber antes de escribir */}
+      <section className="relative bg-surface py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <h2 className="text-2xl font-bold tracking-tight text-carbon md:text-3xl">{t('labels.depth')}</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {depth.map((section) => (
+              <article key={section.title} className="rounded-xl bg-paper p-7 md:p-8">
+                <h3 className="text-xl font-bold text-carbon">{section.title}</h3>
+                <div className="mt-4 space-y-4 [&_li]:text-base [&_p]:text-base">
+                  {section.paragraphs.map((paragraph) => (
+                    <ArticleBlockView key={paragraph} block={paragraph} />
+                  ))}
+                  {section.list && <ArticleBlockView block={{ list: section.list }} />}
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

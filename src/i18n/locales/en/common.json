@@ -27,8 +27,10 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "legalLabel": "Legal links",
+    "hours": "Every day, 7:00 a.m. to 8:00 p.m. (Bogotá time)",
     "rights": "All rights reserved.",
-    "privacyChoices": "Do Not Sell or Share My Personal Information"
+    "privacyChoices": "Do Not Sell or Share My Personal Information",
+    "problems": "Common problems"
   },
   "notFound": {
     "title": "Page not found",
@@ -38,6 +40,7 @@
   "cookies": {
     "label": "Privacy consent",
     "text": "We use analytics and advertising cookies to understand how the site is used and to measure our campaigns. With your permission, we also use anonymized data to improve our AI models. These cookies only activate if you accept them.",
+    "textOutside": "We use analytics cookies to understand how the site is used. If you keep browsing, we take it that you accept them. Advertising cookies and the use of anonymized data to improve our AI models are only turned on if you accept them here.",
     "policy": "Privacy policy",
     "preferences": "Preferences",
     "rejectAll": "Reject all",

@@ -39,7 +39,7 @@ export const CLIENTS = [
   {
     key: 'bonillaGonzalez',
     name: 'Bonilla González Abogados',
-    url: 'https://bonillagonzalezabogados.com/',
+    url: 'https://bonilla-gonzalez-web.pages.dev/',
     logo: '/clientes/bonilla-gonzalez-abogados.webp',
     aspect: 737 / 118,
     height: 34,

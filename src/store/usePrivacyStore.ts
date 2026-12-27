@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { enEuropa } from '../lib/region';
 import { applyConsent, clearTrackingCookies } from '../lib/tracking';
 
 export interface PrivacyConsent {
@@ -9,6 +10,8 @@ export interface PrivacyConsent {
   admt: boolean;
   /** CCPA "No vender ni compartir": siempre lo contrario de `ads`. */
   doNotSellShare: boolean;
+  /** true si la analítica se aceptó al seguir navegando, sin pulsar un botón. */
+  implicit?: boolean;
 }
 
 export interface PrivacyState {
@@ -16,8 +19,20 @@ export interface PrivacyState {
   consent: PrivacyConsent | null;
   /** El navegador envía Global Privacy Control: la publicidad queda apagada. */
   gpc: boolean;
+  /** El visitante está en Europa: todo exige un sí expreso (lib/region.ts). */
+  europe: boolean;
+  /** El aviso sigue a la vista en esta página tras aceptar al navegar, para poder rechazar. */
+  noticeVisible: boolean;
   isPrivacyCenterOpen: boolean;
   setConsent: (consent: PrivacyConsent) => void;
+  /**
+   * La persona siguió navegando después de ver el aviso. Fuera de Europa y sin
+   * la señal GPC, eso autoriza la analítica; nunca la publicidad ni el uso de
+   * datos para IA.
+   */
+  continueBrowsing: () => void;
+  /** Al cambiar de página, el aviso que seguía a la vista se retira. */
+  noticeSeen: () => void;
   updateConsent: (partial: Partial<PrivacyConsent>) => void;
   openPrivacyCenter: () => void;
   closePrivacyCenter: () => void;
@@ -72,6 +87,7 @@ function readStoredConsent(): PrivacyConsent | null {
       aiTraining: stored.aiTraining === true,
       admt: stored.admt === true,
       doNotSellShare: stored.doNotSellShare === true,
+      ...(stored.implicit === true ? { implicit: true } : {}),
     };
   } catch {
     return null;
@@ -89,19 +105,47 @@ function initialConsent(gpc: boolean): PrivacyConsent | null {
 
 const initialGpc = detectGpc();
 
+function store(consent: PrivacyConsent): void {
+  try {
+    localStorage.setItem(CONSENT_KEY, JSON.stringify(consent));
+  } catch {
+    // Sin almacenamiento disponible: la decisión rige solo en esta visita.
+  }
+}
+
 export const usePrivacyStore = create<PrivacyState>()((set, get) => ({
   consent: initialConsent(initialGpc),
   gpc: initialGpc,
+  // En el prerender no hay navegador: se asume Europa (lo estricto) hasta leerlo.
+  europe: typeof window === 'undefined' ? true : enEuropa(),
+  noticeVisible: false,
   isPrivacyCenterOpen: false,
 
+  // Decisión expresa: un botón del aviso o del Centro de privacidad.
   setConsent: (consent) => {
-    const next = normalize(consent, get().gpc);
-    try {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify(next));
-    } catch {
-      // Sin almacenamiento disponible: la decisión rige solo en esta visita.
+    const previous = get().consent;
+    const explicit: PrivacyConsent = { ...consent };
+    delete explicit.implicit;
+    const next = normalize(explicit, get().gpc);
+    store(next);
+    // Al retirar un permiso que estaba dado se borran sus cookies, no solo se apagan.
+    if ((previous?.analytics && !next.analytics) || (previous?.ads && !next.ads)) {
+      applyConsent({ analytics: next.analytics, ads: next.ads });
+      clearTrackingCookies();
     }
-    set({ consent: next });
+    set({ consent: next, noticeVisible: false });
+  },
+
+  continueBrowsing: () => {
+    const { consent, europe, gpc } = get();
+    if (consent !== null || europe || gpc) return;
+    const next: PrivacyConsent = { ...DENIED_CONSENT, analytics: true, implicit: true };
+    store(next);
+    set({ consent: next, noticeVisible: true });
+  },
+
+  noticeSeen: () => {
+    if (get().noticeVisible) set({ noticeVisible: false });
   },
 
   updateConsent: (partial) => {
@@ -126,6 +170,6 @@ export const usePrivacyStore = create<PrivacyState>()((set, get) => ({
     } catch {
       // Sin almacenamiento disponible: no había nada guardado.
     }
-    set({ consent: get().gpc ? DENIED_CONSENT : null });
+    set({ consent: get().gpc ? DENIED_CONSENT : null, noticeVisible: false });
   },
 }));

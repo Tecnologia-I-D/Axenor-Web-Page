@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "title": "Problemas frecuentes de tecnología en empresas",
+    "description": "No saben qué está expuesto, el piloto de IA no llega a producción, la nube cuesta cada vez más o la red se cae: encuentra tu caso y por dónde empezar."
+  },
+  "header": {
+    "title": "Encuentra tu caso",
+    "subtitle": "Situaciones que se repiten en las empresas, dichas como se dicen en la oficina.",
+    "intro": "Cada una tiene sus señales, lo que conviene hacer primero y la capacidad de Axenor que la resuelve."
+  },
+  "labels": {
+    "breadcrumb": "Ruta de navegación",
+    "signals": "Cómo se nota",
+    "steps": "Por dónde empezar",
+    "service": "La capacidad que lo resuelve",
+    "viewService": "Ver el servicio",
+    "faq": "Preguntas frecuentes",
+    "more": "Otros casos",
+    "view": "Ver qué hacer",
+    "cta": "Cuéntanos tu reto"
+  },
+  "items": {
+    "exposed": {
+      "meta": {
+        "title": "¿No sabes qué tiene tu empresa expuesto a internet?",
+        "description": "Señales de que tu empresa está expuesta y por dónde empezar: inventario, accesos, actualizaciones y copias probadas. Ciberseguridad para empresas en Bogotá."
+      },
+      "name": "No sabemos qué está expuesto",
+      "title": "¿Nadie sabe con certeza qué está expuesto a internet?",
+      "lead": "No saber es el punto de partida más común. La exposición de una empresa no se adivina: se mide con un inventario y una revisión ordenada.",
+      "signals": [
+        "No existe una lista completa de equipos, cuentas y servicios.",
+        "Hay accesos de personas que ya no trabajan en la empresa.",
+        "Las contraseñas se comparten y las copias de seguridad nunca se han probado."
+      ],
+      "steps": [
+        "Empieza por el inventario: qué equipos, qué cuentas y qué servicios hay, y cuáles se alcanzan desde internet. No se protege lo que no se sabe que existe.",
+        "Con el inventario se hace el diagnóstico de vulnerabilidades y se ordena por riesgo: qué pasaría si eso falla y qué tan fácil es que falle.",
+        "Lo urgente suele ser poco: accesos, actualizaciones, verificación en dos pasos y copias probadas. Lo demás entra en un plan con fechas."
+      ],
+      "serviceText": "Diagnosticamos lo expuesto, lo corregimos contigo y seguimos vigilando.",
+      "faq": [
+        {
+          "q": "¿A una empresa pequeña también la atacan?",
+          "a": "Sí. Muchos ataques son automáticos y no eligen a la víctima por su tamaño, sino por lo que encuentran abierto."
+        },
+        {
+          "q": "¿Hace falta detener la operación para revisar?",
+          "a": "No. El diagnóstico se planea para no interrumpir el trabajo, y las correcciones que sí lo afectan se programan contigo."
+        }
+      ]
+    },
+    "aiPilot": {
+      "meta": {
+        "title": "¿Tu piloto de IA no llega a producción?",
+        "description": "Por qué un piloto de inteligencia artificial se queda en demostración y qué hace falta para llevarlo a la operación: problema concreto, datos y una métrica."
+      },
+      "name": "El piloto de IA no llega a producción",
+      "title": "¿El piloto de IA funcionó en la demostración y ahí se quedó?",
+      "lead": "Un piloto demuestra que algo es posible. Producción exige otra cosa: que funcione todos los días, con datos reales, y que alguien responda cuando falla.",
+      "signals": [
+        "La demostración gustó, pero nadie la usa en el trabajo diario.",
+        "El piloto corre con datos de ejemplo y no con los de la operación.",
+        "No hay una cifra acordada para saber si sirvió."
+      ],
+      "steps": [
+        "Vuelve al problema: qué tarea concreta debe cambiar y cómo se hace hoy. Un piloto sin tarea dueña no tiene quién lo adopte.",
+        "Define la métrica antes de seguir: tiempo, errores, casos atendidos. Sin ella no hay forma de decidir si se escala o se cierra.",
+        "Después viene la ingeniería que el piloto se saltó: datos reales, permisos, seguimiento de la calidad de las respuestas y un plan para cuando el modelo se equivoque."
+      ],
+      "serviceText": "Llevamos la IA de piloto a producción, medida contra una meta de negocio acordada.",
+      "faq": [
+        {
+          "q": "¿Hay que empezar de cero?",
+          "a": "No siempre. Lo que el piloto enseñó sobre el problema y los datos se aprovecha. Lo que suele rehacerse es la parte que lo vuelve operable."
+        },
+        {
+          "q": "¿Cómo se sabe si vale la pena seguir?",
+          "a": "Con la métrica acordada. Si el piloto no puede mover esa cifra con datos reales, es mejor saberlo pronto."
+        }
+      ]
+    },
+    "cloudBill": {
+      "meta": {
+        "title": "¿La factura de la nube sube cada mes?",
+        "description": "Por qué crece el costo de la nube y cómo recuperar el control: inventario de recursos, responsables, dimensionamiento y revisión periódica."
+      },
+      "name": "La factura de la nube no deja de subir",
+      "title": "¿La factura de la nube sube cada mes y nadie sabe por qué?",
+      "lead": "En la nube se paga por lo que se enciende, no por lo que se usa. Cuando nadie lleva la cuenta de lo encendido, el costo crece solo.",
+      "signals": [
+        "Nadie puede decir a qué proyecto corresponde cada cobro.",
+        "Hay recursos encendidos de pruebas que terminaron hace meses.",
+        "Los servidores se dimensionaron para el peor día y así quedaron."
+      ],
+      "steps": [
+        "Primero se necesita visibilidad: etiquetar los recursos por proyecto y por responsable, para que cada cobro tenga dueño.",
+        "Después se apaga lo que sobra y se ajusta el tamaño de lo que queda al uso real.",
+        "Y se instala la rutina: una revisión periódica del gasto, con alertas cuando se sale de lo esperado. Sin esa rutina el costo vuelve a crecer."
+      ],
+      "serviceText": "Arquitectura, migración y optimización en la nube, con seguridad y costos bajo control.",
+      "faq": [
+        {
+          "q": "¿Bajar el costo afecta el rendimiento?",
+          "a": "No debería. Se ajusta lo que está sobredimensionado o sin uso, y se mide antes y después de cada cambio."
+        },
+        {
+          "q": "¿Conviene salir de la nube?",
+          "a": "A veces, para ciertas cargas. La decisión se toma sistema por sistema, comparando costo, operación y riesgo."
+        }
+      ]
+    },
+    "networkDown": {
+      "meta": {
+        "title": "¿La red de tu empresa se cae y nadie sabe por qué?",
+        "description": "Qué revisar cuando la red o los servidores fallan sin causa clara: medición, diseño, segmentación y documentación. Infraestructura para empresas en Bogotá."
+      },
+      "name": "La red se cae y nadie sabe por qué",
+      "title": "¿La red se cae o se pone lenta y nadie sabe por qué?",
+      "lead": "Una red que falla sin explicación casi siempre es una red que nadie mide ni tiene documentada. Antes de comprar equipos hay que saber qué pasa.",
+      "signals": [
+        "Las caídas se resuelven reiniciando y nadie anota la causa.",
+        "No existe un diagrama actualizado de la red.",
+        "Todo comparte la misma red: computadores, servidores, cámaras e invitados."
+      ],
+      "steps": [
+        "Empieza por medir: qué equipos hay, cómo están conectados, cuánto tráfico pasa y dónde se pierde. Sin datos, cualquier compra es una apuesta.",
+        "Con la medición se revisa el diseño: segmentación, puntos únicos de falla y capacidad. A veces el problema es de diseño y no de equipos.",
+        "Y todo queda documentado, para que la siguiente falla no dependa de la memoria de una persona."
+      ],
+      "serviceText": "Redes, servidores, respaldo y alta disponibilidad, con documentación clara.",
+      "faq": [
+        {
+          "q": "¿Hay que cambiar todos los equipos?",
+          "a": "No necesariamente. Depende de lo que muestre la medición. Muchas veces basta con reorganizar y reemplazar solo lo que ya no recibe soporte."
+        },
+        {
+          "q": "¿Se puede corregir sin detener la operación?",
+          "a": "Los cambios se planean por etapas y en horarios acordados, con un plan para volver atrás si algo sale mal."
+        }
+      ]
+    },
+    "singlePerson": {
+      "meta": {
+        "title": "¿Un sistema crítico depende de una sola persona?",
+        "description": "El riesgo de que un sistema del que vive la operación dependa de una persona, y cómo reducirlo: documentación, monitoreo, respaldo y acuerdos de servicio."
+      },
+      "name": "Un sistema crítico depende de una sola persona",
+      "title": "¿El sistema que no puede detenerse depende de una sola persona?",
+      "lead": "Mientras esa persona esté disponible, todo funciona. El riesgo aparece el día que se enferma, sale de vacaciones o cambia de trabajo.",
+      "signals": [
+        "Solo una persona sabe cómo se reinicia, se restaura o se despliega.",
+        "No hay documentación, o está desactualizada.",
+        "Las fallas se descubren cuando un usuario llama, no antes."
+      ],
+      "steps": [
+        "Lo primero es sacar el conocimiento de la cabeza de esa persona: procedimientos escritos para operar, restaurar y escalar.",
+        "Después, monitoreo: que el sistema avise antes de que lo haga un usuario, y que la alerta le llegue a más de una persona.",
+        "Y un acuerdo de servicio que diga quién responde, en cuánto tiempo y cómo se informa. Lo que no está acordado, no se puede exigir."
+      ],
+      "serviceText": "Operación, monitoreo y continuidad de sistemas críticos, con acuerdos de servicio que se miden.",
+      "faq": [
+        {
+          "q": "¿Esto reemplaza a la persona que hoy lo mantiene?",
+          "a": "No. Le quita la carga de ser el único punto de falla y deja su conocimiento disponible para el resto del equipo."
+        },
+        {
+          "q": "¿Qué se documenta primero?",
+          "a": "Lo que haría falta el peor día: cómo restaurar el sistema desde una copia y a quién avisar."
+        }
+      ]
+    },
+    "spreadsheets": {
+      "meta": {
+        "title": "¿La operación de tu empresa vive en hojas de cálculo?",
+        "description": "Cuándo una hoja de cálculo deja de alcanzar y cómo pasar a un sistema a la medida sin detener la operación: proceso, datos, primera versión y adopción."
+      },
+      "name": "La operación vive en hojas de cálculo",
+      "title": "¿La operación vive en hojas de cálculo que ya no dan abasto?",
+      "lead": "Una hoja de cálculo es una buena primera herramienta. Deja de serlo cuando varias personas la editan a la vez, cuando hay versiones distintas y cuando un error cuesta dinero.",
+      "signals": [
+        "Hay varias copias del mismo archivo y nadie sabe cuál es la buena.",
+        "Alguien pasa horas copiando datos de un sistema a otro.",
+        "El proceso depende de fórmulas que solo una persona entiende."
+      ],
+      "steps": [
+        "Escribe el proceso tal como se hace hoy, paso a paso. Lo que se puede escribir se puede convertir en sistema; lo que cada vez se decide distinto primero hay que ordenarlo.",
+        "Elige el punto que más duele y resuélvelo completo en una primera versión. No hace falta reemplazar todas las hojas el mismo día.",
+        "Planea la adopción: quién lo usa primero, cómo se migran los datos y cuándo se deja de usar la hoja."
+      ],
+      "serviceText": "Diseñamos, construimos y operamos software a la medida, del primer boceto a producción.",
+      "faq": [
+        {
+          "q": "¿No sirve una herramienta ya hecha?",
+          "a": "Si resuelve bien el proceso, sí, y suele ser mejor. El software a la medida conviene cuando el proceso es propio de la empresa o hay que conectar varios sistemas."
+        },
+        {
+          "q": "¿Qué pasa con los datos que ya están en las hojas?",
+          "a": "Se limpian y se migran como parte del proyecto. Esa tarea suele mostrar inconsistencias que conviene corregir antes de automatizar."
+        }
+      ]
+    },
+    "proof": {
+      "meta": {
+        "title": "¿Un cliente te pide demostrar tu seguridad?",
+        "description": "Qué piden los cuestionarios y las auditorías de clientes, cómo responder con evidencia y qué ordenar primero para no perder el contrato."
+      },
+      "name": "Un cliente pide pruebas de seguridad",
+      "title": "¿Un cliente te pide demostrar tu seguridad antes de firmar?",
+      "lead": "Un cuestionario de seguridad o una cláusula de auditoría suele llegar con el contrato casi cerrado. Lo que respondas queda como una declaración de tu empresa, así que conviene responder con evidencia.",
+      "signals": [
+        "Llegó un cuestionario con cientos de preguntas y pocos días para responder.",
+        "Hay controles que se cumplen, pero no están escritos ni se pueden demostrar.",
+        "Cada área responde algo distinto a la misma pregunta."
+      ],
+      "steps": [
+        "Agrupa las preguntas por tema: accesos, copias, incidentes, proveedores y desarrollo. Casi todos los cuestionarios piden lo mismo con otras palabras.",
+        "Responde con lo que puedes demostrar. Donde algo falta, un plan con fecha vale más que una afirmación que una revisión posterior desmienta.",
+        "Convierte las respuestas en un sistema: políticas escritas, responsables y evidencias ordenadas. Sirve para el siguiente cliente y para una certificación."
+      ],
+      "serviceText": "Diagnóstico, cierre de brechas y evidencias para clientes y auditorías.",
+      "faq": [
+        {
+          "q": "¿Necesitamos una certificación para responder?",
+          "a": "No siempre. Muchos clientes aceptan respuestas con evidencia y un plan de cierre. La certificación ahorra trabajo cuando los cuestionarios se vuelven frecuentes."
+        },
+        {
+          "q": "¿Qué pasa si hoy no cumplimos algo?",
+          "a": "Se declara y se acompaña de un plan con responsable y fecha. Los clientes suelen aceptar una brecha reconocida. Lo que no aceptan es descubrirla después."
+        }
+      ]
+    },
+    "legacy": {
+      "meta": {
+        "title": "¿Un sistema heredado que nadie se atreve a tocar?",
+        "description": "Qué hacer con un sistema antiguo del que depende la operación: entenderlo, cubrirlo con pruebas y modernizarlo por partes, sin detener el negocio."
+      },
+      "name": "Un sistema que nadie se atreve a tocar",
+      "title": "¿Hay un sistema del que depende todo y que nadie se atreve a tocar?",
+      "lead": "Funciona, sostiene la operación y quien lo construyó ya no está. Cada cambio pequeño tarda semanas porque nadie sabe qué más puede romper.",
+      "signals": [
+        "No hay documentación ni pruebas automáticas.",
+        "Corre sobre versiones que ya no reciben actualizaciones de seguridad.",
+        "Las mejoras que pide el negocio se aplazan una y otra vez."
+      ],
+      "steps": [
+        "Lo primero es entenderlo: qué hace, con qué se conecta, dónde están los datos y cómo se despliega. Eso se documenta mientras se lee el código.",
+        "Después se le pone una red de seguridad: copias que se puedan restaurar y pruebas sobre lo que el negocio no puede perder.",
+        "Y se moderniza por partes. Se reemplaza un módulo, se comprueba en uso y se sigue con el siguiente, sin apostar todo a una reescritura."
+      ],
+      "serviceText": "Software a la medida: revisión, pruebas y modernización por partes de sistemas en uso.",
+      "faq": [
+        {
+          "q": "¿No es mejor reescribirlo completo?",
+          "a": "A veces. Pero reescribir sin entender el sistema actual repite sus problemas y pierde reglas de negocio que nadie recordaba. Primero se entiende y después se decide."
+        },
+        {
+          "q": "¿Se puede modernizar sin detener la operación?",
+          "a": "Sí. El sistema nuevo crece alrededor del viejo y asume sus funciones una a una, hasta que el viejo se puede apagar."
+        }
+      ]
+    },
+    "backups": {
+      "meta": {
+        "title": "¿Tus copias de seguridad se han probado alguna vez?",
+        "description": "Por qué una copia que nunca se ha restaurado no cuenta, qué debe cubrir un respaldo y cómo probarlo antes de que haga falta."
+      },
+      "name": "Las copias nunca se han probado",
+      "title": "¿Hay copias de seguridad, pero nadie ha intentado restaurarlas?",
+      "lead": "Una copia de seguridad se conoce el día que hay que usarla. Si ese día es el primero en que alguien intenta restaurarla, la empresa está apostando su operación.",
+      "signals": [
+        "Nadie recuerda la última restauración completa.",
+        "Las copias están en el mismo servidor o en la misma red que los datos.",
+        "El sistema de copias envía alertas que nadie lee."
+      ],
+      "steps": [
+        "Empieza por la lista: qué se respalda y qué no. Sistemas, bases de datos, archivos compartidos, correo y configuraciones.",
+        "Saca al menos una copia fuera del alcance de un atacante: aislada de la red o en un servicio que no permita borrarla ni modificarla.",
+        "Prueba una restauración completa en un entorno aparte, mide cuánto tarda y repítela con una frecuencia fija. Ese tiempo es el que la empresa estaría detenida."
+      ],
+      "serviceText": "Infraestructura con respaldo, recuperación probada y documentación.",
+      "faq": [
+        {
+          "q": "¿Tener los archivos sincronizados en la nube es un respaldo?",
+          "a": "No. Si un archivo se borra o se cifra, ese cambio también se sincroniza. Un respaldo conserva versiones anteriores y está fuera del alcance del equipo afectado."
+        },
+        {
+          "q": "¿Cada cuánto se prueba una restauración?",
+          "a": "Depende de cuánto cambian los datos y de cuánta información puede perder la empresa. Lo importante es que la prueba tenga fecha, responsable y resultado escrito."
+        }
+      ]
+    },
+    "shadowAi": {
+      "meta": {
+        "title": "¿Tu equipo usa IA sin reglas sobre los datos?",
+        "description": "Qué riesgos tiene el uso libre de herramientas de IA en una empresa y cómo ordenarlo: qué datos se pueden usar, con qué herramientas y para qué tareas."
+      },
+      "name": "El equipo usa IA sin reglas",
+      "title": "¿Tu equipo ya usa IA y nadie definió las reglas?",
+      "lead": "La IA ya entró a la empresa, con o sin permiso. Cada persona usa la herramienta que prefiere, con la cuenta que tiene a mano y con la información que necesita para terminar su trabajo.",
+      "signals": [
+        "Se pegan contratos, datos de clientes o código en herramientas personales.",
+        "Nadie sabe qué herramientas se usan ni con qué cuentas.",
+        "Hay respuestas de IA que llegan a clientes sin que alguien las revise."
+      ],
+      "steps": [
+        "Primero se mira qué pasa de verdad: qué herramientas se usan, para qué tareas y con qué información. Prohibir sin saber solo esconde el uso.",
+        "Después se fijan reglas cortas: qué datos nunca salen de la empresa, qué herramientas y planes están aprobados y qué resultados necesitan revisión humana.",
+        "Y se da una alternativa mejor que la informal: una herramienta aprobada, conectada a las fuentes de la empresa, para las dos o tres tareas donde más se usa."
+      ],
+      "serviceText": "IA dentro de tu operación, con reglas sobre los datos, evaluación y trazabilidad.",
+      "faq": [
+        {
+          "q": "¿Conviene prohibir la IA mientras se decide?",
+          "a": "Rara vez funciona. El uso sigue, pero oculto. Suele ser mejor aprobar pronto unas pocas herramientas y unas reglas claras."
+        },
+        {
+          "q": "¿Los proveedores entrenan sus modelos con nuestros datos?",
+          "a": "Depende del proveedor y del plan contratado. Los planes para empresas suelen excluirlo por defecto, y los gratuitos o personales pueden tener otras reglas. Se revisa en el contrato de cada herramienta."
+        }
+      ]
+    },
+    "migration": {
+      "meta": {
+        "title": "¿Cómo migrar a la nube sin detener la operación?",
+        "description": "Cómo planear una migración a la nube por etapas: qué va primero, cómo se prueba, cómo se vuelve atrás y qué decidir antes de mover el primer sistema."
+      },
+      "name": "Migrar sin detener la operación",
+      "title": "¿Tienes que migrar a la nube y la operación no puede parar?",
+      "lead": "Los servidores cumplen su vida útil, el proveedor cambia las condiciones o el negocio necesita crecer. La migración es inevitable, y lo que preocupa es el día del cambio.",
+      "signals": [
+        "Hay una fecha límite y todavía no hay un inventario de lo que se va a mover.",
+        "Nadie tiene claro qué sistemas dependen de cuáles.",
+        "No existe un plan para volver atrás si algo sale mal."
+      ],
+      "steps": [
+        "Empieza por el inventario y las dependencias: qué sistemas hay, quién los usa, con qué se conectan y en qué horario se pueden intervenir.",
+        "Migra por etapas, de lo menos crítico a lo más crítico. Cada etapa tiene su prueba, su ventana acordada y su plan para volver atrás.",
+        "Deja la operación resuelta desde el primer día: copias, monitoreo, permisos y un tablero de costos. Una migración que termina sin eso se paga después."
+      ],
+      "serviceText": "Arquitectura, migración por etapas y operación en la nube, con costos bajo control.",
+      "faq": [
+        {
+          "q": "¿Hay que mover todo al mismo tiempo?",
+          "a": "No, y casi nunca conviene. Una migración por etapas reduce el riesgo y permite aprender con los sistemas menos críticos."
+        },
+        {
+          "q": "¿Qué pasa si después del cambio algo falla?",
+          "a": "Cada etapa se planea con un camino de regreso probado. Si la verificación no pasa, se vuelve al estado anterior y se corrige antes de intentarlo otra vez."
+        }
+      ]
+    },
+    "outages": {
+      "meta": {
+        "title": "¿Te enteras de las caídas por tus clientes?",
+        "description": "Cómo pasar de enterarte tarde de las fallas a detectarlas antes que tus clientes: qué vigilar, quién responde y cómo se atiende un incidente."
+      },
+      "name": "Nos enteramos de las caídas por los clientes",
+      "title": "¿Te enteras de las caídas porque llama un cliente?",
+      "lead": "Cuando el cliente avisa, la falla ya lleva un rato. Sin monitoreo, sin un responsable de turno y sin un procedimiento, cada caída se atiende como si fuera la primera.",
+      "signals": [
+        "No hay alertas, o hay tantas que nadie las mira.",
+        "Cuando algo falla, primero hay que averiguar quién sabe del tema.",
+        "Los mismos incidentes se repiten cada cierto tiempo."
+      ],
+      "steps": [
+        "Vigila lo que el usuario siente: que el servicio responda, cuánto tarda y si completa la tarea. Unas pocas alertas bien elegidas sirven más que cientos.",
+        "Define quién responde y cómo: un responsable por turno, un procedimiento escrito por tipo de falla y un canal para informar a los afectados.",
+        "Después de cada incidente, busca la causa y conviértela en una acción. Así el mismo problema deja de repetirse."
+      ],
+      "serviceText": "Operación y soporte de sistemas críticos, con monitoreo y acuerdos de servicio que se miden.",
+      "faq": [
+        {
+          "q": "¿Qué se debe monitorear primero?",
+          "a": "Lo que afecta directamente al cliente: disponibilidad, tiempo de respuesta y errores en las operaciones principales. Lo interno viene después."
+        },
+        {
+          "q": "¿Necesitamos atención las 24 horas?",
+          "a": "Depende de cuándo usan el sistema tus clientes y de cuánto cuesta una hora caído. Con esas dos respuestas se define el horario de atención."
+        }
+      ]
+    }
+  }
+}

@@ -25,6 +25,24 @@ export const CONTACT = {
   whatsappHref: 'https://wa.me/573148148026',
 } as const;
 
+/**
+ * Sede de atención (la misma del Perfil de Negocio en Google). El domicilio
+ * legal de la sociedad es otro y solo va en la política de privacidad.
+ * Si cambia, cambie también el JSON-LD de index.html (Organization).
+ * Dirección, horario y días confirmados por Tomás el 27-dic-2026.
+ */
+export const OFFICE = {
+  street: 'Cl. 106 # 7A-19',
+  district: 'Usaquén',
+  city: 'Bogotá',
+  region: 'Bogotá D.C.',
+  postalCode: '110111',
+  country: 'CO',
+  opens: '07:00',
+  closes: '20:00',
+  days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+} as const;
+
 export const COMPANY_LINKEDIN =
   'https://www.linkedin.com/company/axenorcorporations/';
 

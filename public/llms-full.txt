@@ -44,6 +44,8 @@ IA que pasa de piloto a producción. La ponemos donde ya trabaja tu equipo y la 
 - ¿Por qué tantos pilotos de IA no llegan a producción? Suele ser por lo que rodea al modelo. Gartner señaló cuatro causas (https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025): datos de mala calidad, controles de riesgo insuficientes, costos crecientes y un valor de negocio poco claro. Por eso conviene empezar por una tarea concreta, con una línea base y una meta medible, y probarla con datos y usuarios reales antes de ampliarla.
 - ¿Se usan nuestros datos para entrenar modelos de terceros? Depende del proveedor y del plan. En sus servicios para empresas, OpenAI (https://openai.com/enterprise-privacy/), Google Cloud (https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) y Amazon Bedrock (https://aws.amazon.com/bedrock/faqs/) declaran que no entrenan sus modelos con los datos del cliente por defecto. En versiones gratuitas o personales las reglas pueden ser otras. Antes de elegir se revisan el contrato, la región, la retención y qué datos se envían.
 - ¿Cómo se controla que la IA no invente respuestas? El riesgo no desaparece del todo, pero se controla. El sistema responde a partir de tus documentos y muestra la fuente, avisa cuando no tiene información suficiente y se evalúa con preguntas reales antes y después de publicarlo. Las decisiones delicadas las revisa una persona. El NIST llama a este fenómeno «confabulación» y lo incluye entre los riesgos de la IA generativa (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+- ¿Qué necesita una empresa antes de usar IA? Un problema concreto, datos o documentos accesibles y una forma de medir si la operación mejoró. Sin esas tres cosas, un proyecto de IA se queda en demostración.
+- ¿Dónde quedan los datos de la empresa? Se define antes de empezar: qué información puede salir de tu infraestructura, cuál no y con qué proveedor se procesa. Esa decisión condiciona la arquitectura y por eso va primero.
 
 ### Ciberseguridad
 https://web.axenorcorporations.com/servicios/ciberseguridad
@@ -51,6 +53,8 @@ Ciberseguridad que se opera, no que se instala. Encontramos lo que está expuest
 - ¿Por dónde empieza una empresa que nunca ha revisado su seguridad? Por saber qué tiene que proteger: equipos, cuentas, datos y proveedores. Después vienen cuatro medidas que reducen mucho riesgo con poco esfuerzo: verificación en dos pasos, actualizaciones al día, permisos mínimos y copias de seguridad probadas. Con esa base, un diagnóstico de vulnerabilidades indica qué corregir primero. La guía del NIST para empresas pequeñas (https://csrc.nist.gov/pubs/sp/1300/final) es un buen punto de partida.
 - ¿Qué diferencia hay entre un análisis de vulnerabilidades y una prueba de penetración? El análisis busca fallas conocidas y entrega una lista priorizada; conviene repetirlo con frecuencia. La prueba de penetración intenta explotar esas fallas, con autorización y un alcance definido, para confirmar hasta dónde llegaría un atacante. El primero da cobertura y la segunda, profundidad. Ambos se describen en la guía técnica SP 800-115 del NIST (https://csrc.nist.gov/pubs/sp/800/115/final).
 - ¿Qué hacer si ya tuvimos un incidente? Contenerlo sin borrar la evidencia: aislar los equipos afectados, conservar los registros, cambiar las credenciales y revisar las copias antes de restaurar. Si hubo datos personales, en Colombia el incidente se reporta a la SIC a más tardar dentro de los 15 días hábiles siguientes a su detección, según su guía de gestión de incidentes (https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Después se corrige la causa, no solo el síntoma.
+- ¿Cada cuánto conviene revisar la seguridad? Depende de qué tanto cambie tu operación. Conviene revisarla después de cada cambio importante, como un sistema nuevo, una migración o una sede, y también de forma periódica aunque nada cambie, porque aparecen fallas nuevas en lo que ya tienes.
+- ¿La ciberseguridad es solo un tema de tecnología? No. Buena parte del riesgo está en cómo se trabaja: quién tiene acceso a qué, cómo se aprueban los pagos y qué hace cada persona cuando recibe un correo extraño. Por eso el diagnóstico mira procesos y personas, además de equipos.
 
 ### Infraestructura
 https://web.axenorcorporations.com/servicios/infraestructura
@@ -58,6 +62,8 @@ Infraestructura que aguanta la operación real. Redes, servidores y respaldo dis
 - ¿Servidores propios, nube o un modelo híbrido? Los servidores propios convienen cuando el uso es estable, la respuesta debe ser inmediata o los datos no pueden salir. La nube, cuando la demanda varía o no hay quien administre equipos. El modelo híbrido combina ambos. Para comparar bien hay que sumar energía, repuestos, licencias y horas de administración, no solo el precio de compra.
 - ¿Cada cuánto se deben probar las copias de seguridad? Con regularidad, y restaurando de verdad: una copia que nunca se ha restaurado no es una garantía. La CISA recomienda copias cifradas y fuera de línea, probadas periódicamente (https://www.cisa.gov/stopransomware/ransomware-guide), y la regla 3-2-1 (https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf): tres copias, en dos medios distintos y una fuera de la sede. Como punto de partida, sugerimos restaurar lo crítico cada tres meses y después de cada cambio grande.
 - ¿Pueden administrar la infraestructura que ya tenemos? Sí. Se empieza con un inventario y un diagnóstico: qué hay, en qué estado está, qué depende de qué y qué riesgos son urgentes. Con eso se acuerda qué se administra, en qué horario, con qué tiempos de respuesta y qué conviene renovar. No hace falta cambiarlo todo para empezar.
+- ¿Cuándo conviene renovar la red? Cuando falla sin causa clara, cuando no soporta el crecimiento o cuando sus equipos ya no reciben actualizaciones de seguridad. Antes de comprar conviene medir: a veces el problema es de diseño y no de equipos.
+- ¿Qué debe quedar documentado? El diagrama de la red, el direccionamiento, las reglas entre segmentos, el lugar seguro donde se guardan las credenciales de administración y el procedimiento de respaldo y recuperación.
 
 ### Cloud
 https://web.axenorcorporations.com/servicios/cloud
@@ -65,6 +71,8 @@ La nube, con arquitectura y costos bajo control. Migramos por etapas, con un pla
 - ¿Cuánto tarda una migración a la nube? Depende de cuántos sistemas haya, de cómo dependen entre sí y de cuánto tiempo pueden detenerse. Una aplicación pequeña puede tomar semanas; un conjunto de sistemas, varios meses. Lo prudente es avanzar por fases, como propone AWS: evaluar, preparar y migrar (https://docs.aws.amazon.com/wellarchitected/latest/migration-lens/definitions.html), con un piloto primero y un plan para volver atrás.
 - ¿Cómo se evita que la factura de nube se dispare? Con visibilidad desde el primer día: presupuestos y alertas, un responsable por recurso, apagar lo que no se usa, ajustar los tamaños y revisar el gasto cada mes. Es el ciclo de FinOps: informar, optimizar y operar (https://www.finops.org/framework/phases/), de forma continua.
 - ¿Podemos dejar una parte en nuestros servidores? Sí. Es un modelo híbrido (https://csrc.nist.gov/pubs/sp/800/145/final): algunas cargas siguen en tus equipos y otras van a la nube, conectadas entre sí. Conviene cuando hay equipos recientes, aplicaciones que necesitan respuesta inmediata o datos que deben quedarse en tus instalaciones. Exige cuidar la conexión, los accesos y las copias en ambos lados.
+- ¿Todo debe ir a la nube? No. Hay cargas que conviene dejar en servidores propios por costo, por latencia o por regulación. La decisión se toma sistema por sistema.
+- ¿Qué es lo primero en una migración? El inventario: qué sistemas hay, de qué dependen y cuáles no pueden detenerse. Con eso se define el orden y se prueba la vuelta atrás antes de mover lo crítico.
 
 ### Servicios críticos
 https://web.axenorcorporations.com/servicios/servicios-criticos
@@ -72,6 +80,8 @@ Para los sistemas que no pueden detenerse. Los vigilamos, los operamos y respond
 - ¿Qué hace que un sistema sea crítico? Que su caída detenga la operación, cause pérdidas, incumpla una obligación o ponga en riesgo a alguien. Se determina con un análisis de impacto, que define cuánto tiempo puede estar fuera de servicio (RTO) y cuántos datos se pueden perder (RPO). El método está en la guía de contingencia SP 800-34 del NIST (https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final).
 - ¿Qué debe incluir un acuerdo de nivel de servicio (SLA)? Qué se mide, cómo se mide y qué pasa si no se cumple. Como mínimo: disponibilidad, horario de cobertura, tiempos de respuesta y de solución según la gravedad, canales de contacto, ventanas de mantenimiento, exclusiones e informes. Como explica Google (https://sre.google/sre-book/service-level-objectives/), si no hay consecuencia por incumplir, es un objetivo y no un acuerdo.
 - ¿Qué pasa si algo falla de madrugada? Depende de la cobertura acordada. Con cobertura extendida, el monitoreo genera una alerta, una persona de guardia (https://sre.google/sre-book/being-on-call/) la atiende con un procedimiento escrito y la escala si hace falta. Sin ella, se atiende al inicio del siguiente horario. Por eso la cobertura se define para cada sistema según su impacto.
+- ¿Qué es un acuerdo de nivel de servicio? Es el compromiso medible sobre un servicio: cuánto tiempo debe estar disponible, en cuánto tiempo se atiende una falla y cómo se reporta. Si no se mide, no es un acuerdo.
+- ¿Qué pasa cuando un sistema crítico falla? Se sigue un procedimiento definido de antemano: quién recibe la alerta, qué se revisa primero, a quién se informa y cuándo se escala. Después se analiza la causa para que no se repita.
 
 ### Software a la medida
 https://web.axenorcorporations.com/servicios/software-a-la-medida
@@ -79,6 +89,94 @@ Software que se ajusta a tu operación, no al revés. Primero entendemos cómo t
 - ¿Cuándo conviene software a la medida y cuándo una herramienta ya hecha? Una herramienta ya hecha conviene cuando el proceso es común, como la nómina, la contabilidad o el correo. El software a la medida se justifica cuando ese proceso es lo que diferencia a tu negocio, o cuando ya gastas más tiempo adaptándote a la herramienta que usándola. Es la distinción entre utilidad y estrategia (https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) que propone Martin Fowler. Si algo existente resuelve tu problema, te lo diremos.
 - ¿De quién es el código al terminar? Depende del contrato. Ahí se define, antes de empezar, qué queda a tu nombre, desde cuándo y qué componentes previos o de código abierto conservan su propia licencia. En Colombia, la transferencia de los derechos patrimoniales debe constar por escrito (https://www.derechodeautor.gov.co/sites/default/files/2024-04/Concepto%20Rad.%2016628%20Abr%202024.pdf). Pide además acceso al repositorio, a la documentación y a las credenciales.
 - ¿Quién lo mantiene después de salir a producción? Se acuerda desde el principio. Puede hacerlo tu equipo, con documentación y acompañamiento en la entrega, o podemos seguir operándolo con un servicio de soporte. Todo software en uso necesita actualizaciones de seguridad, copias, monitoreo y ajustes, así que conviene incluirlo en el presupuesto desde el inicio.
+- ¿Cómo se decide qué entra en la primera versión? Por el problema que más pesa en la operación. La primera versión resuelve ese punto de principio a fin; lo demás se ordena por valor y entra en las entregas siguientes.
+- ¿Qué pasa con el software después de la entrega? Queda documentado y con un plan de operación: quién lo mantiene, cómo se despliegan los cambios y cómo se atienden las fallas. Esa parte se acuerda antes de empezar, no al final.
+
+## Problemas frecuentes
+
+### ¿Nadie sabe con certeza qué está expuesto a internet?
+https://web.axenorcorporations.com/problemas/no-sabemos-que-esta-expuesto
+No saber es el punto de partida más común. La exposición de una empresa no se adivina: se mide con un inventario y una revisión ordenada.
+Por dónde empezar: Empieza por el inventario: qué equipos, qué cuentas y qué servicios hay, y cuáles se alcanzan desde internet. No se protege lo que no se sabe que existe. Con el inventario se hace el diagnóstico de vulnerabilidades y se ordena por riesgo: qué pasaría si eso falla y qué tan fácil es que falle. Lo urgente suele ser poco: accesos, actualizaciones, verificación en dos pasos y copias probadas. Lo demás entra en un plan con fechas.
+- ¿A una empresa pequeña también la atacan? Sí. Muchos ataques son automáticos y no eligen a la víctima por su tamaño, sino por lo que encuentran abierto.
+- ¿Hace falta detener la operación para revisar? No. El diagnóstico se planea para no interrumpir el trabajo, y las correcciones que sí lo afectan se programan contigo.
+
+### ¿El piloto de IA funcionó en la demostración y ahí se quedó?
+https://web.axenorcorporations.com/problemas/piloto-de-ia-que-no-llega-a-produccion
+Un piloto demuestra que algo es posible. Producción exige otra cosa: que funcione todos los días, con datos reales, y que alguien responda cuando falla.
+Por dónde empezar: Vuelve al problema: qué tarea concreta debe cambiar y cómo se hace hoy. Un piloto sin tarea dueña no tiene quién lo adopte. Define la métrica antes de seguir: tiempo, errores, casos atendidos. Sin ella no hay forma de decidir si se escala o se cierra. Después viene la ingeniería que el piloto se saltó: datos reales, permisos, seguimiento de la calidad de las respuestas y un plan para cuando el modelo se equivoque.
+- ¿Hay que empezar de cero? No siempre. Lo que el piloto enseñó sobre el problema y los datos se aprovecha. Lo que suele rehacerse es la parte que lo vuelve operable.
+- ¿Cómo se sabe si vale la pena seguir? Con la métrica acordada. Si el piloto no puede mover esa cifra con datos reales, es mejor saberlo pronto.
+
+### ¿La factura de la nube sube cada mes y nadie sabe por qué?
+https://web.axenorcorporations.com/problemas/la-factura-de-la-nube-no-deja-de-subir
+En la nube se paga por lo que se enciende, no por lo que se usa. Cuando nadie lleva la cuenta de lo encendido, el costo crece solo.
+Por dónde empezar: Primero se necesita visibilidad: etiquetar los recursos por proyecto y por responsable, para que cada cobro tenga dueño. Después se apaga lo que sobra y se ajusta el tamaño de lo que queda al uso real. Y se instala la rutina: una revisión periódica del gasto, con alertas cuando se sale de lo esperado. Sin esa rutina el costo vuelve a crecer.
+- ¿Bajar el costo afecta el rendimiento? No debería. Se ajusta lo que está sobredimensionado o sin uso, y se mide antes y después de cada cambio.
+- ¿Conviene salir de la nube? A veces, para ciertas cargas. La decisión se toma sistema por sistema, comparando costo, operación y riesgo.
+
+### ¿La red se cae o se pone lenta y nadie sabe por qué?
+https://web.axenorcorporations.com/problemas/la-red-se-cae-y-nadie-sabe-por-que
+Una red que falla sin explicación casi siempre es una red que nadie mide ni tiene documentada. Antes de comprar equipos hay que saber qué pasa.
+Por dónde empezar: Empieza por medir: qué equipos hay, cómo están conectados, cuánto tráfico pasa y dónde se pierde. Sin datos, cualquier compra es una apuesta. Con la medición se revisa el diseño: segmentación, puntos únicos de falla y capacidad. A veces el problema es de diseño y no de equipos. Y todo queda documentado, para que la siguiente falla no dependa de la memoria de una persona.
+- ¿Hay que cambiar todos los equipos? No necesariamente. Depende de lo que muestre la medición. Muchas veces basta con reorganizar y reemplazar solo lo que ya no recibe soporte.
+- ¿Se puede corregir sin detener la operación? Los cambios se planean por etapas y en horarios acordados, con un plan para volver atrás si algo sale mal.
+
+### ¿El sistema que no puede detenerse depende de una sola persona?
+https://web.axenorcorporations.com/problemas/un-sistema-critico-depende-de-una-persona
+Mientras esa persona esté disponible, todo funciona. El riesgo aparece el día que se enferma, sale de vacaciones o cambia de trabajo.
+Por dónde empezar: Lo primero es sacar el conocimiento de la cabeza de esa persona: procedimientos escritos para operar, restaurar y escalar. Después, monitoreo: que el sistema avise antes de que lo haga un usuario, y que la alerta le llegue a más de una persona. Y un acuerdo de servicio que diga quién responde, en cuánto tiempo y cómo se informa. Lo que no está acordado, no se puede exigir.
+- ¿Esto reemplaza a la persona que hoy lo mantiene? No. Le quita la carga de ser el único punto de falla y deja su conocimiento disponible para el resto del equipo.
+- ¿Qué se documenta primero? Lo que haría falta el peor día: cómo restaurar el sistema desde una copia y a quién avisar.
+
+### ¿La operación vive en hojas de cálculo que ya no dan abasto?
+https://web.axenorcorporations.com/problemas/la-operacion-vive-en-hojas-de-calculo
+Una hoja de cálculo es una buena primera herramienta. Deja de serlo cuando varias personas la editan a la vez, cuando hay versiones distintas y cuando un error cuesta dinero.
+Por dónde empezar: Escribe el proceso tal como se hace hoy, paso a paso. Lo que se puede escribir se puede convertir en sistema; lo que cada vez se decide distinto primero hay que ordenarlo. Elige el punto que más duele y resuélvelo completo en una primera versión. No hace falta reemplazar todas las hojas el mismo día. Planea la adopción: quién lo usa primero, cómo se migran los datos y cuándo se deja de usar la hoja.
+- ¿No sirve una herramienta ya hecha? Si resuelve bien el proceso, sí, y suele ser mejor. El software a la medida conviene cuando el proceso es propio de la empresa o hay que conectar varios sistemas.
+- ¿Qué pasa con los datos que ya están en las hojas? Se limpian y se migran como parte del proyecto. Esa tarea suele mostrar inconsistencias que conviene corregir antes de automatizar.
+
+### ¿Un cliente te pide demostrar tu seguridad antes de firmar?
+https://web.axenorcorporations.com/problemas/un-cliente-pide-pruebas-de-seguridad
+Un cuestionario de seguridad o una cláusula de auditoría suele llegar con el contrato casi cerrado. Lo que respondas queda como una declaración de tu empresa, así que conviene responder con evidencia.
+Por dónde empezar: Agrupa las preguntas por tema: accesos, copias, incidentes, proveedores y desarrollo. Casi todos los cuestionarios piden lo mismo con otras palabras. Responde con lo que puedes demostrar. Donde algo falta, un plan con fecha vale más que una afirmación que una revisión posterior desmienta. Convierte las respuestas en un sistema: políticas escritas, responsables y evidencias ordenadas. Sirve para el siguiente cliente y para una certificación.
+- ¿Necesitamos una certificación para responder? No siempre. Muchos clientes aceptan respuestas con evidencia y un plan de cierre. La certificación ahorra trabajo cuando los cuestionarios se vuelven frecuentes.
+- ¿Qué pasa si hoy no cumplimos algo? Se declara y se acompaña de un plan con responsable y fecha. Los clientes suelen aceptar una brecha reconocida. Lo que no aceptan es descubrirla después.
+
+### ¿Hay un sistema del que depende todo y que nadie se atreve a tocar?
+https://web.axenorcorporations.com/problemas/un-sistema-heredado-que-nadie-se-atreve-a-tocar
+Funciona, sostiene la operación y quien lo construyó ya no está. Cada cambio pequeño tarda semanas porque nadie sabe qué más puede romper.
+Por dónde empezar: Lo primero es entenderlo: qué hace, con qué se conecta, dónde están los datos y cómo se despliega. Eso se documenta mientras se lee el código. Después se le pone una red de seguridad: copias que se puedan restaurar y pruebas sobre lo que el negocio no puede perder. Y se moderniza por partes. Se reemplaza un módulo, se comprueba en uso y se sigue con el siguiente, sin apostar todo a una reescritura.
+- ¿No es mejor reescribirlo completo? A veces. Pero reescribir sin entender el sistema actual repite sus problemas y pierde reglas de negocio que nadie recordaba. Primero se entiende y después se decide.
+- ¿Se puede modernizar sin detener la operación? Sí. El sistema nuevo crece alrededor del viejo y asume sus funciones una a una, hasta que el viejo se puede apagar.
+
+### ¿Hay copias de seguridad, pero nadie ha intentado restaurarlas?
+https://web.axenorcorporations.com/problemas/las-copias-de-seguridad-nunca-se-han-probado
+Una copia de seguridad se conoce el día que hay que usarla. Si ese día es el primero en que alguien intenta restaurarla, la empresa está apostando su operación.
+Por dónde empezar: Empieza por la lista: qué se respalda y qué no. Sistemas, bases de datos, archivos compartidos, correo y configuraciones. Saca al menos una copia fuera del alcance de un atacante: aislada de la red o en un servicio que no permita borrarla ni modificarla. Prueba una restauración completa en un entorno aparte, mide cuánto tarda y repítela con una frecuencia fija. Ese tiempo es el que la empresa estaría detenida.
+- ¿Tener los archivos sincronizados en la nube es un respaldo? No. Si un archivo se borra o se cifra, ese cambio también se sincroniza. Un respaldo conserva versiones anteriores y está fuera del alcance del equipo afectado.
+- ¿Cada cuánto se prueba una restauración? Depende de cuánto cambian los datos y de cuánta información puede perder la empresa. Lo importante es que la prueba tenga fecha, responsable y resultado escrito.
+
+### ¿Tu equipo ya usa IA y nadie definió las reglas?
+https://web.axenorcorporations.com/problemas/el-equipo-usa-ia-sin-reglas
+La IA ya entró a la empresa, con o sin permiso. Cada persona usa la herramienta que prefiere, con la cuenta que tiene a mano y con la información que necesita para terminar su trabajo.
+Por dónde empezar: Primero se mira qué pasa de verdad: qué herramientas se usan, para qué tareas y con qué información. Prohibir sin saber solo esconde el uso. Después se fijan reglas cortas: qué datos nunca salen de la empresa, qué herramientas y planes están aprobados y qué resultados necesitan revisión humana. Y se da una alternativa mejor que la informal: una herramienta aprobada, conectada a las fuentes de la empresa, para las dos o tres tareas donde más se usa.
+- ¿Conviene prohibir la IA mientras se decide? Rara vez funciona. El uso sigue, pero oculto. Suele ser mejor aprobar pronto unas pocas herramientas y unas reglas claras.
+- ¿Los proveedores entrenan sus modelos con nuestros datos? Depende del proveedor y del plan contratado. Los planes para empresas suelen excluirlo por defecto, y los gratuitos o personales pueden tener otras reglas. Se revisa en el contrato de cada herramienta.
+
+### ¿Tienes que migrar a la nube y la operación no puede parar?
+https://web.axenorcorporations.com/problemas/migrar-a-la-nube-sin-detener-la-operacion
+Los servidores cumplen su vida útil, el proveedor cambia las condiciones o el negocio necesita crecer. La migración es inevitable, y lo que preocupa es el día del cambio.
+Por dónde empezar: Empieza por el inventario y las dependencias: qué sistemas hay, quién los usa, con qué se conectan y en qué horario se pueden intervenir. Migra por etapas, de lo menos crítico a lo más crítico. Cada etapa tiene su prueba, su ventana acordada y su plan para volver atrás. Deja la operación resuelta desde el primer día: copias, monitoreo, permisos y un tablero de costos. Una migración que termina sin eso se paga después.
+- ¿Hay que mover todo al mismo tiempo? No, y casi nunca conviene. Una migración por etapas reduce el riesgo y permite aprender con los sistemas menos críticos.
+- ¿Qué pasa si después del cambio algo falla? Cada etapa se planea con un camino de regreso probado. Si la verificación no pasa, se vuelve al estado anterior y se corrige antes de intentarlo otra vez.
+
+### ¿Te enteras de las caídas porque llama un cliente?
+https://web.axenorcorporations.com/problemas/nos-enteramos-de-las-caidas-por-los-clientes
+Cuando el cliente avisa, la falla ya lleva un rato. Sin monitoreo, sin un responsable de turno y sin un procedimiento, cada caída se atiende como si fuera la primera.
+Por dónde empezar: Vigila lo que el usuario siente: que el servicio responda, cuánto tarda y si completa la tarea. Unas pocas alertas bien elegidas sirven más que cientos. Define quién responde y cómo: un responsable por turno, un procedimiento escrito por tipo de falla y un canal para informar a los afectados. Después de cada incidente, busca la causa y conviértela en una acción. Así el mismo problema deja de repetirse.
+- ¿Qué se debe monitorear primero? Lo que afecta directamente al cliente: disponibilidad, tiempo de respuesta y errores en las operaciones principales. Lo interno viene después.
+- ¿Necesitamos atención las 24 horas? Depende de cuándo usan el sistema tus clientes y de cuánto cuesta una hora caído. Con esas dos respuestas se define el horario de atención.
 
 ## Casos
 ### Faro: plataforma a la medida para un programa de aceleración
@@ -172,6 +270,8 @@ AI that goes from pilot to production. We put it where your team already works a
 - Why do so many AI pilots never reach production? It is usually what surrounds the model. Gartner pointed to four causes (https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025): poor data quality, inadequate risk controls, escalating costs and unclear business value. That is why it helps to start with one specific task, with a baseline and a measurable goal, and to test it with real data and users before expanding.
 - Is our data used to train third-party models? It depends on the provider and the plan. In their business services, OpenAI (https://openai.com/enterprise-privacy/), Google Cloud (https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) and Amazon Bedrock (https://aws.amazon.com/bedrock/faqs/) state that they do not train their models on customer data by default. Free or personal versions may follow different rules. Before choosing, we review the contract, the region, retention and which data is sent.
 - How do you keep AI from making up answers? The risk does not disappear completely, but it can be controlled. The system answers from your documents and shows the source, says when it does not have enough information, and is evaluated with real questions before and after launch. Sensitive decisions are reviewed by a person. NIST calls this “confabulation” and lists it among the risks of generative AI (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+- What does a company need before using AI? A specific problem, accessible data or documents and a way to measure whether the operation improved. Without those three, an AI project stays a demo.
+- Where does the company data go? That is defined before starting: which information may leave your infrastructure, which may not and which provider processes it. That decision shapes the architecture, so it comes first.
 
 ### Cybersecurity
 https://web.axenorcorporations.com/en/services/cybersecurity
@@ -179,6 +279,8 @@ Cybersecurity you operate, not just install. We find what is exposed, fix it wit
 - Where should a company start if it has never reviewed its security? By knowing what it has to protect: devices, accounts, data and vendors. Then come four measures that cut a lot of risk with little effort: two-step verification, up-to-date software, least-privilege access and tested backups. On that base, a vulnerability assessment shows what to fix first. The NIST guide for small businesses (https://csrc.nist.gov/pubs/sp/1300/final) is a good starting point.
 - What is the difference between a vulnerability assessment and a penetration test? The assessment looks for known weaknesses and delivers a prioritized list; it is worth repeating often. The penetration test tries to exploit those weaknesses, with authorization and a defined scope, to confirm how far an attacker could get. The first gives coverage and the second gives depth. Both are described in NIST SP 800-115 (https://csrc.nist.gov/pubs/sp/800/115/final).
 - What should we do if we have already had an incident? Contain it without destroying evidence: isolate affected devices, keep the logs, change credentials and check backups before restoring. If personal data was involved, in Colombia the incident must be reported to the SIC, the data protection authority, no later than 15 business days after detection, according to its incident management guide (https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Then fix the cause, not just the symptom.
+- How often should security be reviewed? It depends on how much your operation changes. Review it after every major change, such as a new system, a migration or a new site, and also on a regular basis even when nothing changes, because new flaws appear in what you already have.
+- Is cybersecurity only a technology matter? No. Much of the risk lies in how people work: who has access to what, how payments are approved and what each person does with a suspicious email. That is why the assessment looks at processes and people as well as equipment.
 
 ### Infrastructure
 https://web.axenorcorporations.com/en/services/infrastructure
@@ -186,6 +288,8 @@ Infrastructure that holds up in real operation. Networks, servers and backup des
 - Own servers, cloud or a hybrid model? Own servers make sense when usage is stable, the response must be immediate or the data cannot leave. The cloud makes sense when demand varies or nobody can manage equipment. The hybrid model combines both. A fair comparison adds power, spare parts, licenses and administration hours, not just the purchase price.
 - How often should backups be tested? Regularly, and by really restoring them: a backup that has never been restored is no guarantee. CISA recommends encrypted, offline backups that are tested regularly (https://www.cisa.gov/stopransomware/ransomware-guide), and the 3-2-1 (https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) rule: three copies, on two different media, with one off site. As a starting point, we suggest restoring critical data every three months and after every major change.
 - Can you manage the infrastructure we already have? Yes. It starts with an inventory and an assessment: what there is, what state it is in, what depends on what and which risks are urgent. With that we agree on what is managed, in which hours, with which response times and what should be renewed. You do not need to replace everything to begin.
+- When should the network be renewed? When it fails with no clear cause, when it cannot support growth or when its equipment no longer receives security updates. Measure before buying: sometimes the problem is the design, not the equipment.
+- What should be documented? The network diagram, the addressing plan, the rules between segments, the secure place where administration credentials are kept and the backup and recovery procedure.
 
 ### Cloud
 https://web.axenorcorporations.com/en/services/cloud
@@ -193,6 +297,8 @@ The cloud, with architecture and costs under control. We migrate in stages, with
 - How long does a cloud migration take? It depends on how many systems there are, how they depend on each other and how long they can stop. A small application may take weeks; a group of systems, several months. The prudent way is to move in phases, as AWS proposes: assess, mobilize and migrate (https://docs.aws.amazon.com/wellarchitected/latest/migration-lens/definitions.html), with a pilot first and a plan to roll back.
 - How do you keep the cloud bill from spiraling? With visibility from day one: budgets and alerts, an owner for each resource, switching off what is not used, right-sizing and a monthly review. It is the FinOps cycle: inform, optimize and operate (https://www.finops.org/framework/phases/), continuously.
 - Can we keep part of it on our own servers? Yes. It is a hybrid model (https://csrc.nist.gov/pubs/sp/800/145/final): some workloads stay on your equipment and others go to the cloud, connected to each other. It makes sense when you have recent equipment, applications that need an immediate response or data that must stay on your premises. The connection, access and backups need care on both sides.
+- Should everything go to the cloud? No. Some workloads are better kept on your own servers because of cost, latency or regulation. The decision is made system by system.
+- What comes first in a migration? The inventory: which systems exist, what they depend on and which cannot stop. That defines the order, and the rollback is tested before anything critical moves.
 
 ### Critical services
 https://web.axenorcorporations.com/en/services/critical-services
@@ -200,6 +306,8 @@ For the systems that cannot stop. We watch them, run them and answer with servic
 - What makes a system critical? That its failure stops the operation, causes losses, breaches an obligation or puts someone at risk. It is determined with an impact analysis, which defines how long it can be down (RTO) and how much data can be lost (RPO). The method is in the NIST SP 800-34 contingency guide (https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final).
 - What should a service level agreement (SLA) include? What is measured, how it is measured and what happens if it is not met. At a minimum: availability, coverage hours, response and resolution times by severity, contact channels, maintenance windows, exclusions and reports. As Google (https://sre.google/sre-book/service-level-objectives/) explains, if there is no consequence for missing it, it is an objective, not an agreement.
 - What happens if something fails in the middle of the night? It depends on the agreed coverage. With extended coverage, monitoring raises an alert, a person on call (https://sre.google/sre-book/being-on-call/) handles it with a written procedure and escalates it if needed. Without it, it is handled at the start of the next working period. That is why coverage is defined for each system according to its impact.
+- What is a service level agreement? It is the measurable commitment on a service: how long it must be available, how quickly a failure is handled and how it is reported. If it is not measured, it is not an agreement.
+- What happens when a critical system fails? A procedure defined in advance is followed: who gets the alert, what is checked first, who is informed and when it is escalated. Afterwards the cause is analysed so it does not happen again.
 
 ### Custom software
 https://web.axenorcorporations.com/en/services/custom-software
@@ -207,6 +315,52 @@ Software that fits your operation, not the other way around. First we learn how 
 - When does custom software make sense, and when an off-the-shelf tool? An off-the-shelf tool makes sense when the process is common, such as payroll, accounting or email. Custom software is justified when that process is what sets your business apart, or when you already spend more time adapting to the tool than using it. It is the utility versus strategic (https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) distinction described by Martin Fowler. If something existing solves your problem, we will tell you.
 - Who owns the code at the end? It depends on the contract. It defines, before starting, what becomes yours, from when, and which pre-existing or open source components keep their own license. In Colombia, the transfer of economic rights must be made in writing (https://www.derechodeautor.gov.co/sites/default/files/2024-04/Concepto%20Rad.%2016628%20Abr%202024.pdf). Also ask for access to the repository, the documentation and the credentials.
 - Who maintains it after it goes live? That is agreed from the start. Your team can do it, with documentation and support during handover, or we can keep running it under a support service. All software in use needs security updates, backups, monitoring and adjustments, so it is best to budget for it from the beginning.
+- How do you decide what goes into the first version? By the problem that weighs most on the operation. The first version solves that point end to end; everything else is ordered by value and enters the following deliveries.
+- What happens to the software after delivery? It is documented and has an operating plan: who maintains it, how changes are deployed and how failures are handled. That part is agreed before starting, not at the end.
+
+## Common problems
+
+### Nobody knows for sure what is exposed to the internet?
+https://web.axenorcorporations.com/en/problems/we-do-not-know-what-is-exposed
+Not knowing is the most common starting point. A company's exposure is not guessed: it is measured with an inventory and an orderly review.
+Where to start: Start with the inventory: which devices, accounts and services exist, and which can be reached from the internet. You cannot protect what you do not know exists. With the inventory comes the vulnerability assessment, ordered by risk: what would happen if it failed and how easily it could fail. The urgent part is usually small: access, updates, two-step verification and tested backups. The rest goes into a dated plan.
+- Do small companies get attacked too? Yes. Many attacks are automated and do not choose a victim by size, but by what they find open.
+- Does the operation have to stop for the review? No. The assessment is planned so work is not interrupted, and the fixes that do affect it are scheduled with you.
+
+### The AI pilot worked in the demo and stayed there?
+https://web.axenorcorporations.com/en/problems/ai-pilot-stuck-before-production
+A pilot shows that something is possible. Production asks for something else: that it works every day, with real data, and that someone responds when it fails.
+Where to start: Go back to the problem: which specific task must change and how it is done today. A pilot without a task that owns it has nobody to adopt it. Define the metric before going further: time, errors, cases handled. Without it there is no way to decide whether to scale or to stop. Then comes the engineering the pilot skipped: real data, permissions, monitoring of answer quality and a plan for when the model is wrong.
+- Do we have to start from scratch? Not always. What the pilot taught about the problem and the data is reused. What usually gets rebuilt is the part that makes it operable.
+- How do we know whether it is worth continuing? With the agreed metric. If the pilot cannot move that figure with real data, it is better to know early.
+
+### The cloud bill grows every month and nobody knows why?
+https://web.axenorcorporations.com/en/problems/cloud-bill-keeps-growing
+In the cloud you pay for what is switched on, not for what is used. When nobody keeps track of what is on, the cost grows by itself.
+Where to start: First comes visibility: tag resources by project and by owner, so every charge has an owner. Then switch off what is left over and size what remains to real use. And set the routine: a regular spending review, with alerts when it leaves the expected range. Without that routine the cost grows back.
+- Does lowering the cost affect performance? It should not. What gets adjusted is what is oversized or unused, and each change is measured before and after.
+- Should we leave the cloud? Sometimes, for certain workloads. The decision is made system by system, comparing cost, operation and risk.
+
+### The network goes down or slows and nobody knows why?
+https://web.axenorcorporations.com/en/problems/network-keeps-going-down
+A network that fails without explanation is almost always a network nobody measures or has documented. Before buying equipment, find out what is happening.
+Where to start: Start by measuring: which devices exist, how they are connected, how much traffic flows and where it is lost. Without data, any purchase is a bet. With the measurement, review the design: segmentation, single points of failure and capacity. Sometimes the problem is the design, not the equipment. And everything gets documented, so the next failure does not depend on one person's memory.
+- Does all the equipment have to be replaced? Not necessarily. It depends on what the measurement shows. Often it is enough to reorganize and replace only what no longer has support.
+- Can it be fixed without stopping the operation? Changes are planned in stages and at agreed times, with a plan to roll back if something goes wrong.
+
+### The system that cannot stop depends on a single person?
+https://web.axenorcorporations.com/en/problems/critical-system-depends-on-one-person
+As long as that person is available, everything works. The risk shows the day they are ill, on holiday or change jobs.
+Where to start: The first step is getting the knowledge out of that person's head: written procedures to operate, restore and escalate. Then monitoring: the system warns before a user does, and the alert reaches more than one person. And a service agreement that says who responds, how quickly and how it is reported. What is not agreed cannot be demanded.
+- Does this replace the person who maintains it today? No. It removes the burden of being the single point of failure and makes their knowledge available to the rest of the team.
+- What gets documented first? What would be needed on the worst day: how to restore the system from a backup and who to notify.
+
+### The operation runs on spreadsheets that can no longer cope?
+https://web.axenorcorporations.com/en/problems/operations-run-on-spreadsheets
+A spreadsheet is a good first tool. It stops being one when several people edit it at once, when there are different versions and when a mistake costs money.
+Where to start: Write the process as it is done today, step by step. What can be written can become a system; what is decided differently every time must be put in order first. Pick the point that hurts most and solve it completely in a first version. Not every spreadsheet has to be replaced on the same day. Plan the adoption: who uses it first, how the data is migrated and when the spreadsheet stops being used.
+- Would an off-the-shelf tool not do? If it solves the process well, yes, and it is usually better. Custom software makes sense when the process is the company's own or several systems must be connected.
+- What happens to the data already in the spreadsheets? It is cleaned and migrated as part of the project. That task usually reveals inconsistencies worth fixing before automating.
 
 ## Case studies
 ### Faro: a custom platform for an acceleration program

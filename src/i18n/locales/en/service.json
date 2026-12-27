@@ -8,7 +8,13 @@
     "case": "A real case",
     "viewCase": "View the case",
     "faq": "Frequently asked questions",
-    "more": "Other services"
+    "more": "Other services",
+    "audience": "Who it is for",
+    "related": "Common cases",
+    "viewProblem": "See what to do",
+    "process": "How we work on it",
+    "processLead": "The four phases of our model, applied to this service.",
+    "depth": "In depth"
   },
   "items": {
     "cybersecurity": {
@@ -24,6 +30,101 @@
         "A client or an audit asks for proof of your security.",
         "Logins are shared and backups have never been tested."
       ],
+      "audience": [
+        "Companies that have never had a security assessment.",
+        "Teams whose client or auditor asks for evidence of their controls.",
+        "Operations that already had an incident and do not want another one."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "We agree on scope and on the metric: which systems are in, what access we need and how progress will be measured, for example critical findings closed or time to detect."
+        },
+        {
+          "title": "Discovery",
+          "text": "We build the inventory and measure real exposure: what is published on the internet, the accounts, pending updates and the state of the backups."
+        },
+        {
+          "title": "Delivery",
+          "text": "We fix by risk, alongside your team. What is easy to exploit and touches data or money goes first. Every fix is verified."
+        },
+        {
+          "title": "Measurement",
+          "text": "We leave monitoring and the response plan running, and report against the metric agreed at the start."
+        }
+      ],
+      "depth": [
+        {
+          "title": "What we check first",
+          "paragraphs": [
+            "We start where an attacker starts: with what is visible from outside and with the accounts. In almost every company the order is this:"
+          ],
+          "list": [
+            "**Internet exposure:** published services, remote access, admin panels and forgotten domains.",
+            "**Identities:** administrator accounts, shared accounts, people who have left and where two-step verification is missing.",
+            "**Updates:** systems and applications out of support or with pending patches.",
+            "**Backups:** whether they exist, whether they are isolated and whether anyone has tested a restore.",
+            "**Third parties:** which vendors get into your systems and with what permissions."
+          ]
+        },
+        {
+          "title": "How we prioritize",
+          "paragraphs": [
+            "A report with hundreds of findings protects nobody. We rank each one with two questions: how easy it is to exploit and how much it would affect the business.",
+            "The result comes at two levels. A summary for leadership, with the risk stated in terms of operations. And the technical detail for whoever fixes it. What you decide not to fix is written down as an accepted risk, with an owner."
+          ]
+        },
+        {
+          "title": "What stays running",
+          "paragraphs": [
+            "The work is done when security holds without us in the room:"
+          ],
+          "list": [
+            "Monitoring with alerts that someone answers.",
+            "A written, tested response plan.",
+            "Access granted and removed with an owner.",
+            "A calendar for reviews and updates.",
+            "Evidence organized for customers and audits."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "They repeat in companies of every size:"
+          ],
+          "list": [
+            "Buying a tool before knowing what needs protecting.",
+            "Running the penetration test and filing the report away.",
+            "Leaving security to IT alone, without leadership.",
+            "Keeping backups that have never been restored.",
+            "Granting admin rights \"for now\" and never removing them."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "Not much, but essential:"
+          ],
+          "list": [
+            "A contact person with the authority to decide.",
+            "Read access to the systems in scope.",
+            "Whatever inventory exists, even if incomplete.",
+            "An agreed window for tests that could affect the service."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Open critical findings and the time to close them.",
+            "Accounts with two-step verification.",
+            "Systems up to date on patches.",
+            "Time between an event and its detection."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "Where should a company start if it has never reviewed its security?",
@@ -36,6 +137,18 @@
         {
           "q": "What should we do if we have already had an incident?",
           "a": "Contain it without destroying evidence: isolate affected devices, keep the logs, change credentials and check backups before restoring. If personal data was involved, in Colombia the incident must be reported to the SIC, the data protection authority, no later than 15 business days after detection, according to its [incident management guide](https://www.sic.gov.co/sites/default/files/files/Publicaciones/Guia_gestion_incidentes_dic21_2020.pdf). Then fix the cause, not just the symptom."
+        },
+        {
+          "q": "How often should security be reviewed?",
+          "a": "It depends on how much your operation changes. Review it after every major change, such as a new system, a migration or a new site, and also on a regular basis even when nothing changes, because new flaws appear in what you already have."
+        },
+        {
+          "q": "Is cybersecurity only a technology matter?",
+          "a": "No. Much of the risk lies in how people work: who has access to what, how payments are approved and what each person does with a suspicious email. That is why the assessment looks at processes and people as well as equipment."
+        },
+        {
+          "q": "Do we need our own security team?",
+          "a": "Not necessarily. Many companies run their security with one internal owner and a partner that monitors and responds. What cannot be missing is someone inside the company with the authority to decide when there is an incident."
         }
       ]
     },
@@ -52,6 +165,94 @@
         "You pay for several tools that do not talk to each other.",
         "The current system holds back what you want to sell."
       ],
+      "audience": [
+        "Companies with a process of their own that no off-the-shelf tool covers.",
+        "Teams that keep the operation running on spreadsheets and manual tasks.",
+        "Businesses that need to connect systems that do not talk to each other today."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "We define the problem, the people who live with it and the metric: hours a process takes, errors, response time. We measure where it stands today."
+        },
+        {
+          "title": "Discovery",
+          "text": "We walk through the real process with the people who run it, exceptions included, and scope the first version."
+        },
+        {
+          "title": "Delivery",
+          "text": "Short deliveries that actually get used, with automated tests and repeatable deployments from day one."
+        },
+        {
+          "title": "Measurement",
+          "text": "We compare against the baseline and, with that data, decide with you what comes next."
+        }
+      ],
+      "depth": [
+        {
+          "title": "How we scope the first version",
+          "paragraphs": [
+            "The first version solves one complete thing, end to end, for a small group of users. We prefer one finished flow to five half-built ones, because only what gets used shows what is missing.",
+            "Everything else goes on a list ordered by impact, reviewed after each delivery. That way changes of mind arrive while they are still cheap."
+          ]
+        },
+        {
+          "title": "What you do not see, and what holds the system up",
+          "paragraphs": [
+            "A good share of the work never shows on a screen, and it is what lets you change the system without breaking it:"
+          ],
+          "list": [
+            "**Automated tests** that flag when a change breaks something that worked.",
+            "**Repeatable deployments,** with rollback.",
+            "**Logs and monitoring** to know what happened before anyone calls.",
+            "**Security by design:** authentication, permissions and data handling.",
+            "**Documentation** so another team can carry it forward."
+          ]
+        },
+        {
+          "title": "Integrate before replacing",
+          "paragraphs": [
+            "It rarely pays to throw away what already works. We connect the new system to the accounting system, the CRM or the spreadsheets the operation still needs, and retire the old one in parts, once the new one has proven it covers them."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "These are the ones that stretch a project the most:"
+          ],
+          "list": [
+            "Writing a hundred pages of requirements before showing a user anything.",
+            "Building everything and going live once, at the end.",
+            "Leaving security and testing for later.",
+            "Not naming someone from the business to set priorities.",
+            "Measuring progress only by features delivered."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "Software turns out well when the business takes part:"
+          ],
+          "list": [
+            "A person from the business who sets priorities every week.",
+            "Access to the users who will use the system.",
+            "Real data, or an anonymized copy, for testing.",
+            "Access to the systems it has to integrate with."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Time the process takes end to end.",
+            "Errors or rework per week.",
+            "Hours of manual work freed up.",
+            "Real usage: how many people open it and complete the task."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "When does custom software make sense, and when an off-the-shelf tool?",
@@ -64,6 +265,18 @@
         {
           "q": "Who maintains it after it goes live?",
           "a": "That is agreed from the start. Your team can do it, with documentation and support during handover, or we can keep running it under a support service. All software in use needs security updates, backups, monitoring and adjustments, so it is best to budget for it from the beginning."
+        },
+        {
+          "q": "How do you decide what goes into the first version?",
+          "a": "By the problem that weighs most on the operation. The first version solves that point end to end; everything else is ordered by value and enters the following deliveries."
+        },
+        {
+          "q": "What happens to the software after delivery?",
+          "a": "It is documented and has an operating plan: who maintains it, how changes are deployed and how failures are handled. That part is agreed before starting, not at the end."
+        },
+        {
+          "q": "Do you work on a system that already exists?",
+          "a": "Yes. Before proposing a rewrite we review the code, the data and how it is deployed. Often the sensible move is to stabilize it, cover it with tests and modernize it in parts."
         }
       ]
     },
@@ -80,6 +293,100 @@
         "Your team loses hours looking for information that already exists.",
         "People already use AI, with no rules on what data can be shared."
       ],
+      "audience": [
+        "Companies with an AI pilot that has not reached production.",
+        "Teams with a lot of information in documents and little time to consult it.",
+        "Operations with repetitive reading, classification or response tasks."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "One concrete task, the data that can be accessed and the metric, with its baseline measured before starting."
+        },
+        {
+          "title": "Discovery",
+          "text": "Data quality and permissions, a set of real cases to evaluate against and the list of what the system must not do."
+        },
+        {
+          "title": "Delivery",
+          "text": "A first version with real users, with limits, a log of every answer and human review where it is needed."
+        },
+        {
+          "title": "Measurement",
+          "text": "Quality, cost and response time against the baseline. That data decides whether to expand."
+        }
+      ],
+      "depth": [
+        {
+          "title": "How the first case is chosen",
+          "paragraphs": [
+            "The best first case is rarely the most ambitious. We look for one that meets this:"
+          ],
+          "list": [
+            "A task that is already done by hand and repeats.",
+            "Information that is available and has clear permissions.",
+            "An error that can be detected and corrected.",
+            "Someone from the business who answers for the result.",
+            "A before-and-after measure."
+          ]
+        },
+        {
+          "title": "What separates a demo from a system",
+          "paragraphs": [
+            "A demo works with ten hand-picked questions. A system works with the ones nobody anticipated. The difference lies in what surrounds the model:"
+          ],
+          "list": [
+            "An evaluation set with real cases, run before every change.",
+            "Limits on what the system can do and with which data.",
+            "A log of every answer, with its source.",
+            "A person who reviews sensitive decisions."
+          ]
+        },
+        {
+          "title": "Costs and dependence under control",
+          "paragraphs": [
+            "The cost of an AI system depends on volume, on how much is sent to the model and on the model chosen. We measure it per task solved and use the smallest model that meets the agreed quality.",
+            "The architecture separates your logic and your data from the model provider, so it can be swapped when one appears that performs better or costs less."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "They explain a good share of the pilots that stay pilots:"
+          ],
+          "list": [
+            "Starting with the model and looking for a problem afterwards.",
+            "Testing with ten nice examples and calling the pilot a success.",
+            "Letting each person use whatever tool they like, with no rules about data.",
+            "Not measuring how the task was done before.",
+            "Automating sensitive decisions without human review."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "The technology is the easy part. What we cannot supply ourselves:"
+          ],
+          "list": [
+            "A person from the business who knows the task and answers for the result.",
+            "Access to the documents or data, with their permissions.",
+            "Real examples of questions and of correct answers.",
+            "The rules on which information cannot leave the company."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Correct answers on the evaluation set.",
+            "Time the task takes, before and after.",
+            "Cost per task solved.",
+            "Cases that still need a person."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "Why do so many AI pilots never reach production?",
@@ -92,6 +399,18 @@
         {
           "q": "How do you keep AI from making up answers?",
           "a": "The risk does not disappear completely, but it can be controlled. The system answers from your documents and shows the source, says when it does not have enough information, and is evaluated with real questions before and after launch. Sensitive decisions are reviewed by a person. NIST calls this “confabulation” and lists it among the [risks of generative AI](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)."
+        },
+        {
+          "q": "What does a company need before using AI?",
+          "a": "A specific problem, accessible data or documents and a way to measure whether the operation improved. Without those three, an AI project stays a demo."
+        },
+        {
+          "q": "Where does the company data go?",
+          "a": "That is defined before starting: which information may leave your infrastructure, which may not and which provider processes it. That decision shapes the architecture, so it comes first."
+        },
+        {
+          "q": "Do we need to train our own model?",
+          "a": "Almost never at the start. Most cases are solved by connecting an existing model to your documents and systems. Training or fine-tuning a model makes sense when there is a lot of in-house data and a very specific task that general models do not handle well."
         }
       ]
     },
@@ -108,6 +427,106 @@
         "The cloud bill keeps growing and nobody can explain why.",
         "An application stayed in a test environment and now has users."
       ],
+      "audience": [
+        "Companies moving to the cloud without stopping the operation.",
+        "Teams whose cloud bill grows and nobody knows why.",
+        "Cloud operations that have never reviewed their architecture or their security."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Inventory of workloads, access and the metric: availability, monthly cost or deployment time. We measure the starting point."
+        },
+        {
+          "title": "Discovery",
+          "text": "We classify each workload: move as is, adjust, redesign, keep or retire. We map its dependencies."
+        },
+        {
+          "title": "Delivery",
+          "text": "We migrate in stages, each with its test and its rollback plan. The infrastructure ends up defined as code."
+        },
+        {
+          "title": "Measurement",
+          "text": "Costs per service, budget alerts and a periodic review against the agreed metric."
+        }
+      ],
+      "depth": [
+        {
+          "title": "What gets decided before anything moves",
+          "paragraphs": [
+            "A migration goes well or badly in the planning. Before touching a server we settle:"
+          ],
+          "list": [
+            "Which workloads go first and which do not go at all.",
+            "Where the data will live and which regulation applies to it.",
+            "How the cloud connects to what stays on your premises.",
+            "Who can create resources, and within what limits.",
+            "How to roll back if a stage fails.",
+            "What happens to the licenses currently tied to your servers."
+          ]
+        },
+        {
+          "title": "Why the bill goes up",
+          "paragraphs": [
+            "The cloud charges for what is left switched on, whether it is used or not. The causes repeat: machines larger than needed, test environments that are never shut down, disks and backups nobody deletes, and outbound traffic that was not in the estimate.",
+            "Control starts with tagging every resource with its owner and purpose, setting budgets with alerts and reviewing spend the way you review any other operating cost.",
+            "The cloud is not always the answer either. Some stable, predictable workloads cost less on your own servers, and a hybrid model leaves each thing where it performs best. That calculation is made before migrating, with your operation's numbers."
+          ]
+        },
+        {
+          "title": "What is left when we finish",
+          "paragraphs": [
+            "Besides the workloads running, your team receives:"
+          ],
+          "list": [
+            "Infrastructure defined as code and versioned.",
+            "Automated deployments, with rollback.",
+            "Tested backups and recovery.",
+            "A cost dashboard per service.",
+            "Architecture and operations documentation.",
+            "A disaster recovery procedure, rehearsed.",
+            "A permissions review: who can do what."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "Almost all of them are paid for on the bill or in an outage:"
+          ],
+          "list": [
+            "Moving everything as is and expecting it to be cheaper.",
+            "Migrating without a rollback plan.",
+            "Granting broad permissions to go faster and never reviewing them.",
+            "Not tagging resources: nobody knows whose spend is whose.",
+            "Treating the cloud as a project that ends, when it is an operation that continues."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "To plan without assumptions:"
+          ],
+          "list": [
+            "The inventory of applications and servers, with their owners.",
+            "Read access to the current infrastructure and to billing.",
+            "The windows in which each system can be worked on.",
+            "A person who sets priorities between cost, speed and risk."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Monthly cost per service, compared with the baseline.",
+            "Availability of each migrated workload.",
+            "Time to deploy a change.",
+            "Time to recover a service from a backup.",
+            "Resources with no owner or no tag."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "How long does a cloud migration take?",
@@ -120,6 +539,18 @@
         {
           "q": "Can we keep part of it on our own servers?",
           "a": "Yes. It is a [hybrid model](https://csrc.nist.gov/pubs/sp/800/145/final): some workloads stay on your equipment and others go to the cloud, connected to each other. It makes sense when you have recent equipment, applications that need an immediate response or data that must stay on your premises. The connection, access and backups need care on both sides."
+        },
+        {
+          "q": "Should everything go to the cloud?",
+          "a": "No. Some workloads are better kept on your own servers because of cost, latency or regulation. The decision is made system by system."
+        },
+        {
+          "q": "What comes first in a migration?",
+          "a": "The inventory: which systems exist, what they depend on and which cannot stop. That defines the order, and the rollback is tested before anything critical moves."
+        },
+        {
+          "q": "Which cloud provider do you work with?",
+          "a": "The one that best fits your case. The choice depends on what you already use, where the data must live, your team's skills and total cost. We work on the major public clouds and on hybrid environments."
         }
       ]
     },
@@ -136,6 +567,101 @@
         "If one server fails, the company stops.",
         "There are backups, but nobody has tried to restore them."
       ],
+      "audience": [
+        "Companies opening or renewing a site.",
+        "Operations whose network or servers fail with no clear cause.",
+        "Teams that depend on a single person to keep the infrastructure running."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Initial survey, access and the metric: availability, recovery time or incidents per month."
+        },
+        {
+          "title": "Discovery",
+          "text": "Inventory, a diagram of the network as it is today, single points of failure and the real state of the backups."
+        },
+        {
+          "title": "Delivery",
+          "text": "Changes in agreed windows, each with a plan to undo it. What could stop the company goes first."
+        },
+        {
+          "title": "Measurement",
+          "text": "Ongoing monitoring, restore tests and a report against the agreed metric."
+        }
+      ],
+      "depth": [
+        {
+          "title": "What we survey first",
+          "paragraphs": [
+            "Before proposing a purchase we need to know what is there and what state it is in:"
+          ],
+          "list": [
+            "The diagram of the network as it is today.",
+            "The equipment inventory, with its age and support status.",
+            "Single points of failure: which device stops the company if it goes off.",
+            "Backups: what is backed up, where, and when it was last tested.",
+            "Administrative access, and who holds it.",
+            "Power and cooling in the equipment room.",
+            "The contracts with internet providers and their response times."
+          ]
+        },
+        {
+          "title": "Availability sized to the business",
+          "paragraphs": [
+            "Not every system needs full redundancy. With leadership we define, for each one, how long it can be down and how much information can be lost.",
+            "Those two answers drive the design and the investment: what gets duplicated, what gets backed up and how often. That way the budget goes to what really stops the operation.",
+            "Those definitions get tested. A backup only counts once it has been restored successfully, and a standby device only counts once it has actually taken the load. That is why we leave a test calendar and record the result of each test."
+          ]
+        },
+        {
+          "title": "Segment and document",
+          "paragraphs": [
+            "On a flat network, one compromised machine can reach all the others. We separate users, servers, guests and devices such as cameras or printers, and let through only the traffic the work needs.",
+            "Everything is written down: diagrams, addressing, rules and procedures. The infrastructure stops depending on one person's memory.",
+            "Remote access follows the same rule: who gets in, to what and from where, without publishing internal services to the internet."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "These are the ones that turn a small failure into a stoppage:"
+          ],
+          "list": [
+            "Growing by plugging equipment in wherever there is a free port.",
+            "Using the same network for servers, users and guests.",
+            "Trusting backups that have never been restored.",
+            "Depending on one person who knows the passwords and the configuration.",
+            "Replacing equipment without a design: the new inherits the problems of the old.",
+            "Leaving network equipment on its factory configuration."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "To gather the information without interrupting work:"
+          ],
+          "list": [
+            "Physical and remote access to the equipment, accompanied.",
+            "Current support and connectivity contracts.",
+            "Which systems are critical, and during which hours.",
+            "A contact person to approve change windows."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Availability of the network and of the services.",
+            "Actual restore time in the tests.",
+            "Incidents per month and their cause.",
+            "Out-of-support equipment still to be replaced.",
+            "Changes completed within the agreed window."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "Own servers, cloud or a hybrid model?",
@@ -148,6 +674,18 @@
         {
           "q": "Can you manage the infrastructure we already have?",
           "a": "Yes. It starts with an inventory and an assessment: what there is, what state it is in, what depends on what and which risks are urgent. With that we agree on what is managed, in which hours, with which response times and what should be renewed. You do not need to replace everything to begin."
+        },
+        {
+          "q": "When should the network be renewed?",
+          "a": "When it fails with no clear cause, when it cannot support growth or when its equipment no longer receives security updates. Measure before buying: sometimes the problem is the design, not the equipment."
+        },
+        {
+          "q": "What should be documented?",
+          "a": "The network diagram, the addressing plan, the rules between segments, the secure place where administration credentials are kept and the backup and recovery procedure."
+        },
+        {
+          "q": "Do you work with the equipment we already bought?",
+          "a": "Yes, as long as it can be managed and is still supported by the manufacturer. In the survey we say what can be reused, what should be reconfigured and what is already a risk to keep."
         }
       ]
     },
@@ -164,6 +702,100 @@
         "The system depends on one person answering the phone.",
         "There is no written plan for the day it fails."
       ],
+      "audience": [
+        "Companies with a system the daily operation depends on.",
+        "Teams that need service agreements that are measured and met.",
+        "Operations that need to know who responds when something fails."
+      ],
+      "process": [
+        {
+          "title": "Onboarding",
+          "text": "Which systems are in, during which hours, with which contacts and against which service agreement it will be measured."
+        },
+        {
+          "title": "Discovery",
+          "text": "Dependencies, incident history and missing procedures. We operate alongside whoever runs it today."
+        },
+        {
+          "title": "Delivery",
+          "text": "Monitoring, written procedures, on-call shifts and change management up and running."
+        },
+        {
+          "title": "Measurement",
+          "text": "A periodic report on compliance with the agreement, with the root cause of each incident."
+        }
+      ],
+      "depth": [
+        {
+          "title": "What we receive before operating",
+          "paragraphs": [
+            "Taking on a critical system without knowing it just moves the risk somewhere else. Before signing the agreement we ask for:"
+          ],
+          "list": [
+            "The diagram of the system and its dependencies.",
+            "Named access, with logging.",
+            "The history of incidents and changes.",
+            "Whatever procedures exist, even if incomplete.",
+            "Contacts and escalation levels on your side.",
+            "The service agreements of the vendors the system depends on.",
+            "The backups and the date of the last restore test."
+          ]
+        },
+        {
+          "title": "How an incident is handled",
+          "paragraphs": [
+            "Every alert has an owner and a written procedure. When something fails, the service is restored first and the right people are informed, with a time for the next update.",
+            "Then the root cause is found, without looking for someone to blame, and turned into a concrete action: a change, a new alert or one more step in the procedure. The same incident should not happen twice for the same reason.",
+            "During the incident, one person is in charge of coordinating and another of communicating. It looks like a detail, and it is what keeps five people from making changes at once on a system that is already failing."
+          ]
+        },
+        {
+          "title": "Changes without surprises",
+          "paragraphs": [
+            "Most outages start with a change. That is why every change is planned: what will be done, in which window, how it is tested and how it is undone.",
+            "Urgent changes are logged too, after the fact. Over time, that log is the best explanation of why the system behaves the way it does.",
+            "Maintenance windows are agreed with the business, away from its peak hours."
+          ]
+        },
+        {
+          "title": "Common mistakes",
+          "paragraphs": [
+            "They show up often in systems that are already in production:"
+          ],
+          "list": [
+            "A service agreement that promises availability but does not say how it is measured.",
+            "Alerts that go to a mailbox nobody reads at night.",
+            "Procedures that exist only in one person's head.",
+            "Production changes on a Friday afternoon, with no rollback plan.",
+            "Closing the incident when service is back, without finding the cause."
+          ]
+        },
+        {
+          "title": "What we need from your team",
+          "paragraphs": [
+            "Operating well takes clear rules on both sides:"
+          ],
+          "list": [
+            "A system owner on your side, with a backup.",
+            "The hours in which the business cannot take interruptions.",
+            "Access to the test and production environments.",
+            "Agreement on what the on-call team can do without asking permission."
+          ]
+        },
+        {
+          "title": "How you will know it worked",
+          "paragraphs": [
+            "The metric is agreed at the start and reviewed at every delivery. Some examples:"
+          ],
+          "list": [
+            "Availability measured against the agreement.",
+            "Response and resolution time by priority.",
+            "Incidents repeated for the same cause.",
+            "Changes made without incident.",
+            "Time between a failure and its detection."
+          ]
+        }
+      ],
       "faq": [
         {
           "q": "What makes a system critical?",
@@ -176,6 +808,18 @@
         {
           "q": "What happens if something fails in the middle of the night?",
           "a": "It depends on the agreed coverage. With extended coverage, monitoring raises an alert, a person [on call](https://sre.google/sre-book/being-on-call/) handles it with a written procedure and escalates it if needed. Without it, it is handled at the start of the next working period. That is why coverage is defined for each system according to its impact."
+        },
+        {
+          "q": "What is a service level agreement?",
+          "a": "It is the measurable commitment on a service: how long it must be available, how quickly a failure is handled and how it is reported. If it is not measured, it is not an agreement."
+        },
+        {
+          "q": "What happens when a critical system fails?",
+          "a": "A procedure defined in advance is followed: who gets the alert, what is checked first, who is informed and when it is escalated. Afterwards the cause is analysed so it does not happen again."
+        },
+        {
+          "q": "Can you operate a system another vendor built?",
+          "a": "Yes. We start with a handover period: we review the documentation, the access and the code, operate alongside the previous team when possible and write down what is missing. Only then do we take on the service agreement."
         }
       ]
     }
