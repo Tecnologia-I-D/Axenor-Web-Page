@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Caso: Aristo, autodiagnóstico ISO 15189",
-    "description": "Cómo Axenor diseñó y construyó la plataforma de Aristo: autodiagnóstico ISO 15189:2022 para laboratorios clínicos, con motor de puntuación, informe redactado por IA y versión en inglés."
+    "description": "Cómo Axenor diseñó y construyó la plataforma de Aristo: autodiagnóstico ISO 15189:2022 para laboratorios clínicos, con puntuación e informe redactado por IA."
   },
   "frame": {
     "label": "Aristo · entorno de demostración"
