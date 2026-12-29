@@ -21,7 +21,7 @@
     "react-dom": "^19.2.0",
     "react-i18next": "^17.0.8",
     "react-router-dom": "^7.18.8",
-    "three": "^0.180.0",
+    "three": "^0.188.0",
     "zustand": "^5.0.0"
   },
   "devDependencies": {
@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
-    "@types/three": "^0.180.0",
+    "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^5.0.0",
     "eslint": "^10.5.0",
     "eslint-plugin-react-hooks": "^7.1.1",
